@@ -1,0 +1,39 @@
+# main に記事やページ（site/・nginx/ など）が入ったら、本番（Cloud Run：nijin-senseicoach-site）に自動で出す（2026-12-09）。
+# 中身は cloudbuild.yaml（機械 E2_HIGHCPU_8・同じ commit は 1 回だけ）。最後に流れ先が 100% この commit の版かを確かめる。
+# 鍵は Google Cloud の Workload Identity（github / nijin-sites）。鍵ファイルは置かない。
+name: release
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'nginx/**', 'Dockerfile', 'cloudbuild.yaml', '.github/workflows/release.yml']
+  workflow_dispatch:
+concurrency:
+  group: release
+  cancel-in-progress: false
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/391670858564/locations/global/workloadIdentityPools/github/providers/nijin-sites
+          service_account: site-release@nijin-ai-teacher-training.iam.gserviceaccount.com
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: 出す（同じ commit がもう 100% なら何もしない）
+        run: |
+          set -e
+          P=nijin-ai-teacher-training; SVC=nijin-senseicoach-site; TAG=${GITHUB_SHA::8}
+          now=$(gcloud run services describe $SVC --region=asia-northeast1 --project=$P --format=json | jq -r '.status.traffic[] | select(.percent==100) | .revisionName')
+          if [ "$now" = "$SVC-$TAG" ]; then echo "もう出ています（$SVC-$TAG が 100%）"; exit 0; fi
+          gcloud builds submit --project=$P --region=global --config=cloudbuild.yaml --substitutions=_TAG=$TAG --gcs-source-staging-dir=gs://nijin-ai-teacher-training-sites-src/source .
+      - name: 確かめる（流れ先が 100% この版か）
+        run: |
+          P=nijin-ai-teacher-training; SVC=nijin-senseicoach-site; TAG=${GITHUB_SHA::8}
+          now=$(gcloud run services describe $SVC --region=asia-northeast1 --project=$P --format=json | jq -r '.status.traffic[] | select(.percent==100) | .revisionName')
+          echo "流れ先：$now"
+          [ "$now" = "$SVC-$TAG" ]
