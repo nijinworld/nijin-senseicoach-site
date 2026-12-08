@@ -41,3 +41,7 @@
 3. 担当が確認用のページを見て、PR を承認してマージ
 4. main に入ったら `gcloud builds submit --region=global --config=cloudbuild.yaml --substitutions=_TAG=<commitの先頭8文字> .` で senseicoach.nijin.co.jp に出る（Cloud Run：nijin-senseicoach-site・プロジェクト nijin-ai-teacher-training・asia-northeast1）
 5. ビルドの機械は E2_HIGHCPU_16 以下。同じ commit を2回ビルドしない（出す前に `gcloud artifacts docker images describe asia-northeast1-docker.pkg.dev/nijin-ai-teacher-training/nijin/senseicoach-site:<タグ>` で画像があるか見る）。
+
+## 記事を足す（ブログの新しい記事）
+- WordPress の「新規投稿」の代わりに `node tools/add-post.cjs` を使います。やり方は `tools/ADD-POST.md` を読んでください。
+- 記事のページを手でコピーして作ったり、一覧ページを手で直したりしないでください（カテゴリの一覧・新着・サイトマップ・記事一覧の写しがずれます）。
