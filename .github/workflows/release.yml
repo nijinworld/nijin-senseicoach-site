@@ -30,7 +30,10 @@ jobs:
           P=nijin-ai-teacher-training; SVC=nijin-senseicoach-site; TAG=${GITHUB_SHA::8}
           now=$(gcloud run services describe $SVC --region=asia-northeast1 --project=$P --format=json | jq -r '.status.traffic[] | select(.percent==100) | .revisionName')
           if [ "$now" = "$SVC-$TAG" ]; then echo "もう出ています（$SVC-$TAG が 100%）"; exit 0; fi
-          gcloud builds submit --project=$P --region=global --config=cloudbuild.yaml --substitutions=_TAG=$TAG --gcs-source-staging-dir=gs://nijin-ai-teacher-training-sites-src/source .
+          SRC=gs://nijin-ai-teacher-training-sites-src/source/senseicoach-$GITHUB_SHA.tgz
+          tar --exclude=.git -czf /tmp/src.tgz .
+          gcloud storage cp /tmp/src.tgz $SRC
+          gcloud builds submit $SRC --project=$P --region=global --config=cloudbuild.yaml --substitutions=_TAG=$TAG
       - name: 確かめる（流れ先が 100% この版か）
         run: |
           P=nijin-ai-teacher-training; SVC=nijin-senseicoach-site; TAG=${GITHUB_SHA::8}
