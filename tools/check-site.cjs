@@ -41,6 +41,8 @@ for (const f of files.filter(f => f.endsWith('.html'))) {
   if (!canon) { if (!noindex) add('canonical が無い', rel, ''); }
   else if (!canon.startsWith(HOST + '/')) add('canonical がほかのサイト', rel, canon);
   else if (!resolves(canon.slice(HOST.length))) add('canonical の行き先が無い', rel, canon);
+  // 構造化データは JSON として読めること（2026-12-09）
+  for (const m of h.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)) { try { JSON.parse(m[1]); } catch (e) { add('構造化データが JSON として読めない', rel, e.message.slice(0, 60)); } }
   if (/wp-json|admin-ajax|wp-login/.test(h)) add('WordPress の API が残っている', rel, (h.match(/.{0,40}(wp-json|admin-ajax|wp-login).{0,20}/) || [''])[0]);
   for (const m of h.matchAll(/\b(?:href|src|data-src)=["'](\/[^"'\s]*)["']/g)) {
     if (m[1].startsWith('//')) continue;
@@ -49,6 +51,11 @@ for (const f of files.filter(f => f.endsWith('.html'))) {
   for (const m of h.matchAll(/\b(?:srcset|data-srcset)=["']([^"']+)["']/g)) {
     for (const part of m[1].split(',')) { const u = part.trim().split(/\s+/)[0]; if (u.startsWith('/') && !u.startsWith('//') && !resolves(u)) add('画像切れ（srcset）', rel, u); }
   }
+}
+// サイトマップの住所は、このサイトの本番の住所で、% の形（日本語のままにしない）であること（2026-12-09）
+if (fs.existsSync(path.join(ROOT, 'sitemap.xml'))) for (const m of fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]*)<\/loc>/g)) {
+  if (!m[1].startsWith(HOST + '/')) add('サイトマップにほかのサイトの住所', '/sitemap.xml', m[1]);
+  else if (/[^\x21-\x7e]/.test(m[1])) add('サイトマップの住所が % の形でない', '/sitemap.xml', m[1]);
 }
 let bad = 0;
 for (const [kind, list] of Object.entries(problems)) {
