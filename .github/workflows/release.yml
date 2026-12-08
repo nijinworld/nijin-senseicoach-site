@@ -33,7 +33,25 @@ jobs:
           SRC=gs://nijin-ai-teacher-training-sites-src/source/senseicoach-$GITHUB_SHA.tgz
           tar --exclude=.git -czf /tmp/src.tgz .
           gcloud storage cp /tmp/src.tgz $SRC
-          gcloud builds submit $SRC --project=$P --region=global --config=cloudbuild.yaml --substitutions=_TAG=$TAG
+          # gcloud builds submit は既定の置き場も読みに行くので、Cloud Build の API を直接呼ぶ（置き場を読む権限は付けない）
+          OBJ=${SRC#gs://nijin-ai-teacher-training-sites-src/}
+          python3 - "$OBJ" "$TAG" > /tmp/build.json <<'PY'
+          import json, sys, yaml
+          c = yaml.safe_load(open("cloudbuild.yaml"))
+          c["source"] = {"storageSource": {"bucket": "nijin-ai-teacher-training-sites-src", "object": sys.argv[1]}}
+          c.setdefault("substitutions", {})["_TAG"] = sys.argv[2]
+          print(json.dumps(c))
+          PY
+          TOKEN=$(gcloud auth print-access-token)
+          API=https://cloudbuild.googleapis.com/v1/projects/$P/locations/global/builds
+          ID=$(curl -sf -X POST -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" -d @/tmp/build.json $API | jq -r .metadata.build.id)
+          echo "ビルド $ID"
+          for i in $(seq 1 180); do
+            ST=$(curl -sf -H "Authorization: Bearer $(gcloud auth print-access-token)" $API/$ID | jq -r .status)
+            case $ST in SUCCESS) echo "ビルド成功"; break;; FAILURE|INTERNAL_ERROR|TIMEOUT|CANCELLED|EXPIRED) echo "ビルド失敗：$ST"; exit 1;; esac
+            sleep 10
+          done
+          [ "$ST" = SUCCESS ]
       - name: 確かめる（流れ先が 100% この版か）
         run: |
           P=nijin-ai-teacher-training; SVC=nijin-senseicoach-site; TAG=${GITHUB_SHA::8}
