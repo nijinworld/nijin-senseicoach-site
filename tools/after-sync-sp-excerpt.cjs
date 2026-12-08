@@ -5,7 +5,8 @@
 // sync-from-wordpress.cjs が after-sync-*.cjs として自動で走らせる（手で走らせてもよい）。前の版のタグは入れかえる。
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
-const TAG = '<style id="nj-sp-excerpt">@media (max-width:959px){.p-postList__excerpt{display:none}'
+// 2026-12-09：このサイトの「追加 CSS」（wp-custom-css）が抜粋に display:-webkit-box !important を付けていて、隠せていなかった。!important と強い指定で上書きする。
+const TAG = '<style id="nj-sp-excerpt">@media (max-width:959px){html body .p-postList__excerpt{display:none!important}'
   + '.-type-card .p-postList__title+.p-postList__excerpt+.p-postList__meta,.-type-list .p-postList__title+.p-postList__excerpt+.p-postList__meta{margin-top:.25em}}</style>';
 let n = 0;
 (function walk(d) {
