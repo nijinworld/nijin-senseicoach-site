@@ -6,7 +6,28 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', 'site');
 const ok = s => { try { JSON.parse(s); return true; } catch { return false; } };
-let ld = 0, dup = 0; const files = [];
+let ld = 0, dup = 0, body = 0; const files = [];
+//  3) 本文（<body> の中）に貼りこまれた <title>・<meta name="description">・og:／twitter: の <meta>・<link rel="canonical"> を消す
+//     （書き手がほかの HTML をまるごと貼った記事。授業てらすの /mitateru-jugyo/ では本文の canonical が 404 のページを指していた・2026-12-09）。
+//     <svg> の中の <title> は残す。
+function cleanBody(t) {
+  const b = t.search(/<body[\s>]/i); if (b < 0) return [t, 0];
+  let n = 0;
+  // <script>・<style>・<textarea>・<template> の中（JS の文字列で印刷用の <title> を作るなど）はさわらない
+  const parts = t.slice(b).split(/(<(script|style|textarea|template)\b[\s\S]*?<\/\2>)/i);
+  const out = [];
+  for (let i = 0; i < parts.length; i++) {
+    if (i % 3 === 2) continue; // split の 2 つ目のかっこ（タグ名）
+    let x = parts[i];
+    if (i % 3 === 0) {
+      x = x.replace(/<link\s+rel=["']canonical["'][^>]*>[ \t]*\n?/gi, () => { n++; return ''; });
+      x = x.replace(/<meta\s+(?:name|property)=["'](?:description|og:[a-z_:]+|twitter:[a-z_:]+)["'][^>]*>[ \t]*\n?/gi, () => { n++; return ''; });
+      x = x.replace(/<title>[\s\S]*?<\/title>[ \t]*\n?/gi, (m, off, all) => { const before = all.slice(0, off); if (before.lastIndexOf('<svg') > before.lastIndexOf('</svg>')) return m; n++; return ''; });
+    }
+    out.push(x);
+  }
+  return [t.slice(0, b) + out.join(''), n];
+}
 function fixHead(t) {
   let n = 0;
   const end = t.search(/<\/head>/i); if (end < 0) return [t, 0];
@@ -32,7 +53,8 @@ function fixHead(t) {
       changed++; ld++; return a + fixed + c;
     });
     const [o2, n] = fixHead(out); out = o2; dup += n; changed += n;
+    const [o3, nb] = cleanBody(out); out = o3; body += nb; changed += nb;
     if (changed) { fs.writeFileSync(q, out); files.push(path.relative(ROOT, q)); }
   }
 })(ROOT);
-console.log(`構造化データを直した：${ld} か所・同じ description / canonical の 2 つ目を消した：${dup} か所（${files.length} ファイル）`);
+console.log(`構造化データを直した：${ld} か所・同じ description / canonical の 2 つ目を消した：${dup} か所・本文に貼りこまれた head の札を消した：${body} か所（${files.length} ファイル）`);
