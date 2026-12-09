@@ -1,4 +1,4 @@
-# WordPress のころから切れていたリンク・画像（2026-12-08 に写したとき、WordPress でも 404 などだったもの）。
+# WordPress のころから切れていたリンク・画像（2026-12-09 に写したとき、WordPress でも 404 などだったもの）。
 # check-site はこれを「だめ」に数えません。直したら、この表から消してください。
 /kyoin-kyuushoku/
 /kyoin-tensyoku-nenshu/
