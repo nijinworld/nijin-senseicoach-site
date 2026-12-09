@@ -29,3 +29,5 @@ const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${HOST}/sitemap.xml\n`);
 console.log('sitemap', rows.length, 'pages');
+// RSS（/feed/）も一緒に作り直す（2026-12-09）
+require('./gen-feed.cjs');
