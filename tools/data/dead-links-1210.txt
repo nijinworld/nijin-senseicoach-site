@@ -1,0 +1,10 @@
+# 2026-12-10 見守りで見つけた「開かないリンク先」（古い WordPress のころから 404）。
+# 1 列目：開かない住所。2 列目があれば、そこへつなぎ直す（同じ名前の画像が別の月のフォルダにある）。無ければリンクを外して文字だけ残す／画像は外す。
+https://senseicoach.nijin.co.jp/教員から転職するときの志望動機の書き方｜好印象を与える例文5/
+https://senseicoach.nijin.co.jp/kyoin-kyuushoku/
+https://senseicoach.nijin.co.jp/kyoin-tensyoku-nenshu/
+https://senseicoach.nijin.co.jp/kyoin-yameta-ato-koukai/
+https://senseicoach.nijin.co.jp/kyouin-tensyoku-jiki/
+https://senseicoach.nijin.co.jp/kyouin-tsuyomi/
+https://senseicoach.nijin.co.jp/sensei-kyushoku/
+https://senseicoach.nijin.co.jp/sensei-utu/
