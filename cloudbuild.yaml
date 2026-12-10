@@ -2,14 +2,14 @@
 # ふだんは GitHub の main に入ると .github/workflows/release.yml が自動でこれを動かす（2026-12-09〜）。
 # 手で出すとき：gcloud builds submit --region=global --config=cloudbuild.yaml --substitutions=_TAG=<commitの先頭8文字> .
 # 確認用だけ（本番の住所には出さない）：_TRAFFIC=none と _PREVIEW=pr-<番号> を付ける。
-# 同じ commit を 2 回ビルドしない：画像がもうあれば作らずに出す。版がもうあれば作らずに流れ先だけ 100% にする。機械は E2_HIGHCPU_8。
+# 同じ commit を 2 回ビルドしない：画像がもうあれば作らずに出す。版がもうあれば作らずに流れ先だけ 100% にする。機械は E2_MEDIUM（静的サイトには十分。2026-12-10 費用の手当て）。
 substitutions:
   _TAG: manual
   _TRAFFIC: all
   _PREVIEW: ''
 serviceAccount: projects/nijin-ai-teacher-training/serviceAccounts/site-builder@nijin-ai-teacher-training.iam.gserviceaccount.com
 options:
-  machineType: E2_HIGHCPU_8
+  machineType: E2_MEDIUM
   logging: CLOUD_LOGGING_ONLY
 steps:
   - name: node:22-alpine
