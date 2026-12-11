@@ -193,7 +193,7 @@ gtag('config', 'G-FNNWKSZCK5');
       const thumb = p._embedded?.['wp:featuredmedia']?.[0]?.source_url || '';
       const excerpt = p.excerpt.rendered.replace(/<[^>]+>/g,'').replace(/\[.*?\]/g,'').trim().slice(0,80) + '…';
       const title = p.title.rendered.replace(/<[^>]+>/g,'');
-      return `<a href="article.html?id=${p.id}" class="card" style="display:block;color:inherit">
+      return `<a href="/${p.slug}/" class="card" style="display:block;color:inherit">
         ${thumb ? `<img class="card-thumb" src="${thumb}" alt="${title}" loading="lazy">` : `<div class="card-thumb" style="background:#F0F7F5"></div>`}
         <div class="card-body">
           <p class="card-date">${date}</p>
