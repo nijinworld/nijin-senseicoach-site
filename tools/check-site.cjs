@@ -46,10 +46,11 @@ for (const f of files.filter(f => f.endsWith('.html'))) {
   if (/wp-json|admin-ajax|wp-login/.test(h)) add('WordPress の API が残っている', rel, (h.match(/.{0,40}(wp-json|admin-ajax|wp-login).{0,20}/) || [''])[0]);
   for (const m of h.matchAll(/\b(?:href|src|data-src)=["'](\/[^"'\s]*)["']/g)) {
     if (m[1].startsWith('//')) continue;
+    if (m[1].includes('${')) continue; // ページの JS が記事ごとに作るリンクの型（例：/${p.slug}/）。本物の住所ではないので数えない（2026-12-11）
     if (!resolves(m[1].replace(/&amp;/g, '&'))) add('リンク切れ（サイトの中）', rel, m[1]);
   }
   for (const m of h.matchAll(/\b(?:srcset|data-srcset)=["']([^"']+)["']/g)) {
-    for (const part of m[1].split(',')) { const u = part.trim().split(/\s+/)[0]; if (u.startsWith('/') && !u.startsWith('//') && !resolves(u)) add('画像切れ（srcset）', rel, u); }
+    for (const part of m[1].split(',')) { const u = part.trim().split(/\s+/)[0]; if (u.startsWith('/') && !u.startsWith('//') && !u.includes('${') && !resolves(u)) add('画像切れ（srcset）', rel, u); }
   }
 }
 // サイトマップの住所は、このサイトの本番の住所で、% の形（日本語のままにしない）であること（2026-12-09）

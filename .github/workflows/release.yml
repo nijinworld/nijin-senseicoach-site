@@ -5,7 +5,7 @@ name: release
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'nginx/**', 'Dockerfile', 'cloudbuild.yaml', '.github/workflows/release.yml']
+    paths: ['site/**', 'nginx/**', 'tools/**', 'Dockerfile', 'cloudbuild.yaml', '.github/workflows/release.yml']
   workflow_dispatch:
 concurrency:
   group: release
