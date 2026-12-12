@@ -5,8 +5,26 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 06:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 退職 引き継ぎ｜何をどこまで？無理なく進める手順と資料の作り方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-taishoku-hikitsugi/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-taishoku-hikitsugi/</guid>
+		<description><![CDATA[教員が退職するときの引き継ぎは、何をどこまでやればいいのか。学級・教科・校務・保護者対応の引き継ぎ項目、資料の作り方、退職後の手続きのタイミングまで整理します。]]></description>
+	</item>
+	<item>
+		<title>教員 育休 取り方｜いつまで取れる？手当金と手続きを整理【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-ikukyu-torikata-tetsuzuki/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 03:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-ikukyu-torikata-tetsuzuki/</guid>
+		<description><![CDATA[教員の育休はいつまで取れて、お金はどうなるのか。育児休業手当金（67％→50％）、2025年4月からの育児休業支援手当金、申請の流れ、復帰後の働き方まで、公的資料をもとに整理します。]]></description>
+	</item>
 	<item>
 		<title>教員 病気休暇 診断書｜いつ必要？もらい方と書いてもらえないときの対処【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-byoki-kyuka-shindansho/</link>
@@ -78,24 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-soki-taishoku/</guid>
 		<description><![CDATA[教員の早期退職を考えたときに、通常の退職との違い、教育委員会などへ確認すべき項目、退職後の働き方の選択肢を整理します。制度は自治体ごとに異なります。]]></description>
-	</item>
-	<item>
-		<title>教員 学級崩壊 辞めたい｜自分を責める前に整理したい原因と、続ける・休む・離れる選択肢【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-gakkyu-hokai-yametai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 22:19:27 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-gakkyu-hokai-yametai/</guid>
-		<description><![CDATA[学級崩壊で教員を辞めたいと感じたとき、自分を責める前に整理したい原因、今日からできる対処、休む・担任や学校を変える・学校外へ広げる選択肢を解説します。]]></description>
-	</item>
-	<item>
-		<title>教員 持ち帰り仕事｜終わらない先生が負担を減らす方法と働き方の選択肢【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-mochikaeri-shigoto/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 22:19:26 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-mochikaeri-shigoto/</guid>
-		<description><![CDATA[教員の持ち帰り仕事が終わらない背景を文部科学省の調査から整理し、学校内で減らす工夫、休む・働き方を変える・学校外へ広げる選択肢までを公平に解説します。]]></description>
 	</item>
 </channel>
 </rss>
