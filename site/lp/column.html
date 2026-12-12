@@ -166,6 +166,9 @@ gtag('config', 'G-FNNWKSZCK5');
   try {
     const res = await fetch('/data/wp-posts?per_page=100&_embed=wp:featuredmedia');
     allPosts = await res.json();
+// 特集：先生のキャリア図鑑（WordPress移行データ外の独自ページ）
+allPosts = allPosts.filter(p => p.slug !== 'kyoin-tenshoku-taikendan-riku');
+allPosts.unshift({slug:'kyoin-tenshoku-taikendan-riku',date:'2026-12-12T09:00:00',title:{rendered:'教員から民間企業へ転職した体験談｜30社以上の不採用を経験した元中学校教員のキャリア'},excerpt:{rendered:'公立中学校の社会科教員から民間企業へ。30社以上の不採用を経験し、EdTech営業、非常勤講師、独立を経て先生キャリアコーチ代表になった森川陸の転職体験談。'},_embedded:{'wp:featuredmedia':[{source_url:'/images/2026-12/riku-portrait.jpg'}]}});
     render();
   } catch(e) {
     container.innerHTML = '<p class="loading" style="color:#e06">記事の読み込みに失敗しました。</p>';
