@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 04:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 卒業式 燃え尽き 辞めたい｜式のあとに力が抜けたとき、年度末にしておきたい整理【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-sotsugyoshiki-moetsuki-yametai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-sotsugyoshiki-moetsuki-yametai/</guid>
+		<description><![CDATA[卒業式のあとに燃え尽きたように感じる、辞めたい気持ちが出てきた。そんな先生へ。年度末に起きやすい気持ちの変化と、決断を急がないための整理、休む・続ける・変える・辞めるの考え方をまとめます。]]></description>
+	</item>
 	<item>
 		<title>教員 通知表 所見 終わらない｜学期末の負担を減らす進め方と、限界のサイン【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-tsuchihyo-shoken-owaranai/</link>
@@ -86,15 +95,6 @@
 		<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tenshoku-taikendan-riku/</guid>
 		<description><![CDATA[公立中学校の社会科教員から民間企業へ。30社以上の不採用を経験し、EdTech営業、非常勤講師、独立を経て先生キャリアコーチ代表になった森川陸の転職体験談。]]></description>
-	</item>
-	<item>
-		<title>教員 産休 いつから｜期間の数え方・給料と育休までの準備【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-sankyu-itsukara/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 21:52:41 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-sankyu-itsukara/</guid>
-		<description><![CDATA[教員の産休はいつから？産前6週・8週の数え方と計算例、産休中の給料、育休手当金、引き継ぎと相談の準備を整理します。]]></description>
 	</item>
 </channel>
 </rss>
