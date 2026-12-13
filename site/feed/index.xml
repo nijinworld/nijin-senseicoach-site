@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 03:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 04:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 通知表 所見 終わらない｜学期末の負担を減らす進め方と、限界のサイン【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-tsuchihyo-shoken-owaranai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tsuchihyo-shoken-owaranai/</guid>
+		<description><![CDATA[通知表の所見が終わらない学期末の負担を、先生の在校等時間の調査データもふまえて整理。所見を書く手順の見直し、管理職への相談、限界を感じたときの選択肢をまとめます。]]></description>
+	</item>
 	<item>
 		<title>教員 ボーナス 12月｜期末手当・勤勉手当の仕組みと支給月数、手取りの考え方【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-bonus-12gatsu/</link>
@@ -86,15 +95,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-sankyu-itsukara/</guid>
 		<description><![CDATA[教員の産休はいつから？産前6週・8週の数え方と計算例、産休中の給料、育休手当金、引き継ぎと相談の準備を整理します。]]></description>
-	</item>
-	<item>
-		<title>教員 冬休み 休暇｜年休・特別休暇の考え方と休めないときの整え方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-fuyuyasumi-kyuka/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 21:52:18 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-fuyuyasumi-kyuka/</guid>
-		<description><![CDATA[教員の冬休みは勤務日？年休と特別休暇、年末年始の休日の違いを整理。公的データと、休みを取りやすくする段取りを紹介します。]]></description>
 	</item>
 </channel>
 </rss>
