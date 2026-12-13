@@ -551,9 +551,10 @@ function showCalendar() {
 
   // メール送信（非同期・バックグラウンド）
   var concernsText = Array.from(document.querySelectorAll('[name="concern"]:checked')).map(function(c){ return c.value; }).join('、');
-  fetch('https://senseicoach.nijin.co.jp/lp/form-submit.php', {
+  fetch('https://script.google.com/macros/s/AKfycbwrI7vFb6VyEpNyyWP9f5ysaYoJWYqiM6MHcEEDbhxd8MZQlmf41-F3Kqi5NZaOTlZW/exec', {
+mode: 'no-cors',
     method: 'POST',
-    headers: {'Content-Type': 'application/json'},
+    headers: {'Content-Type': 'text/plain;charset=utf-8'},
     body: JSON.stringify({
       name:     nameVal,
       phone:    phoneVal,
