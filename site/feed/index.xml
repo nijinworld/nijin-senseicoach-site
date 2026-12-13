@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 08:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>調整授業時数制度とは｜先生の仕事はどう変わる？検討内容と現場の確認ポイント【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-chosei-jugyo-jisu-seido/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-chosei-jugyo-jisu-seido/</guid>
+		<description><![CDATA[調整授業時数制度とは何か。文部科学省の資料で示されている検討内容（標準時数を下回れる範囲、上乗せ・裁量的な時間への活用など）を整理し、先生の仕事への影響の見方と、現場で確認したいことをまとめます。]]></description>
+	</item>
 	<item>
 		<title>次期学習指導要領 教員 どうなる｜検討状況と、現場の先生が今から確認したいこと【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-jiki-gakushu-shidoyoryo-junbi/</link>
@@ -87,15 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-seishin-shikkan-rishoku/</guid>
 		<description><![CDATA[精神疾患を理由に離職した公立学校の教員は2024年度に1,319人で過去最多（学校教員統計調査の中間報告）。数字の読み方と、辞める前に整理したい選択肢、相談先をまとめます。]]></description>
-	</item>
-	<item>
-		<title>教員 退職 引き継ぎ｜何をどこまで？無理なく進める手順と資料の作り方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-taishoku-hikitsugi/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-taishoku-hikitsugi/</guid>
-		<description><![CDATA[教員が退職するときの引き継ぎは、何をどこまでやればいいのか。学級・教科・校務・保護者対応の引き継ぎ項目、資料の作り方、退職後の手続きのタイミングまで整理します。]]></description>
 	</item>
 </channel>
 </rss>
