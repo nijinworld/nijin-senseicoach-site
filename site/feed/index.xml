@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 10:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 修学旅行 引率 つらい｜事前準備から当日の責任、帰ってからの疲れまで整理【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-shugakuryoko-hikisotsu-tsurai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 10:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-shugakuryoko-hikisotsu-tsurai/</guid>
+		<description><![CDATA[修学旅行の引率がつらい先生へ。下見・しおり作成などの事前準備、当日の安全管理と宿泊中の対応、帰校後の疲れを整理。勤務時間や休暇の確認、負担を減らす工夫、働き方を見直すサインをまとめます。]]></description>
+	</item>
 	<item>
 		<title>調整授業時数制度とは｜先生の仕事はどう変わる？検討内容と現場の確認ポイント【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-chosei-jugyo-jisu-seido/</link>
@@ -87,15 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-kyushoku-genin-yoin/</guid>
 		<description><![CDATA[教員が精神疾患で休職する要因は、児童生徒への指導26.5%、職場の対人関係23.2%、事務的な業務12.7%（2024年度人事行政状況調査）。要因別の整理と、続ける・休む・変えるの考え方をまとめます。]]></description>
-	</item>
-	<item>
-		<title>教員 精神疾患 離職｜過去最多1,319人の数字から考える、辞める前に整理したいこと【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-seishin-shikkan-rishoku/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-seishin-shikkan-rishoku/</guid>
-		<description><![CDATA[精神疾患を理由に離職した公立学校の教員は2024年度に1,319人で過去最多（学校教員統計調査の中間報告）。数字の読み方と、辞める前に整理したい選択肢、相談先をまとめます。]]></description>
 	</item>
 </channel>
 </rss>
