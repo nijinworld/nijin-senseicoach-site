@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 21:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 22:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 有給 取れない｜年休を取りにくい理由と、取りやすくする伝え方・進め方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-nenkyu-torenai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 22:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-nenkyu-torenai/</guid>
+		<description><![CDATA[教員が有給休暇（年休）を取れないのはなぜか。授業・行事・人手不足など学校特有の事情、年休の基本的な考え方、管理職への伝え方、取れない状態が続くときの選択肢を整理します。]]></description>
+	</item>
 	<item>
 		<title>教員 休憩時間 取れない｜給食・昼休み・放課後の実態と、先生ができる対処【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-kyukei-jikan-torenai/</link>
@@ -87,15 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tsuchihyo-shoken-owaranai/</guid>
 		<description><![CDATA[通知表の所見が終わらない学期末の負担を、先生の在校等時間の調査データもふまえて整理。所見を書く手順の見直し、管理職への相談、限界を感じたときの選択肢をまとめます。]]></description>
-	</item>
-	<item>
-		<title>教員 ボーナス 12月｜期末手当・勤勉手当の仕組みと支給月数、手取りの考え方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-bonus-12gatsu/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 03:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-bonus-12gatsu/</guid>
-		<description><![CDATA[教員の12月のボーナス（期末手当・勤勉手当）の仕組み、国家公務員の支給月数（12月期2.325月）、基準日と在職期間の考え方、手取りの見方を整理。働き方を見直す前に知っておきたい確認先もまとめます。]]></description>
 	</item>
 </channel>
 </rss>
