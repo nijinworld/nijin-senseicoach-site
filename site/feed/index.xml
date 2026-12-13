@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sun, 13 Dec 2026 05:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 06:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 文化祭 準備 つらい｜中学校の行事の負担を減らす考え方と、見直しのサイン【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-bunkasai-junbi-tsurai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-bunkasai-junbi-tsurai/</guid>
+		<description><![CDATA[中学校の文化祭の準備がつらい。放課後や休日にも続く行事の負担を、文部科学省の勤務実態調査もふまえて整理。分担の見直し、管理職への相談、働き方を見直すサインをまとめます。]]></description>
+	</item>
 	<item>
 		<title>教員 卒業式 燃え尽き 辞めたい｜式のあとに力が抜けたとき、年度末にしておきたい整理【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-sotsugyoshiki-moetsuki-yametai/</link>
@@ -87,14 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-byoki-kyuka-shindansho/</guid>
 		<description><![CDATA[教員が病気休暇を取るときの診断書は、いつ・誰に・どう出すのか。日数による違い、もらい方、書いてもらえないとき、診断書のあとの選択肢まで、公的資料の例をもとに整理します。]]></description>
-	</item>
-	<item>
-		<title>教員から民間企業へ転職した体験談｜30社以上の不採用を経験した元中学校教員のキャリア</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-tenshoku-taikendan-riku/</link>
-		<dc:creator><![CDATA[森川 陸]]></dc:creator>
-		<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tenshoku-taikendan-riku/</guid>
-		<description><![CDATA[公立中学校の社会科教員から民間企業へ。30社以上の不採用を経験し、EdTech営業、非常勤講師、独立を経て先生キャリアコーチ代表になった森川陸の転職体験談。]]></description>
 	</item>
 </channel>
 </rss>
