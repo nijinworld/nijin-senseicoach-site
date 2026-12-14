@@ -6,7 +6,7 @@ categories: [column]
 author: riku-morikawa
 description: 教員のいじめ対応がつらいと感じたときの考え方を整理。公的データと学校の組織対応の仕組み、今日からできる負担の分け方、休む・続ける・働き方を変える選択肢まで解説します。
 excerpt: いじめ対応のつらさを一人で抱え込まないために。組織で対応する仕組み、負担の分け方、続ける・休む・働き方を変える選択肢を整理しました。
-eyecatch: /wp-content/uploads/2026/10/kyoin-burnout-tenshoku-eyecatch.jpg
+eyecatch: /images/2026-12/kyoin-ijime-taio-tsurai-eyecatch.jpg
 eyecatch_alt: 教員のいじめ対応のつらさと選択肢を整理した記事のアイキャッチ
 ---
 <p style="font-size:14px;background:#ecffe9;border-left:4px solid #3aae2e;padding:10px 14px;margin:16px 0;">これからの働き方に悩んでいる先生へ。今すぐ転職を決める必要はありません。<a href="/lp/apply.html" target="_blank" rel="noopener">働き方について無料で相談する</a></p>
