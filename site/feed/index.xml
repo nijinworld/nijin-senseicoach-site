@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Mon, 14 Dec 2026 22:20:00 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 22:30:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 配慮が必要な子 対応 つらい｜通常の学級で一人で抱え込まないための整理と働き方の選択肢【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-tsujo-gakkyu-shien-tsurai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 22:30:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tsujo-gakkyu-shien-tsurai/</guid>
+		<description><![CDATA[通常の学級で配慮が必要な子への対応がつらい先生へ。文部科学省の調査データ、校内の支援の仕組み、一人で抱え込まない進め方、続ける・休む・働き方を変える選択肢を整理します。]]></description>
+	</item>
 	<item>
 		<title>教員 不登校 対応 疲れた｜子どもと保護者に向き合う先生が燃え尽きないための考え方と選択肢【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-futoko-taio-tsukareta/</link>
@@ -86,15 +95,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-chosei-jugyo-jisu-seido/</guid>
 		<description><![CDATA[調整授業時数制度とは何か。文部科学省の資料で示されている検討内容（標準時数を下回れる範囲、上乗せ・裁量的な時間への活用など）を整理し、先生の仕事への影響の見方と、現場で確認したいことをまとめます。]]></description>
-	</item>
-	<item>
-		<title>次期学習指導要領 教員 どうなる｜検討状況と、現場の先生が今から確認したいこと【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-jiki-gakushu-shidoyoryo-junbi/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 08:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-jiki-gakushu-shidoyoryo-junbi/</guid>
-		<description><![CDATA[次期学習指導要領の検討状況を、文部科学省の資料にもとづいて整理。諮問の検討事項、授業時数の考え方、スケジュールの見通しと、現場の先生が今から確認したいこと、働き方への影響の見方をまとめます。]]></description>
 	</item>
 </channel>
 </rss>
