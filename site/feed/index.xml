@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Tue, 15 Dec 2026 22:50:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 22:51:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 土日 休めない｜休日出勤が続く理由と、休みを守る進め方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-donichi-yasumenai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 22:51:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-donichi-yasumenai/</guid>
+		<description><![CDATA[教員が土日に休めない理由を、文部科学省の勤務実態調査をもとに整理。休日の仕事の棚卸し、休日を守る具体策、管理職への相談例文、続けるか変えるかの選択肢まで解説します。]]></description>
+	</item>
 	<item>
 		<title>教員 定時 帰れない｜毎日遅くなる理由と、帰る時間を守る進め方【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-teiji-kaerenai/</link>
@@ -85,15 +94,6 @@
 		<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-freelance-kyoshi-seren/</guid>
 		<description><![CDATA[公立小学校の教員を5年目で退職し、フリーランス教師としてNIJINに参画した菊地世恋さんのインタビュー。メタバース担任と企業連携の「二刀流」を選んだ理由と、これから創りたい教育を本人の言葉で紹介します。]]></description>
-	</item>
-	<item>
-		<title>教員 会議 多すぎる｜職員会議・学年会で時間が消える理由と、減らす進め方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-kaigi-ooi-tsurai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 23:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-kaigi-ooi-tsurai/</guid>
-		<description><![CDATA[教員の会議が多すぎて授業準備ができないと悩む先生へ。職員会議・学年会・分掌会議が増える理由、会議を減らす・短くする具体策、管理職への提案の仕方、変わらないときの選択肢を整理します。]]></description>
 	</item>
 </channel>
 </rss>
