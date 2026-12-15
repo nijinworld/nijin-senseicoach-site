@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Tue, 15 Dec 2026 22:51:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 22:52:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 持ち帰り仕事｜家でも仕事が続く理由と、減らす進め方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-mochikaeri-shigoto/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 22:52:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-mochikaeri-shigoto/</guid>
+		<description><![CDATA[教員の持ち帰り仕事が減らない理由を、文部科学省の勤務実態調査をもとに整理。持ち帰りの棚卸し、減らす具体策、個人情報の扱い、続けるか変えるかの選択肢まで解説します。]]></description>
+	</item>
 	<item>
 		<title>教員 土日 休めない｜休日出勤が続く理由と、休みを守る進め方【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-donichi-yasumenai/</link>
@@ -86,14 +95,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-ijime-taio-tsurai/</guid>
 		<description><![CDATA[教員のいじめ対応がつらいと感じたときの考え方を整理。公的データと学校の組織対応の仕組み、今日からできる負担の分け方、休む・続ける・働き方を変える選択肢まで解説します。]]></description>
-	</item>
-	<item>
-		<title>フリーランス教師とは？元小学校教員が担任とビジネスの二刀流を選んだ理由</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-freelance-kyoshi-seren/</link>
-		<dc:creator><![CDATA[菊地 世恋]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-freelance-kyoshi-seren/</guid>
-		<description><![CDATA[公立小学校の教員を5年目で退職し、フリーランス教師としてNIJINに参画した菊地世恋さんのインタビュー。メタバース担任と企業連携の「二刀流」を選んだ理由と、これから創りたい教育を本人の言葉で紹介します。]]></description>
 	</item>
 </channel>
 </rss>
