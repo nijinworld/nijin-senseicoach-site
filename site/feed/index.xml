@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Wed, 16 Dec 2026 22:33:00 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 22:34:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>卒業アルバム 担任の言葉｜例文と書き方、避けたい表現【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/sotsugyo-album-tannin-message/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 22:34:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/sotsugyo-album-tannin-message/</guid>
+		<description><![CDATA[卒業アルバムの担任メッセージの書き方を解説。場面・良さ・願いの3ステップ、小中高の例文、避けたい表現、提出前のチェックリストをまとめます。]]></description>
+	</item>
 	<item>
 		<title>学級じまい 中学校｜最後の学活の進め方とアイデア、担任の言葉【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-gakkyu-jimai-chugakko/</link>
@@ -87,14 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-jinji-hyoka-shikumi/</guid>
 		<description><![CDATA[教員の人事評価の仕組みを解説。能力評価と業績評価、B・C評価の意味、昇給や勤勉手当への反映、開示や苦情申出の確認方法を公開資料をもとに整理します。]]></description>
-	</item>
-	<item>
-		<title>教員から美容業界へ転職｜中学校教員を3年で辞めた青田梨沙のキャリア体験談</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-biyo-gyokai-tenshoku/</link>
-		<dc:creator><![CDATA[青田 梨沙]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-biyo-gyokai-tenshoku/</guid>
-		<description><![CDATA[中学校の英語教員から美容業界へ転職した青田梨沙の体験談。退職の理由、人との出会い、異業種での経験、福島での教育と地方創生への展望を紹介します。]]></description>
 	</item>
 </channel>
 </rss>
