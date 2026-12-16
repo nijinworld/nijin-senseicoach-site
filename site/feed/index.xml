@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Wed, 16 Dec 2026 22:32:00 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 22:33:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>学級じまい 中学校｜最後の学活の進め方とアイデア、担任の言葉【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-gakkyu-jimai-chugakko/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 22:33:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-gakkyu-jimai-chugakko/</guid>
+		<description><![CDATA[中学校の学級じまいの進め方を解説。2月からの準備、負担の小さいアイデア、最後の学活の組み立て例、担任の言葉の例文、参加が苦手な生徒への配慮をまとめます。]]></description>
+	</item>
 	<item>
 		<title>高校入試 調査書 書き方｜中学校の先生向け作成の流れと点検【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-koko-nyushi-chosasho/</link>
@@ -86,15 +95,6 @@
 		<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-biyo-gyokai-tenshoku/</guid>
 		<description><![CDATA[中学校の英語教員から美容業界へ転職した青田梨沙の体験談。退職の理由、人との出会い、異業種での経験、福島での教育と地方創生への展望を紹介します。]]></description>
-	</item>
-	<item>
-		<title>教員 日曜の夜 憂うつ｜月曜が来るのがつらいときの整え方と選択肢【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-nichiyo-yuutsu/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 22:52:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-nichiyo-yuutsu/</guid>
-		<description><![CDATA[教員が日曜の夜に憂うつになる理由を、勤務実態調査の公的データとあわせて整理。不安の書き出し、金曜の準備、医療機関に相談したい目安、続けるか変えるかの選択肢まで解説します。]]></description>
 	</item>
 </channel>
 </rss>
