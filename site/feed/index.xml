@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Thu, 17 Dec 2026 21:40:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 21:50:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 意向調査 書き方｜担任・校務分掌・異動・退職の希望の伝え方と例文【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-iko-chosa-kakikata/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:50:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-iko-chosa-kakikata/</guid>
+		<description><![CDATA[教員の来年度の意向調査（希望調書）の書き方を整理。担任・学年・校務分掌・異動の希望理由の例文、時短や退職を考えているときの伝え方、提出前の確認点をまとめます。]]></description>
+	</item>
 	<item>
 		<title>3学期 始業式 担任の話｜学年別の例文と話す順番・休み明けの配慮【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-3gakki-shigyoshiki-hanashi/</link>
@@ -87,15 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-influenza-kyuka/</guid>
 		<description><![CDATA[教員がインフルエンザにかかったら何日休むのか。児童生徒の出席停止基準との違い、病気休暇・年休の扱い、必要な書類の例、急な引き継ぎのコツを公的資料をもとに整理します。]]></description>
-	</item>
-	<item>
-		<title>教員 子の看護休暇｜対象は何年生まで？日数・使える場面と取りづらいときの考え方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-ko-no-kango-kyuka/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-ko-no-kango-kyuka/</guid>
-		<description><![CDATA[教員の子の看護休暇（子の看護等休暇）を整理。対象の学年、年間の日数、学級閉鎖や入学式で使えるか、自治体による違い、休みづらいときの考え方を公的資料をもとに解説します。]]></description>
 	</item>
 </channel>
 </rss>
