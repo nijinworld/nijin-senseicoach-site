@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Wed, 16 Dec 2026 22:34:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 21:30:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 再任用｜希望調査の前に知りたい種類・働き方・講師との違い【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-sainin-yo/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 21:30:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-sainin-yo/</guid>
+		<description><![CDATA[教員の再任用を整理。定年前再任用短時間勤務と暫定再任用の違い、講師との違い、給与や年金の確認点、希望理由の書き方、再任用以外の選択肢まで、公的資料をもとに解説します。]]></description>
+	</item>
 	<item>
 		<title>卒業アルバム 担任の言葉｜例文と書き方、避けたい表現【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/sotsugyo-album-tannin-message/</link>
@@ -87,15 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-nendomatsu-isogashii/</guid>
 		<description><![CDATA[教員の年度末が忙しい理由と、やることの整理、逆算スケジュール、分担の相談の伝え方を解説。公的調査のデータと、心身が限界に近いときの対処もまとめます。]]></description>
-	</item>
-	<item>
-		<title>教員 人事評価｜B・C評価の意味と給与への影響、納得できないときの確認【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-jinji-hyoka-shikumi/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 21:20:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-jinji-hyoka-shikumi/</guid>
-		<description><![CDATA[教員の人事評価の仕組みを解説。能力評価と業績評価、B・C評価の意味、昇給や勤勉手当への反映、開示や苦情申出の確認方法を公開資料をもとに整理します。]]></description>
 	</item>
 </channel>
 </rss>
