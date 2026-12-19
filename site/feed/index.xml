@@ -5,8 +5,35 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Thu, 17 Dec 2026 21:50:00 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 06:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 人手不足 辞めたい｜欠員のなかで働くしんどさの整理と、迷惑をかけたくない気持ちとの向き合い方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-hitode-fusoku-yametai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-hitode-fusoku-yametai/</guid>
+		<description><![CDATA[教員の人手不足・欠員のなかで「辞めたいけれど迷惑をかけそうで言えない」と悩む先生へ。国の調査データをもとに、負担の整理と、続ける・休む・学校の外へという選択肢をまとめます。]]></description>
+	</item>
+	<item>
+		<title>教員 校務分掌 多すぎ つらい｜負担の整理と、管理職への相談の仕方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-komu-bunsho-ooi-tsurai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-komu-bunsho-ooi-tsurai/</guid>
+		<description><![CDATA[教員の校務分掌が多すぎてつらいとき、負担を量・役割・やり方に分けて整理する方法と、管理職への相談の仕方をまとめます。令和4年度の勤務実態調査も参考に、続ける・変えるの選択肢も紹介。]]></description>
+	</item>
+	<item>
+		<title>教員 冬休み明け 行きたくない｜始業式前の憂うつを軽くする準備と、つらさが続くときの考え方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-fuyuyasumi-ake-ikitakunai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-fuyuyasumi-ake-ikitakunai/</guid>
+		<description><![CDATA[教員の冬休み明けに「学校に行きたくない」と感じる理由を整理し、始業式前にできる準備と、つらさが続くときの休み方・相談の目安をまとめます。国の調査データつき。]]></description>
+	</item>
 	<item>
 		<title>教員 意向調査 書き方｜担任・校務分掌・異動・退職の希望の伝え方と例文【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-iko-chosa-kakikata/</link>
@@ -69,33 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/koko-kyugi-taikai/</guid>
 		<description><![CDATA[高校の球技大会の種目の決め方、準備スケジュール、当日の運営、けがの対応と安全確認を担当の先生向けに解説。生徒の実行委員との分担も整理します。]]></description>
-	</item>
-	<item>
-		<title>中学校 成績処理｜3観点の整理と流れ、ミスを防ぐ方法【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-chugakko-seiseki-shori/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:30:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-chugakko-seiseki-shori/</guid>
-		<description><![CDATA[中学校の成績処理の流れを、3観点の整理、表計算ソフトでの管理、ミスを防ぐ確認、締め切りからの逆算まで解説。忙しい学期末の段取りに役立ちます。]]></description>
-	</item>
-	<item>
-		<title>教員 自己申告書 書き方｜目標と振り返りの例文、面談で伝えること【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-jiko-shinkokusho-kakikata/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:20:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-jiko-shinkokusho-kakikata/</guid>
-		<description><![CDATA[教員の自己申告書の書き方を整理。目標は何をどう書くか、言い換えの例、成果と課題の振り返りの順番、面談で伝えること、書き出した強みの活かし方まで公的資料をもとに解説します。]]></description>
-	</item>
-	<item>
-		<title>教員のインフルエンザ休暇は何日？病休・年休の扱いと引き継ぎ【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-influenza-kyuka/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:10:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-influenza-kyuka/</guid>
-		<description><![CDATA[教員がインフルエンザにかかったら何日休むのか。児童生徒の出席停止基準との違い、病休（病気休暇）・年休の扱い、必要な書類の例、急な引き継ぎのコツを公的資料をもとに整理します。]]></description>
 	</item>
 </channel>
 </rss>
