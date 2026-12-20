@@ -5,8 +5,35 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Sat, 19 Dec 2026 06:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 02:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>高校教員 転職｜進路指導・教科の専門性を活かせる転職先と選び方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-koko-tenshoku/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 02:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-koko-tenshoku/</guid>
+		<description><![CDATA[高校教員の転職を考えたとき、進路指導・教科の専門性・部活動の経験はどう活きるのか。公的データ、選択肢の整理、転職先の方向性、仕事が自分に合うかの確かめ方をまとめました。]]></description>
+	</item>
+	<item>
+		<title>中学校教員 転職｜部活動・生徒指導の経験を活かせる転職先と進め方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-chugakko-tenshoku/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-chugakko-tenshoku/</guid>
+		<description><![CDATA[中学校教員の転職を考えたとき、部活動・生徒指導・進路指導の経験はどう活きるのか。公的データ、続ける・休む・転職の選択肢、転職先の方向性、迷ったときの決め方を整理しました。]]></description>
+	</item>
+	<item>
+		<title>小学校教員 転職｜担任経験を活かせる転職先と、動く前の整理ポイント【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-shogakko-tenshoku/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-shogakko-tenshoku/</guid>
+		<description><![CDATA[小学校教員の転職を考えたとき、担任の経験はどこで活きるのか。公的データ、続ける・休む・転職の選択肢、転職先の方向性、進め方の7ステップ、動く前に整理したいことをまとめました。]]></description>
+	</item>
 	<item>
 		<title>教員 人手不足 辞めたい｜欠員のなかで働くしんどさの整理と、迷惑をかけたくない気持ちとの向き合い方【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-hitode-fusoku-yametai/</link>
@@ -69,33 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/sotsugyo-album-tannin-message/</guid>
 		<description><![CDATA[卒業アルバムの担任メッセージの書き方を解説。場面・良さ・願いの3ステップ、小中高の例文、避けたい表現、提出前のチェックリストをまとめます。]]></description>
-	</item>
-	<item>
-		<title>学級じまい 中学校｜最後の学活の進め方とアイデア、担任の言葉【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-gakkyu-jimai-chugakko/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:33:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-gakkyu-jimai-chugakko/</guid>
-		<description><![CDATA[中学校の学級じまいの進め方を解説。2月からの準備、負担の小さいアイデア、最後の学活の組み立て例、担任の言葉の例文、参加が苦手な生徒への配慮をまとめます。]]></description>
-	</item>
-	<item>
-		<title>高校入試 調査書 書き方｜中学校の先生向け作成の流れと点検【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-koko-nyushi-chosasho/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:32:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-koko-nyushi-chosasho/</guid>
-		<description><![CDATA[高校入試の調査書の書き方を中学校の先生向けに解説。作成の流れ、所見の書き方と例文、複数人での点検方法を、公的な調査資料をもとに整理します。]]></description>
-	</item>
-	<item>
-		<title>高校 球技大会｜種目の決め方と準備・運営、安全の確認【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/koko-kyugi-taikai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 22:31:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/koko-kyugi-taikai/</guid>
-		<description><![CDATA[高校の球技大会の種目の決め方、準備スケジュール、当日の運営、けがの対応と安全確認を担当の先生向けに解説。生徒の実行委員との分担も整理します。]]></description>
 	</item>
 </channel>
 </rss>
