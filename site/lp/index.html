@@ -112,66 +112,145 @@ gtag('config', 'G-FNNWKSZCK5');
 </div>
 
 <!-- ========== 01.5 先生キャリアコーチとは？ ========== -->
+<section class="scc-about" aria-labelledby="scc-about-ttl">
 <style>
-.scc-about{background:#fff;padding:128px clamp(20px,4vw,40px) 136px}
+.scc-about{position:relative;background:#fff;padding:112px clamp(20px,4vw,40px) 0;overflow:hidden;font-family:"Noto Sans JP","Hiragino Sans",sans-serif;color:#1A1A1A}
 .scc-about *{box-sizing:border-box}
-.scc-in{max-width:1080px;margin:0 auto}
-.scc-ttl{display:flex;align-items:center;gap:14px;margin:0 0 36px;font-size:15px;font-weight:700;letter-spacing:.08em;color:#2C9E82}
-.scc-ttl::before{content:"";width:28px;height:2px;background:#2C9E82}
-.scc-copy{margin:0;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:#1A1A1A}
-.scc-copy .l1{display:block;font-size:clamp(34px,5.2vw,68px);color:#2C9E82}
-.scc-copy .l1 em{font-style:normal;color:#2C9E82}
-.scc-copy .l2{display:block;margin-top:10px;font-size:clamp(20px,2.4vw,30px);font-weight:500;color:#1A1A1A}
 .scc-about .nb{display:inline-block}
-.scc-lead{margin:36px 0 0;font-size:16px;line-height:2.05;color:#555}
-.scc-steps{list-style:none;margin:96px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:scc}
-.scc-step{position:relative;padding:0 28px;text-align:center}
-.scc-step:not(:last-child)::after{content:"";position:absolute;top:64px;left:calc(50% + 84px);right:calc(-50% + 84px);border-top:2px dashed #BFE3D9}
-.scc-step:not(:last-child)::before{content:"";position:absolute;top:58px;right:calc(-50% + 84px + 2px);width:10px;height:10px;border-top:2px solid #2C9E82;border-right:2px solid #2C9E82;transform:rotate(45deg);z-index:1}
-.scc-ill{display:block;width:128px;height:128px;margin:0 auto}
-.scc-num{display:block;margin:28px 0 6px;font:500 13px Inter,sans-serif;letter-spacing:.12em;color:#2C9E82}
-.scc-step h3{margin:0 0 12px;font-size:26px;font-weight:700;letter-spacing:.04em;color:#1A1A1A}
-.scc-step p{margin:0;font-size:15px;line-height:1.9;color:#555}
-@media(max-width:768px){
-.scc-about{padding:88px 24px 96px}
+.scc-in{max-width:1080px;margin:0 auto;position:relative;z-index:1}
+.scc-ttl{display:flex;align-items:center;gap:14px;margin:0 0 40px;font-size:15px;font-weight:700;letter-spacing:.08em;color:#2C9E82}
+.scc-ttl::before{content:"";width:28px;height:2px;background:#2C9E82}
+.scc-ttl small{font-size:12px;letter-spacing:.22em;font-weight:700;color:#2C9E82;opacity:.85;margin-left:2px}
+.scc-top{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(32px,5vw,64px);align-items:center}
+.scc-cat{display:inline-block;margin:0 0 20px;padding:7px 18px;border-radius:999px;background:#EEF7F4;color:#1F7A63;font-size:14px;font-weight:700;letter-spacing:.06em}
+.scc-copy{margin:0;font-weight:700;line-height:1.5;letter-spacing:.01em;font-size:clamp(26px,3.5vw,42px);color:#1A1A1A}
+.scc-copy em{font-style:normal;color:#2C9E82}
+.scc-desc{margin:28px 0 0}
+.scc-desc p{margin:0 0 14px;font-size:16px;line-height:2;color:#555}
+.scc-desc p:last-child{margin-bottom:0}
+.scc-desc strong{color:#1A1A1A;font-weight:700}
+.scc-pts{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.scc-pts li{display:flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid #CFE6DE;border-radius:999px;background:#fff;font-size:14px;font-weight:700;color:#1F5C4A}
+.scc-pts li::before{content:"";width:7px;height:7px;border-radius:50%;background:#2C9E82}
+.scc-vis{position:relative;padding:0 0 34px 28px}
+.scc-vis::before{content:"";position:absolute;left:0;top:34px;right:34px;bottom:0;background:#E3F2EC;border-radius:96px 10px 96px 10px;z-index:0}
+.scc-main{position:relative;z-index:1;margin:0;border-radius:96px 10px 96px 10px;overflow:hidden;aspect-ratio:7/5;background:#cfe6de;box-shadow:0 14px 36px rgba(31,92,74,.18)}
+.scc-main img{width:100%;height:100%;object-fit:cover;display:block}
+.scc-tag{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;padding:8px 14px 8px 8px;border-radius:14px;background:#fff;box-shadow:0 8px 24px rgba(26,26,26,.14);font-size:13px;font-weight:700;line-height:1.35;color:#1A1A1A}
+.scc-tag img{width:56px;height:56px;border-radius:10px;object-fit:cover;display:block;flex:none}
+.scc-tag small{display:block;font-size:10px;letter-spacing:.14em;color:#2C9E82;font-weight:700}
+.scc-tag.t1{left:-4px;bottom:6px}
+.scc-tag.t2{right:-6px;bottom:-4px}
+.scc-tag.t0{right:18px;top:-14px;padding:9px 16px;background:#1F4B3A;color:#fff;font-size:12px;letter-spacing:.08em}
+.scc-prog{margin:88px calc(50% - 50vw) 0;padding:80px clamp(20px,4vw,40px) 88px;background:#1F4B3A;color:#fff;position:relative}
+.scc-prog-in{max-width:1080px;margin:0 auto}
+.scc-prog-h{text-align:center;margin:0 0 48px}
+.scc-prog-h .en{display:block;font-size:12px;letter-spacing:.24em;color:#8FD3BE;font-weight:700;margin-bottom:12px}
+.scc-prog-h h3{margin:0;font-size:clamp(26px,3.6vw,42px);line-height:1.4;font-weight:700;letter-spacing:.02em}
+.scc-prog-h h3 em{font-style:normal;color:#7FD6BC}
+.scc-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:scc}
+.scc-step{position:relative;display:flex;flex-direction:column;padding:30px 26px 30px;border-radius:16px;background:#fff;color:#1A1A1A}
+.scc-step:not(:last-child)::after{content:"";position:absolute;top:50%;right:-17px;width:14px;height:14px;border-top:3px solid #7FD6BC;border-right:3px solid #7FD6BC;transform:translateY(-50%) rotate(45deg);z-index:2}
+.scc-sn{display:flex;align-items:baseline;gap:10px;margin:0 0 6px;color:#2C9E82;font-weight:700}
+.scc-sn b{font-size:13px;letter-spacing:.18em}
+.scc-sn span{font-size:40px;line-height:1;letter-spacing:-.02em;font-family:Inter,"Noto Sans JP",sans-serif}
+.scc-sv{margin:10px 0 6px;font-size:24px;font-weight:700;line-height:1.3;letter-spacing:.04em}
+.scc-sl{margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid #E3EFEA;font-size:15px;font-weight:700;color:#1F7A63;line-height:1.6}
+.scc-sb{list-style:none;margin:0;padding:0}
+.scc-sb li{position:relative;margin:0 0 10px;padding-left:22px;font-size:14.5px;line-height:1.7;color:#444}
+.scc-sb li:last-child{margin-bottom:0}
+.scc-sb li::before{content:"";position:absolute;left:2px;top:.5em;width:10px;height:6px;border-left:2.5px solid #2C9E82;border-bottom:2.5px solid #2C9E82;transform:rotate(-45deg)}
+.scc-fut{margin:56px auto 0;max-width:760px;text-align:center}
+.scc-fut-t{margin:0;font-size:clamp(20px,2.6vw,28px);line-height:1.7;font-weight:700;letter-spacing:.03em}
+.scc-fut-t .nb{display:inline-block}
+.scc-fut-s{margin:14px 0 0;font-size:15px;line-height:1.9;color:#CFE9DF}
+.scc-paths{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 0;padding:0;list-style:none}
+.scc-paths li{padding:8px 20px;border:1px solid rgba(255,255,255,.45);border-radius:999px;font-size:14px;font-weight:700}
+.scc-cta{display:inline-flex;align-items:center;gap:12px;margin-top:36px;padding:16px 34px;border-radius:999px;background:#fff;color:#1F4B3A;font-size:16px;font-weight:700;text-decoration:none;letter-spacing:.04em;transition:transform .2s,box-shadow .2s}
+.scc-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.scc-cta i{font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#2C9E82;color:#fff;font-size:14px}
+@media(max-width:860px){
+.scc-top{grid-template-columns:1fr;gap:44px}
+.scc-steps{grid-template-columns:1fr;gap:16px}
+.scc-step:not(:last-child)::after{top:auto;bottom:-14px;right:50%;transform:translateX(50%) rotate(135deg)}
+}
+@media(max-width:600px){
+.scc-about{padding-top:72px}
 .scc-ttl{margin-bottom:28px}
-.scc-copy .l1{font-size:7.4vw}
-.scc-copy .l2{margin-top:8px;font-size:20px}
-.scc-lead{margin-top:28px;font-size:15px;line-height:2}
-.scc-steps{grid-template-columns:1fr;margin-top:56px;gap:36px}
-.scc-step{display:grid;grid-template-columns:88px 1fr;column-gap:20px;align-items:center;padding:0;text-align:left}
-.scc-ill{width:88px;height:88px;grid-row:1 / span 3}
-.scc-num{margin:0 0 2px}
-.scc-step h3{margin:0 0 4px;font-size:22px}
-.scc-step:not(:last-child)::after{top:96px;left:43px;right:auto;bottom:-32px;border-top:0;border-left:2px dashed #BFE3D9}
-.scc-step:not(:last-child)::before{display:none}
+.scc-copy{font-size:25px;line-height:1.55}
+.scc-desc p{font-size:15px;line-height:1.95}
+.scc-pts li{font-size:13px;padding:8px 14px}
+.scc-vis{padding:0 0 30px 14px}
+.scc-vis::before,.scc-main{border-radius:56px 8px 56px 8px}
+.scc-vis::before{right:16px}
+.scc-tag{font-size:12px;padding:6px 12px 6px 6px}
+.scc-tag img{width:44px;height:44px}
+.scc-tag.t1{left:-2px;bottom:4px}
+.scc-tag.t2{right:-2px;bottom:-6px}
+.scc-tag.t0{right:10px;top:-14px}
+.scc-prog{margin-top:64px;padding:60px 20px 68px}
+.scc-prog-h{margin-bottom:34px}
+.scc-step{padding:26px 22px}
+.scc-sv{font-size:22px}
+.scc-fut{margin-top:44px}
+.scc-cta{width:100%;justify-content:center;padding:16px 20px}
 }
 </style>
-<section class="scc-about" aria-labelledby="scc-about-ttl">
 <div class="scc-in">
-<h2 id="scc-about-ttl" class="scc-ttl">先生キャリアコーチとは？</h2>
-<p class="scc-copy"><span class="l1"><span class="nb"><em>知って</em>、</span><span class="nb"><em>体験して</em>、</span><span class="nb"><em>選ぶ</em></span></span><span class="l2">キャリア支援プログラム</span></p>
-<p class="scc-lead"><span class="nb">先生を続けることも、</span><span class="nb">学校の外に踏み出すことも。</span><br><span class="nb">自分の可能性を広げ、</span><span class="nb">納得できるキャリアを</span><span class="nb">見つける場所です。</span></p>
+<h2 id="scc-about-ttl" class="scc-ttl anim-in">先生キャリアコーチとは？<small>ABOUT US</small></h2>
+<div class="scc-top">
+<div class="scc-txt">
+<p class="scc-cat">先生のためのキャリアスクール</p>
+<p class="scc-copy"><span class="nb">自分に合った仕事・</span><span class="nb">働き方を見つける、</span><br><span class="nb"><em>先生のための</em></span><span class="nb"><em>キャリアスクール。</em></span></p>
+<div class="scc-desc">
+<p><strong><span class="nb">先生キャリアコーチは、</span><span class="nb">現役教員のための</span><span class="nb">体験型キャリアスクールです。</span></strong></p>
+<p>自分自身の強みや価値観を知り、学校の外に広がる仕事や働き方を学ぶ。そして、興味を持った仕事を実際に体験する。</p>
+<p>キャリア教育と仕事体験、メンターによる伴走支援を通じて、自分に合った仕事・働き方を見つけていきます。</p>
+</div>
+<ul class="scc-pts">
+<li>現役の先生のためのスクール</li>
+<li>メンターが伴走</li>
+<li>転職を決めていなくてもOK</li>
+</ul>
+</div>
+<div class="scc-vis">
+<figure class="scc-main"><img src="/wp-content/uploads/2026/12/男女が話している様子.png" alt="メンターと先生がオフィスで話し合っている様子" width="1400" height="1000" loading="lazy"></figure>
+<span class="scc-tag t0">MENTOR × 先生</span>
+<div class="scc-tag t1"><img src="images/2a-why02.jpg" alt="" width="112" height="112" loading="lazy"><span><small>TALK</small>元教員との対話</span></div>
+<div class="scc-tag t2"><img src="/wp-content/uploads/2026/09/企業で働く男性.png" alt="" width="112" height="112" loading="lazy"><span><small>EXPERIENCE</small>仕事体験</span></div>
+</div>
+</div>
+<div class="scc-prog">
+<div class="scc-prog-in">
+<div class="scc-prog-h"><span class="en">PROGRAM</span><h3><em>知って</em>、<em>体験して</em>、<em>選ぶ</em>。</h3></div>
 <ol class="scc-steps">
 <li class="scc-step">
-<svg class="scc-ill" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><circle cx="64" cy="64" r="58" fill="#EEF7F4"/><g fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="58" cy="56" r="22" fill="#fff"/><path d="M74 72l18 18"/></g><path d="M58 45l3.4 7 7.6 1.1-5.5 5.3 1.3 7.6L58 62.4 51.2 66l1.3-7.6L47 53.1l7.6-1.1z" fill="#2C9E82"/><g fill="#2C9E82"><circle cx="96" cy="38" r="3"/><circle cx="34" cy="92" r="3"/><circle cx="100" cy="62" r="2"/></g></svg>
-<span class="scc-num">01</span>
-<h3>知る</h3>
-<p><span class="nb">自分の強みと、</span><span class="nb">社会の選択肢を知る。</span></p>
+<p class="scc-sn"><b>STEP</b><span>01</span></p>
+<p class="scc-sv">知る</p>
+<p class="scc-sl">自分と社会を知る。</p>
+<ul class="scc-sb"><li>自己理解・強みの発見</li><li>業界・職種についての学習</li><li>教員経験のビジネススキルへの翻訳</li><li>学校の外で働く元教員との対話</li></ul>
 </li>
 <li class="scc-step">
-<svg class="scc-ill" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><circle cx="64" cy="64" r="58" fill="#EEF7F4"/><path d="M68 34l30 8v52l-30 6z" fill="#2C9E82" opacity=".18"/><g fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 98V32h28v68"/><path d="M68 32l24 8v52l-24 8z" fill="#fff"/><path d="M28 100h72"/></g><circle cx="76" cy="68" r="2.6" fill="#1A1A1A"/><path d="M98 52l8-6M100 66h10M98 80l8 6" stroke="#2C9E82" stroke-width="2.5" stroke-linecap="round"/></svg>
-<span class="scc-num">02</span>
-<h3>体験する</h3>
-<p><span class="nb">学校の外の仕事に</span><span class="nb">挑戦する。</span></p>
+<p class="scc-sn"><b>STEP</b><span>02</span></p>
+<p class="scc-sv">体験する</p>
+<p class="scc-sl">自分の可能性を試す。</p>
+<ul class="scc-sb"><li>ビジネスの基礎学習</li><li>興味のある仕事の体験</li><li>企業や実務経験者との接点</li><li>仕事体験を通じたフィードバック</li></ul>
 </li>
 <li class="scc-step">
-<svg class="scc-ill" viewBox="0 0 128 128" aria-hidden="true" focusable="false"><circle cx="64" cy="64" r="58" fill="#EEF7F4"/><g fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 30v72"/><path d="M50 102h28"/><path d="M38 52h24v14H38l-8-7z" fill="#fff"/></g><path d="M66 36h26l8 7-8 7H66z" fill="#2C9E82" stroke="#2C9E82" stroke-width="2.5" stroke-linejoin="round"/><path d="M73 43l4 4 8-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<span class="scc-num">03</span>
-<h3>選ぶ</h3>
-<p><span class="nb">自分らしいキャリアを</span><span class="nb">決める。</span></p>
+<p class="scc-sn"><b>STEP</b><span>03</span></p>
+<p class="scc-sv">選ぶ</p>
+<p class="scc-sl">自分に合ったキャリアを見つける。</p>
+<ul class="scc-sb"><li>キャリアの選択肢の整理・比較</li><li>自分に合った仕事・働き方の具体化</li><li>キャリアの意思決定</li><li>今後の行動計画の作成</li></ul>
 </li>
 </ol>
+<div class="scc-fut">
+<p class="scc-fut-t"><span class="nb">先生を続けることも、</span><span class="nb">新しい道に進むことも。</span><br><span class="nb">自分のキャリアを、</span><span class="nb">自分の意思で選べるように。</span></p>
+<p class="scc-fut-s"><span class="nb">転職するかどうかを決めていなくても、</span><span class="nb">参加できます。</span></p>
+<ul class="scc-paths"><li>先生を続ける</li><li>学校の外へ踏み出す</li><li>複業・独立に挑戦する</li></ul>
+<a class="scc-cta" href="#program">プログラムを詳しく見る <i aria-hidden="true">→</i></a>
+</div>
+</div>
+</div>
 </div>
 </section>
 
@@ -360,7 +439,7 @@ gtag('config', 'G-FNNWKSZCK5');
 </div>
 
 <!-- ========== 07 3か月間のプログラム ========== -->
-<div style="background:#FAFAF8;padding:120px clamp(20px,4vw,40px) 0">
+<div id="program" style="background:#FAFAF8;padding:120px clamp(20px,4vw,40px) 0">
 <div style="max-width:960px;margin:0 auto">
 <p style="margin:0 0 18px;font:400 11px Inter,sans-serif;color:#888888;letter-spacing:.16em">PROGRAM</p>
 <h2 style="margin:0 0 64px;font-size:clamp(25px,4.17vw,60px);font-weight:700;line-height:1.2;letter-spacing:-.01em;color:#1A1A1A">3か月で広がる、<br><span style="color:#4FBEAA">あなたの可能性。</span></h2>
