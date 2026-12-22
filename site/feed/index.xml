@@ -5,8 +5,26 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Tue, 22 Dec 2026 03:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 勧奨退職とは｜普通退職（自己都合）との違いと、退職手当・手続きで確認したいこと【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-kansho-taishoku/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-kansho-taishoku/</guid>
+		<description><![CDATA[教員の勧奨退職とは何か。普通退職（自己都合）との違い、退職手当との関係、自分で選べるのか、確認先と聞き方、手続きの流れ、私立の場合の注意点を、国家公務員の退職手当の公表資料とあわせて整理します。]]></description>
+	</item>
+	<item>
+		<title>教員 転職 SPI｜必ず受ける？適性検査の種類と、教員が無理なく進める対策の順番【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-tenshoku-spi/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 05:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tenshoku-spi/</guid>
+		<description><![CDATA[教員から転職するときにSPIなどの適性検査は必ず受けるのか。検査の種類、教員出身者がつまずきやすい点、無理なく進める対策の順番、検査が苦手でも選べる道を、総務省の労働力調査とあわせて整理します。]]></description>
+	</item>
 	<item>
 		<title>教員 退職 挨拶｜子ども・保護者・職員室への伝え方と例文【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-taishoku-aisatsu/</link>
@@ -78,24 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-koko-tenshoku/</guid>
 		<description><![CDATA[高校教員の転職を考えたとき、進路指導・教科の専門性・部活動の経験はどう活きるのか。公的データ、選択肢の整理、転職先の方向性、仕事が自分に合うかの確かめ方をまとめました。]]></description>
-	</item>
-	<item>
-		<title>中学校教員 転職｜部活動・生徒指導の経験を活かせる転職先と進め方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-chugakko-tenshoku/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-chugakko-tenshoku/</guid>
-		<description><![CDATA[中学校教員の転職を考えたとき、部活動・生徒指導・進路指導の経験はどう活きるのか。公的データ、続ける・休む・転職の選択肢、転職先の方向性、迷ったときの決め方を整理しました。]]></description>
-	</item>
-	<item>
-		<title>小学校教員 転職｜担任経験を活かせる転職先と、動く前の整理ポイント【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-shogakko-tenshoku/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-shogakko-tenshoku/</guid>
-		<description><![CDATA[小学校教員の転職を考えたとき、担任の経験はどこで活きるのか。公的データ、続ける・休む・転職の選択肢、転職先の方向性、進め方の7ステップ、動く前に整理したいことをまとめました。]]></description>
 	</item>
 </channel>
 </rss>
