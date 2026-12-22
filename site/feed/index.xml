@@ -5,8 +5,26 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 03:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 退職 挨拶｜子ども・保護者・職員室への伝え方と例文【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-taishoku-aisatsu/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 03:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-taishoku-aisatsu/</guid>
+		<description><![CDATA[教員が退職するときの挨拶を、子ども・保護者・職員室（同僚・管理職）の相手別に整理。伝える順番と時期、退職理由の言い方、そのまま使える例文、挨拶のあとに考えたい次のキャリアまで、文部科学省の調査とあわせて解説します。]]></description>
+	</item>
+	<item>
+		<title>養護教諭 転職｜看護師免許の有無で変わる選択肢と、辞める前に整理したいこと【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-yogo-kyoyu-tenshoku/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-yogo-kyoyu-tenshoku/</guid>
+		<description><![CDATA[養護教諭の転職を考える先生へ。看護師免許の有無で変わる選択肢、保健室の経験が活きる場面、辞める前に整理したいこと、続ける・異動する・働き方を変える道まで、文部科学省の調査とあわせて整理しました。]]></description>
+	</item>
 	<item>
 		<title>教員 冬休み 転職活動｜2週間でできること・できないことと、3学期までの進め方【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-fuyuyasumi-tenshoku-katsudo/</link>
@@ -78,24 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-shogakko-tenshoku/</guid>
 		<description><![CDATA[小学校教員の転職を考えたとき、担任の経験はどこで活きるのか。公的データ、続ける・休む・転職の選択肢、転職先の方向性、進め方の7ステップ、動く前に整理したいことをまとめました。]]></description>
-	</item>
-	<item>
-		<title>教員 人手不足 辞めたい｜欠員のなかで働くしんどさの整理と、迷惑をかけたくない気持ちとの向き合い方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-hitode-fusoku-yametai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-hitode-fusoku-yametai/</guid>
-		<description><![CDATA[教員の人手不足・欠員のなかで「辞めたいけれど迷惑をかけそうで言えない」と悩む先生へ。国の調査データをもとに、負担の整理と、続ける・休む・学校の外へという選択肢をまとめます。]]></description>
-	</item>
-	<item>
-		<title>教員 校務分掌 多すぎ つらい｜負担の整理と、管理職への相談の仕方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-komu-bunsho-ooi-tsurai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-komu-bunsho-ooi-tsurai/</guid>
-		<description><![CDATA[教員の校務分掌が多すぎてつらいとき、負担を量・役割・やり方に分けて整理する方法と、管理職への相談の仕方をまとめます。令和4年度の勤務実態調査も参考に、続ける・変えるの選択肢も紹介。]]></description>
 	</item>
 </channel>
 </rss>
