@@ -10,7 +10,7 @@
 <meta property="og:description" content="先生キャリアコーチは、自分に合った仕事・働き方を見つけるための、先生のためのキャリアスクールです。学校の外にある可能性を知り、体験し、自分らしいキャリアを選ぶ。教員を続けることも、転職・複業・独立も含めて考えられます。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://senseicoach.nijin.co.jp/lp/">
-<meta property="og:image" content="https://senseicoach.nijin.co.jp/images/2026-12/top-og-v2.jpg">
+<meta property="og:image" content="https://senseicoach.nijin.co.jp/images/2026-12/top-og-v3.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -131,9 +131,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* ---------- 5-01. ファーストビュー ---------- */
 .hero { position: relative; min-height: min(820px, calc(100vh - var(--h-header))); display: flex; align-items: flex-end; background: #fff; overflow: hidden; }
-.hero__photo { position: absolute; inset: 0 0 0 37%; }
-.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 4% 20%; }
-.hero__photo::after { content: ""; position: absolute; inset: 0 0 0 -2px; background: linear-gradient(90deg, #fff 1%, rgba(255,255,255,.75) 18%, rgba(255,255,255,0) 44%); }
+.hero__photo { position: absolute; inset: 0; }
+.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 41% 20%; }
+.hero__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,255,255,.8) 0, rgba(255,255,255,.66) 32%, rgba(255,255,255,0) 62%); }
 .hero__body { position: relative; padding-block: 80px 52px; }
 .hero__cat { display: inline-block; padding: 7px 18px; background: var(--c-brand-dark); color: #fff; font-size: 20px; font-weight: 700; line-height: 1.5; }
 .hero__key { color: var(--c-brand-dark); }
@@ -343,7 +343,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .hero { min-height: 900px; }
   .hero__photo { inset: 0; }
   .hero__photo img { object-position: 30% 0; }
-  .hero__photo::after { background: linear-gradient(0deg, #fff 0, rgba(255,255,255,.94) 36%, rgba(255,255,255,0) 60%); }
+  .hero__photo::after { background: linear-gradient(0deg, rgba(255,255,255,.96) 0, rgba(255,255,255,.88) 38%, rgba(255,255,255,0) 56%); }
   .worry .head__title, .conclusion p { font-size: 34px; }
   .reasons { gap: 48px; }
   .reason h3 { font-size: 28px; }
@@ -518,7 +518,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
   <!-- 01 ファーストビュー -->
   <section class="hero" id="top">
-    <div class="hero__photo"><img src="/images/2026-12/top-hero-cafe.webp" alt="ノートパソコンを前に、相手の話を聞きながら対話するコーチ" width="2000" height="1336" fetchpriority="high"></div>
+    <picture class="hero__photo"><source media="(max-width: 1024px)" srcset="/images/2026-12/top-hero-cafe-sp.webp"><img src="/images/2026-12/top-hero-cafe-wide.webp" alt="ノートパソコンを前に、相手の話を聞きながら対話するコーチ" width="3100" height="1336" fetchpriority="high"></picture>
     <div class="inner hero__body">
       <p class="hero__cat">先生のためのキャリアスクール</p>
       <h1 class="hero__title"><span class="nb hero__key">自分に合った</span><br><span class="nb">仕事・働き方を見つける。</span></h1>
