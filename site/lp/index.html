@@ -10,7 +10,7 @@
 <meta property="og:description" content="先生キャリアコーチは、自分に合った仕事・働き方を見つけるための、先生のためのキャリアスクールです。学校の外にある可能性を知り、体験し、自分らしいキャリアを選ぶ。教員を続けることも、転職・複業・独立も含めて考えられます。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://senseicoach.nijin.co.jp/lp/">
-<meta property="og:image" content="https://senseicoach.nijin.co.jp/images/2026-12/top-og-v3.jpg">
+<meta property="og:image" content="https://senseicoach.nijin.co.jp/images/2026-12/top-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -66,12 +66,12 @@ gtag('config', 'G-FNNWKSZCK5');
   /* 形 */
   --r-card: 4px;
   --r-photo-card: 40px 0;
-  --h-header: 72px;
+  --h-header: 96px;
 }
 
 /* ---------- 2. ベース ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: var(--h-header); -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth;  -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; color: var(--c-ink); background: var(--c-white);
   font-family: var(--f-ja); font-size: var(--fs-body); line-height: 1.9; font-weight: 400;
@@ -117,26 +117,44 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .ph { display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; background: #E6ECEA; color: #4A5A55; font-size: var(--fs-small); line-height: 1.8; }
 
 /* ---------- 4. ヘッダー ---------- */
-.header { position: sticky; top: 0; z-index: 100; height: var(--h-header); background: #fff; display: flex; align-items: stretch; }
-.header__logo { display: flex; flex-direction: column; justify-content: center; padding-inline: 32px; line-height: 1.3; white-space: nowrap; }
-.logo__ja { font-size: 20px; font-weight: 700; letter-spacing: 0; }
-.logo__en { font-family: var(--f-en); font-size: 10px; letter-spacing: .14em; color: #666; }
-.nav { display: flex; align-items: stretch; flex: 1; }
-.nav__list { display: flex; align-items: center; gap: 32px; margin-left: 16px; font-size: 15px; font-weight: 500; }
-.nav__list a { padding-block: 10px; }
-.nav__list a:hover { color: var(--c-brand-dark); text-decoration: underline; text-underline-offset: 6px; }
-.nav__cta { margin-left: auto; display: flex; align-items: center; padding-inline: 36px; background: var(--c-brand-dark); color: #fff; font-size: 15px; font-weight: 700; }
-.nav__cta:hover { background: var(--c-ink); }
+/* リニューアル前のTOPと同じ：ヒーローの写真に重なる透明なバー */
+.header { position: absolute; inset: 0 0 auto; z-index: 100; height: var(--h-header); max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 20px; color: #fff; }
+.header__logo { display: flex; align-items: baseline; gap: 12px; white-space: nowrap; line-height: 1.3; }
+.logo__ja { font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+.logo__en { font-family: var(--f-en); font-size: 10px; letter-spacing: .14em; opacity: .7; }
+.nav { display: flex; align-items: center; gap: 28px; }
+.nav__list { display: flex; gap: 16px; font-size: 14px; letter-spacing: 0; white-space: nowrap; }
+.nav__list li { text-wrap: nowrap; }
+.nav__list a { display: block; padding-block: 10px; color: rgba(255,255,255,.9); }
+.nav__list a:hover { color: #fff; text-decoration: underline; text-underline-offset: 6px; }
+.nav__cta { display: flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 6px; background: var(--c-brand); color: #fff; font-size: 14px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
+.nav__cta span { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 3px; background: rgba(255,255,255,.22); font-size: 10px; }
+.nav__cta:hover { background: var(--c-brand-dark); }
 .menu-btn { display: none; }
+@media (max-width: 1260px) {
+  .menu-btn { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.5); border-radius: 6px; }
+  .menu-btn span { width: 22px; height: 2px; border-radius: 1px; background: currentColor; transition: transform .2s, opacity .2s; }
+  .menu-btn[aria-expanded="true"] { border-color: transparent; }
+  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .header.is-open { position: fixed; background: #fff; color: var(--c-ink); border-bottom: 1px solid #E0E0E0; }
+  .nav { display: none; }
+  .nav.is-open { position: fixed; inset: var(--h-header) 0 0; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 0 clamp(20px, 4vw, 40px) 40px; background: #fff; overflow-y: auto; }
+  .nav__list { flex-direction: column; gap: 0; font-size: 17px; font-weight: 500; }
+  .nav__list a { padding-block: 16px; color: var(--c-ink); border-bottom: 1px solid #F0F0F0; }
+  .nav__list a:hover { color: var(--c-brand-dark); }
+  .nav__cta { justify-content: center; margin-top: 28px; padding: 17px 22px; border-radius: 8px; font-size: 16px; font-weight: 700; }
+}
 
 /* ---------- 5-01. ファーストビュー ---------- */
-.hero { position: relative; min-height: min(820px, calc(100vh - var(--h-header))); display: flex; align-items: flex-end; background: #fff; overflow: hidden; }
-.hero__photo { position: absolute; inset: 0; }
-.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 41% 20%; }
-.hero__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255,255,255,.8) 0, rgba(255,255,255,.66) 32%, rgba(255,255,255,0) 62%); }
-.hero__body { position: relative; padding-block: 80px 52px; }
-.hero__cat { display: inline-block; padding: 7px 18px; background: var(--c-brand-dark); color: #fff; font-size: 20px; font-weight: 700; line-height: 1.5; }
-.hero__key { color: var(--c-brand-dark); }
+.hero { position: relative; min-height: min(892px, 100vh); display: flex; align-items: flex-end; background: #16211E; color: #fff; overflow: hidden; }
+.hero__photo { position: absolute; inset: 0 0 0 auto; width: 78%; }
+.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.hero__photo::after { content: ""; position: absolute; inset: 0 0 0 -3px;
+  background: linear-gradient(180deg, rgba(22,33,30,.6) 0, rgba(22,33,30,0) 18%), linear-gradient(90deg, #16211E 1%, rgba(22,33,30,.5) 22%, rgba(22,33,30,0) 45%), linear-gradient(0deg, rgba(22,33,30,.92) 0, rgba(22,33,30,.62) 34%, rgba(22,33,30,0) 66%); }
+.hero__body { position: relative; padding-block: 160px 72px; }
+.hero__cat { display: inline-block; padding: 7px 18px; background: #fff; color: var(--c-brand-dark); font-size: 20px; font-weight: 700; line-height: 1.5; }
 .hero__title { margin-top: 24px; font-size: var(--fs-h1); font-weight: 700; line-height: 1.4; letter-spacing: .04em; }
 .hero__sub { margin-top: 20px; font-size: 20px; font-weight: 500; line-height: 1.8; }
 .hero .btn { margin-top: 36px; }
@@ -310,7 +328,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .footer a:hover { text-decoration: underline; text-underline-offset: 5px; }
 .footer__top { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px; }
 .footer .logo__ja { font-size: 24px; display: block; }
-.footer .logo__en { color: #BBB; }
+.footer .logo__en { color: #BBB; opacity: 1; }
 .footer__mv { margin-top: 36px; }
 .footer__mv dt { font-family: var(--f-en); font-size: 13px; letter-spacing: .1em; color: #BBB; }
 .footer__mv dd { margin-bottom: 18px; font-size: 17px; font-weight: 700; line-height: 1.7; }
@@ -325,23 +343,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   :root { --fs-display: 76px; --fs-h1: 56px; }
 }
 @media (max-width: 1024px) {
-  :root { --fs-display: 60px; --fs-h1: 48px; --fs-h2: 40px; --gutter: 40px; --sp-section: 104px; --sp-head: 56px; --h-header: 64px; }
-  .header__logo { padding-inline: 24px; }
-  .menu-btn { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; width: 64px; margin-left: auto; background: var(--c-brand-dark); }
-  .menu-btn span { width: 24px; height: 2px; background: #fff; transition: transform .2s, opacity .2s; }
-  .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
-  .menu-btn[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-  .menu-btn[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
-  .nav { display: none; position: fixed; inset: var(--h-header) 0 0; background: #fff; flex-direction: column; padding: 24px var(--gutter) 40px; overflow-y: auto; }
-  .nav.is-open { display: flex; }
-  .nav__list { flex-direction: column; align-items: stretch; gap: 0; margin: 0; font-size: 18px; font-weight: 700; }
-  .nav__list a { display: block; padding-block: 20px; border-bottom: 1px solid var(--c-line); }
-  .nav__cta { margin: 32px 0 0; justify-content: center; min-height: 64px; font-size: 17px; border-radius: var(--r-card); }
-
-  .hero { min-height: 900px; }
-  .hero__photo { inset: 0; }
-  .hero__photo img { object-position: 30% 0; }
-  .hero__photo::after { background: linear-gradient(0deg, rgba(255,255,255,.96) 0, rgba(255,255,255,.88) 38%, rgba(255,255,255,0) 56%); }
+  :root { --fs-display: 60px; --fs-h1: 48px; --fs-h2: 40px; --gutter: 40px; --sp-section: 104px; --sp-head: 56px; --h-header: 88px; }
+  .hero { min-height: 800px; }
   .worry .head__title, .conclusion p { font-size: 34px; }
   .reasons { gap: 48px; }
   .reason h3 { font-size: 28px; }
@@ -365,20 +368,22 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .footer__brand { grid-column: 1 / -1; }
 }
 @media (max-width: 767px) {
-  :root { --fs-display: 42px; --fs-h1: 34px; --fs-h2: 31px; --fs-lead: 16px; --gutter: 24px; --sp-section: 80px; --sp-head: 40px; --r-photo-card: 30px 0; --h-header: 60px; }
+  :root { --fs-display: 42px; --fs-h1: 34px; --fs-h2: 31px; --fs-lead: 16px; --gutter: 24px; --sp-section: 80px; --sp-head: 40px; --r-photo-card: 30px 0; --h-header: 72px; }
   .sp-only { display: inline; }
   body { letter-spacing: .02em; }
-  .header__logo { padding-inline: 20px; }
   .logo__ja { font-size: 18px; }
-  .menu-btn { width: 60px; }
+  .header__logo { gap: 8px; }
+  .logo__en { font-size: 9px; letter-spacing: .1em; }
   .head__en { font-size: 13px; margin-bottom: 16px; }
   .head__title { letter-spacing: .03em; }
   .head__lead { margin-top: 20px; }
   .btn { width: 100%; min-width: 0; min-height: 64px; padding-inline: 24px 22px; font-size: 17px; }
   .cta-row { margin-top: 48px; }
 
-  .hero { min-height: calc(100svh - var(--h-header)); max-height: 780px; }
+  .hero { min-height: 100svh; max-height: 840px; }
+  .hero__photo { width: 100%; }
   .hero__photo img { object-position: 29% 0; }
+  .hero__photo::after { background: linear-gradient(180deg, rgba(22,33,30,.6) 0, rgba(22,33,30,0) 18%), linear-gradient(0deg, rgba(22,33,30,.95) 0, rgba(22,33,30,.8) 40%, rgba(22,33,30,0) 72%); }
   .hero__body { padding-block: 40px 32px; }
   .hero__cat { font-size: 15px; padding: 5px 12px; }
   .hero__title { margin-top: 14px; letter-spacing: .01em; font-size: min(34px, 7.8vw); }
@@ -504,11 +509,15 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span><span></span></button>
   <nav class="nav" id="nav" aria-label="メインメニュー">
     <ul class="nav__list">
-      <li><a href="#about">サービス紹介</a></li>
-      <li><a href="#program">プログラム</a></li>
-      <li><a href="#coach">コーチ・メンター</a></li>
+      <li><a href="/lp/message.html">代表の想い</a></li>
+      <li><a href="/lp/service.html">プログラム内容</a></li>
+      <li><a href="/lp/voice.html">受講者の声</a></li>
+      <li><a href="/lp/member.html">メンバー紹介</a></li>
+      <li><a href="/lp/flow.html">ご利用の流れ</a></li>
+      <li><a href="/lp/faq.html">よくある質問</a></li>
+      <li><a href="/lp/column.html">コラム</a></li>
     </ul>
-    <a class="nav__cta" href="/lp/apply.html">無料キャリア相談</a>
+    <a class="nav__cta" href="/lp/apply.html">無料キャリア相談<span aria-hidden="true">→</span></a>
   </nav>
 </header>
 
@@ -516,10 +525,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
   <!-- 01 ファーストビュー -->
   <section class="hero" id="top">
-    <picture class="hero__photo"><source media="(max-width: 1024px)" srcset="/images/2026-12/top-hero-cafe-sp.webp"><img src="/images/2026-12/top-hero-cafe-wide.webp" alt="ノートパソコンを前に、相手の話を聞きながら対話するコーチ" width="3100" height="1336" fetchpriority="high"></picture>
+    <div class="hero__photo"><img src="/images/2026-12/top-hero.webp" alt="ノートパソコンを前に、相手の話を聞きながら対話するコーチ" width="2000" height="1336" fetchpriority="high"></div>
     <div class="inner hero__body">
       <p class="hero__cat">先生のためのキャリアスクール</p>
-      <h1 class="hero__title"><span class="nb hero__key">自分に合った</span><br><span class="nb">仕事・働き方を見つける。</span></h1>
+      <h1 class="hero__title"><span class="nb">自分に合った</span><br><span class="nb">仕事・働き方を見つける。</span></h1>
       <p class="hero__sub">学校の外にある可能性を知り、体験し、<br class="sp-only">自分らしいキャリアを選ぶ。</p>
       <a class="btn" href="/lp/apply.html">無料キャリア相談に申し込む</a>
     </div>
@@ -1004,8 +1013,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   /* モバイルメニュー */
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('nav');
+  var header = document.querySelector('.header');
   function setMenu(open) {
     nav.classList.toggle('is-open', open);
+    header.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
     document.body.style.overflow = open ? 'hidden' : '';
@@ -1015,7 +1026,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); btn.focus(); }
   });
-  window.matchMedia('(min-width: 1025px)').addEventListener('change', function () { setMenu(false); });
+  window.matchMedia('(min-width: 1261px)').addEventListener('change', function () { setMenu(false); });
 
   /* カリキュラム詳細（スマートフォンのみ開閉） */
   document.querySelectorAll('.phase__toggle').forEach(function (b) {
