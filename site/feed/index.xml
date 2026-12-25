@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Fri, 25 Dec 2026 02:00:00 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 特別休暇 種類｜取れる休暇の一覧と申請前の確認ポイント【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-tokubetsu-kyuka-shurui/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tokubetsu-kyuka-shurui/</guid>
+		<description><![CDATA[教員の特別休暇にはどんな種類がある？年次有給休暇・病気休暇との違い、産前産後・子の看護・介護・忌引などの考え方、申請前に確認したい3つのポイントを整理します。]]></description>
+	</item>
 	<item>
 		<title>教員 辞めたい 気持ち 整理｜書き出しで見えてくる5つの問いと次の一歩【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-yametai-kimochi-seiri/</link>
@@ -86,15 +95,6 @@
 		<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-chiikiokoshi-kyoryokutai-tenshoku/</guid>
 		<description><![CDATA[中学校教師を29歳で退職し、海外への旅を経て地域おこし協力隊となった横田健人さん。教員を辞めた理由、転職までの経緯、ユースワーカーとして中高生の居場所をつくる現在の仕事や働き方について伺いました。]]></description>
-	</item>
-	<item>
-		<title>教員 休日出勤 代休｜土日の部活・行事は振替できる？確認したい制度と相談先【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-kyujitsu-shukkin-daikyu/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-kyujitsu-shukkin-daikyu/</guid>
-		<description><![CDATA[教員の休日出勤（土日の部活動・行事・研修）は代休や振替で休めるのか。週休日の振替の考え方、休日手当が出ない仕組み、確認する相手と伝え方を、文部科学省の勤務実態調査やQ&Aをもとに整理します。]]></description>
 	</item>
 </channel>
 </rss>
