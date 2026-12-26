@@ -117,22 +117,22 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .ph { display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; background: #E6ECEA; color: #4A5A55; font-size: var(--fs-small); line-height: 1.8; }
 
 /* ---------- 4. ヘッダー ---------- */
-/* リニューアル前のTOPと同じ：ヒーローの写真に重なる透明なバー */
-.header { position: absolute; inset: 0 0 auto; z-index: 100; height: var(--h-header); max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 20px; color: #fff; }
+/* リニューアル前のTOPと同じ：ヒーローに重なる透明なバー（明るい背景に合わせて文字色は黒） */
+.header { position: absolute; inset: 0 0 auto; z-index: 100; height: var(--h-header); max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--c-ink); }
 .header__logo { display: flex; align-items: baseline; gap: 12px; white-space: nowrap; line-height: 1.3; }
 .logo__ja { font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
 .logo__en { font-family: var(--f-en); font-size: 10px; letter-spacing: .14em; opacity: .7; }
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav__list { display: flex; gap: 16px; font-size: 14px; letter-spacing: 0; white-space: nowrap; }
 .nav__list li { text-wrap: nowrap; }
-.nav__list a { display: block; padding-block: 10px; color: rgba(255,255,255,.9); }
-.nav__list a:hover { color: #fff; text-decoration: underline; text-underline-offset: 6px; }
+.nav__list a { display: block; padding-block: 10px; color: var(--c-ink); }
+.nav__list a:hover { color: var(--c-brand-dark); text-decoration: underline; text-underline-offset: 6px; }
 .nav__cta { display: flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 6px; background: var(--c-brand); color: #fff; font-size: 14px; font-weight: 500; line-height: 1.5; white-space: nowrap; }
 .nav__cta span { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 3px; background: rgba(255,255,255,.22); font-size: 10px; }
 .nav__cta:hover { background: var(--c-brand-dark); }
 .menu-btn { display: none; }
 @media (max-width: 1260px) {
-  .menu-btn { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; flex: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.5); border-radius: 6px; }
+  .menu-btn { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; flex: none; width: 44px; height: 44px; border: 1px solid #C9D3CF; border-radius: 6px; }
   .menu-btn span { width: 22px; height: 2px; border-radius: 1px; background: currentColor; transition: transform .2s, opacity .2s; }
   .menu-btn[aria-expanded="true"] { border-color: transparent; }
   .menu-btn[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -148,16 +148,17 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 
 /* ---------- 5-01. ファーストビュー ---------- */
-.hero { position: relative; min-height: min(892px, 100vh); display: flex; align-items: flex-end; background: #16211E; color: #fff; overflow: hidden; }
-.hero__photo { position: absolute; inset: 0 0 0 auto; width: 78%; }
-.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
-.hero__photo::after { content: ""; position: absolute; inset: 0 0 0 -3px;
-  background: linear-gradient(180deg, rgba(22,33,30,.6) 0, rgba(22,33,30,0) 18%), linear-gradient(90deg, #16211E 1%, rgba(22,33,30,.5) 22%, rgba(22,33,30,0) 45%), linear-gradient(0deg, rgba(22,33,30,.92) 0, rgba(22,33,30,.62) 34%, rgba(22,33,30,0) 66%); }
-.hero__body { position: relative; padding-block: 160px 72px; }
-.hero__cat { display: inline-block; padding: 7px 18px; background: #fff; color: var(--c-brand-dark); font-size: 20px; font-weight: 700; line-height: 1.5; }
-.hero__title { margin-top: 24px; font-size: var(--fs-h1); font-weight: 700; line-height: 1.4; letter-spacing: .04em; }
-.hero__sub { margin-top: 20px; font-size: 20px; font-weight: 500; line-height: 1.8; }
-.hero .btn { margin-top: 36px; }
+.hero { background: #FFFCF5; }
+.hero__inner { display: grid; grid-template-columns: 42fr 58fr; grid-template-rows: 1fr auto auto 1fr; grid-template-areas: ". photo" "text photo" "btn photo" ". photo"; align-items: center; max-width: 1560px; min-height: min(900px, 100vh); margin-inline: auto; padding: var(--h-header) 24px 40px clamp(40px, 5.5vw, 88px); }
+.hero__text { grid-area: text; position: relative; z-index: 1; }
+.hero__photo { grid-area: photo; }
+.hero__photo img { display: block; width: 100%; height: auto; }
+.hero__cat { font-size: 19px; font-weight: 700; line-height: 1.7; color: var(--c-brand-dark); padding-left: 18px; border-left: 4px solid var(--c-brand); }
+.hero__cat .nb { display: block; width: fit-content; }
+.hero__title { margin-top: 28px; font-size: clamp(44px, 4.9vw, 74px); font-weight: 700; color: #2F5D52; line-height: 1.35; letter-spacing: .02em; }
+.hero__sub { margin-top: 24px; font-size: 19px; color: #4F625C; font-weight: 500; line-height: 1.8; }
+.hero__sub .nb { display: block; width: fit-content; }
+.hero__btn { grid-area: btn; justify-self: start; margin-top: 36px; }
 
 /* ---------- 5-02. ABOUT ---------- */
 .about .head { margin-bottom: 40px; }
@@ -345,7 +346,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 @media (max-width: 1024px) {
   :root { --fs-display: 60px; --fs-h1: 48px; --fs-h2: 40px; --gutter: 40px; --sp-section: 104px; --sp-head: 56px; --h-header: 88px; }
-  .hero { min-height: 800px; }
+  .hero__inner { min-height: 0; padding: calc(var(--h-header) + 24px) 16px 56px 40px; }
+  .hero__cat { font-size: 15px; padding-left: 14px; }
+  .hero__title { font-size: 4.9vw; margin-top: 20px; }
+  .hero__sub { font-size: 15px; margin-top: 16px; }
+  .hero__btn { min-width: 0; min-height: 64px; padding-inline: 24px 22px; font-size: 16px; margin-top: 24px; }
   .worry { padding-block: 96px; }
   .worry__grid { column-gap: 36px; }
   .worry__title { font-size: 29px; }
@@ -388,16 +393,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .btn { width: 100%; min-width: 0; min-height: 64px; padding-inline: 24px 22px; font-size: 17px; }
   .cta-row { margin-top: 48px; }
 
-  .hero { min-height: 100svh; max-height: 840px; }
-  .hero__photo { width: 100%; }
-  .hero__photo img { object-position: 29% 0; }
-  .hero__photo::after { background: linear-gradient(180deg, rgba(22,33,30,.6) 0, rgba(22,33,30,0) 18%), linear-gradient(0deg, rgba(22,33,30,.95) 0, rgba(22,33,30,.8) 40%, rgba(22,33,30,0) 72%); }
-  .hero__body { padding-block: 40px 32px; }
-  .hero__cat { font-size: 15px; padding: 6px 12px; line-height: 1.6; }
-  .hero__cat .nb { display: block; }
-  .hero__title { margin-top: 14px; letter-spacing: .01em; font-size: min(34px, 7.8vw); }
-  .hero__sub { margin-top: 12px; font-size: 16px; }
-  .hero .btn { margin-top: 22px; }
+  .hero__inner { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "text" "photo" "btn"; padding: calc(var(--h-header) + 12px) var(--gutter) 36px; }
+  .hero__cat { font-size: 14px; line-height: 1.6; padding-left: 12px; border-left-width: 3px; }
+  .hero__title { margin-top: 14px; font-size: min(34px, 7.9vw); line-height: 1.4; letter-spacing: 0; }
+  .hero__sub { margin-top: 10px; font-size: 15px; line-height: 1.7; }
+  .hero__photo { margin: 14px -16px 0; }
+  .hero__btn { width: 100%; margin-top: 14px; font-size: 17px; }
 
   .about__title { font-size: 20px; }
   .about__text { margin-top: 32px; }
@@ -536,12 +537,14 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
   <!-- 01 ファーストビュー -->
   <section class="hero" id="top">
-    <div class="hero__photo"><img src="/images/2026-12/top-hero.webp" alt="ノートパソコンを前に、相手の話を聞きながら対話するコーチ" width="2000" height="1336" fetchpriority="high"></div>
-    <div class="inner hero__body">
-      <h1 class="hero__cat"><span class="nb">教員の転職・キャリアを考える、</span><span class="nb">先生のためのキャリアスクール</span></h1>
-      <p class="hero__title"><span class="nb">自分に合った</span><br><span class="nb">仕事・働き方を見つける。</span></p>
-      <p class="hero__sub">学校の外にある可能性を知り、体験し、<br class="sp-only">自分らしいキャリアを選ぶ。</p>
-      <a class="btn" href="/lp/apply.html">無料キャリア相談に申し込む</a>
+    <div class="hero__inner">
+      <div class="hero__text">
+        <h1 class="hero__cat"><span class="nb">教員の転職・キャリアを考える、</span><span class="nb">先生のためのキャリアスクール</span></h1>
+        <p class="hero__title"><span class="nb">自分に合った</span><br><span class="nb">仕事・働き方を</span><wbr><span class="nb">見つける。</span></p>
+        <p class="hero__sub"><span class="nb">学校の外にある可能性を知り、体験し、</span><span class="nb">自分らしいキャリアを選ぶ。</span></p>
+      </div>
+      <div class="hero__photo"><img src="/images/2026-12/top-hero-collage-1200.webp" srcset="/images/2026-12/top-hero-collage-800.webp 800w, /images/2026-12/top-hero-collage-1200.webp 1200w, /images/2026-12/top-hero-collage-1800.webp 1800w" sizes="(max-width: 767px) 100vw, 58vw" alt="先生キャリアコーチのメンターと運営メンバーの、仕事やプライベートの写真" width="1800" height="1320" fetchpriority="high"></div>
+      <a class="btn hero__btn" href="/lp/apply.html">無料キャリア相談に申し込む</a>
     </div>
   </section>
 
