@@ -171,15 +171,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .phases p { margin-top: 12px; font-size: 17px; line-height: 1.9; }
 
 /* ---------- 5-03. 悩み ---------- */
-.worry { position: relative; color: #fff; background: #26302D; isolation: isolate; }
-.worry__bg { position: absolute; inset: 0; z-index: -1; }
-.worry__bg img { width: 100%; height: 100%; object-fit: cover; }
-.worry__bg::after { content: ""; position: absolute; inset: 0; background: rgba(24,36,32,.74); }
-.worry .head__title { font-size: 44px; }
-.checks { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
-.checks li { position: relative; padding: 28px 0 28px 48px; border-top: 1px solid rgba(255,255,255,.4); font-size: 19px; font-weight: 500; line-height: 1.8; }
-.checks li:nth-last-child(-n+2) { border-bottom: 1px solid rgba(255,255,255,.4); }
-.checks li::before { content: ""; position: absolute; left: 6px; top: 36px; width: 20px; height: 11px; border-left: 3px solid var(--c-brand-light); border-bottom: 3px solid var(--c-brand-light); transform: rotate(-45deg); }
+.worry { padding-block: 110px; background: #F3F8F6; }
+.worry__grid { display: grid; grid-template-columns: 2fr 3fr; grid-template-rows: auto 1fr; grid-template-areas: "photo head" "photo list"; column-gap: 64px; }
+.worry__head { grid-area: head; }
+.worry__title { font-size: 42px; font-weight: 700; line-height: 1.5; letter-spacing: .04em; }
+.worry__photo { grid-area: photo; position: relative; min-height: 100%; overflow: hidden; }
+.worry__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 30%; }
+.checks { grid-area: list; margin-top: 40px; }
+.checks li { position: relative; padding: 14px 0 14px 46px; border-top: 1px solid #CFDDD8; font-size: 23px; font-weight: 500; line-height: 1.7; }
+.checks li:last-child { border-bottom: 1px solid #CFDDD8; }
+.checks li::before { content: ""; position: absolute; left: 6px; top: 26px; width: 20px; height: 11px; border-left: 3px solid var(--c-brand); border-bottom: 3px solid var(--c-brand); transform: rotate(-45deg); }
 
 /* ---------- 5-04. 理由 ---------- */
 .reasons { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
@@ -345,7 +346,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (max-width: 1024px) {
   :root { --fs-display: 60px; --fs-h1: 48px; --fs-h2: 40px; --gutter: 40px; --sp-section: 104px; --sp-head: 56px; --h-header: 88px; }
   .hero { min-height: 800px; }
-  .worry .head__title, .conclusion p { font-size: 34px; }
+  .worry { padding-block: 96px; }
+  .worry__grid { column-gap: 36px; }
+  .worry__title { font-size: 29px; }
+  .checks { margin-top: 32px; }
+  .checks li { padding-left: 38px; font-size: 19px; }
+  .checks li::before { left: 4px; top: 22px; width: 17px; height: 9px; }
+  .conclusion p { font-size: 34px; }
   .reasons { gap: 48px; }
   .reason h3 { font-size: 28px; }
   .program .display { font-size: 50px; }
@@ -401,11 +408,13 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .phases h3 { font-size: 28px; }
   .phases p { margin-top: 4px; font-size: 16px; }
 
-  .worry .head__title { font-size: 26px; line-height: 1.6; }
-  .checks { grid-template-columns: 1fr; }
-  .checks li { padding: 20px 0 20px 38px; font-size: 16px; }
-  .checks li:nth-last-child(2) { border-bottom: 0; }
-  .checks li::before { left: 4px; top: 27px; width: 17px; height: 9px; }
+  .worry { padding-block: 60px; }
+  .worry__grid { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "head" "photo" "list"; }
+  .worry__title { font-size: 26px; line-height: 1.6; letter-spacing: .02em; }
+  .worry__photo { margin-top: 28px; min-height: 0; aspect-ratio: 4 / 5; }
+  .checks { margin-top: 24px; }
+  .checks li { padding: 14px 0 14px 36px; font-size: 17px; }
+  .checks li::before { top: 22px; }
 
   .reasons { grid-template-columns: 1fr; gap: 56px; }
   .reason h3 { margin-top: 24px; font-size: 25px; }
@@ -557,21 +566,20 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   </section>
 
   <!-- 03 顧客の悩み・共感 -->
-  <section class="section worry">
-    <div class="worry__bg"><img src="/images/2026-12/top-bg-classroom.webp" alt="" width="1400" height="927" loading="lazy"></div>
-    <div class="inner">
-      <div class="head">
-        
-        <h2 class="head__title"><span class="nb">これからのキャリアについて、</span><br><span class="nb">こんなことを</span><span class="nb">考えていませんか？</span></h2>
-        
+  <section class="worry">
+    <div class="inner worry__grid">
+      <div class="worry__head">
+        <p class="head__en" lang="en">CAREER CONCERNS</p>
+        <h2 class="worry__title"><span class="nb">これからのキャリアについて、</span><br><span class="nb">こんなことを</span><span class="nb">考えていませんか？</span></h2>
       </div>
+      <div class="worry__photo"><img src="/images/2026-12/top-worry-window.webp" alt="窓辺の席で、外を眺めながら考える女性" width="888" height="1184" loading="lazy"></div>
       <ul class="checks">
-        <li>このまま教員を続けていいのか、迷っている。</li>
-        <li>自分に合った仕事や働き方を見つけたい。</li>
-        <li>教員以外の仕事にも興味がある。</li>
-        <li>これまでの教員経験が、学校の外でどう生かせるのか気になる。</li>
-        <li>転職を考えているものの、次に進みたい仕事が見つかっていない。</li>
-        <li>教員を続けながら、新しいことにも挑戦してみたい。</li>
+        <li><span class="nb">このまま教員を</span><span class="nb">続けていいのかな。</span></li>
+        <li><span class="nb">自分に合う仕事って、</span><span class="nb">何だろう？</span></li>
+        <li><span class="nb">学校の外には、</span><span class="nb">どんな仕事が</span><span class="nb">あるんだろう。</span></li>
+        <li><span class="nb">教員経験は、</span><span class="nb">民間企業でも</span><span class="nb">通用するのかな。</span></li>
+        <li><span class="nb">転職も気になるけど、</span><span class="nb">何から始めれば</span><span class="nb">いいんだろう。</span></li>
+        <li><span class="nb">先生を続けながら、</span><span class="nb">新しいことにも</span><span class="nb">挑戦したい。</span></li>
       </ul>
     </div>
   </section>
@@ -824,7 +832,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
             <a class="link" href="/kyoin-chiikiokoshi-kyoryokutai-tenshoku/" aria-label="横田 健人さんのインタビューを読む">インタビューを読む</a>
           </article>
           <article class="coach mentor-card">
-            <div class="coach__photo"><img src="/images/2026-12/top-mentor-yamashita.webp" alt="山下 敦史さん" width="800" height="1000" loading="lazy"></div>
+            <div class="coach__photo"><img src="/images/2026-12/top-mentor-yamashita-2.webp" alt="山下 敦史さん" width="800" height="1000" loading="lazy"></div>
             <h4 class="coach__name">山下 敦史</h4>
             <p class="mentor-card__role">元・中学校 社会科教員／外資系生命保険会社</p>
             <dl><div><dt>教員経験</dt><dd>中学校で社会科教員として7年間勤務（2018年4月〜2025年3月）</dd></div><div><dt>現在</dt><dd>外資系生命保険会社の営業職として、個人や法人のお客様のお金まわりの整理をサポート</dd></div></dl>
