@@ -1,10 +1,10 @@
 ---
 slug: sotsugyo-album-tannin-message
-title: 卒業アルバム 担任の言葉｜例文と書き方、避けたい表現【2026年版】
+title: 卒業アルバム 担任からのメッセージ｜教員の書き方と例文、避けたい表現【2026年版】
 date: 2026-12-17 07:34
 categories: [column]
 author: riku-morikawa
-description: 卒業アルバムの担任メッセージの書き方を解説。場面・良さ・願いの3ステップ、小中高の例文、避けたい表現、提出前のチェックリストをまとめます。
+description: 卒業アルバムの担任からのメッセージ（教員メッセージ）の書き方を解説。場面・良さ・願いの3ステップ、小中高の例文、避けたい表現、字数別の組み立て、提出前のチェックリストをまとめます。
 excerpt: 卒業アルバムの担任の言葉を、書き方と例文からまとめました。
 eyecatch: /images/2026-12/sotsugyo-album-tannin-message-eyecatch.jpg
 eyecatch_alt: 言葉を考えるためのノートと机のイメージ
