@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Thu, 31 Dec 2026 00:40:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 00:50:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 担任 希望 通らない｜新年度の学年・分掌に納得できないときの考え方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-tannin-kibo-tooranai/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 00:50:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-tannin-kibo-tooranai/</guid>
+		<description><![CDATA[教員の担任・学年・校務分掌の希望が通らないとき、どう気持ちを整理し、管理職にどう確認するか。次年度の希望の伝え方と、納得できないときの選択肢を、公的データをもとにまとめます。]]></description>
+	</item>
 	<item>
 		<title>教員 不適切指導 どこから｜迷ったときの見直し方と、一人で抱えない相談先【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-futekisetsu-shido-dokokara/</link>
@@ -86,15 +95,6 @@
 		<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-houkago-day-tenshoku/</guid>
 		<description><![CDATA[小学校教員を5年間務め、児童発達支援・放課後等デイサービスの仕事へ転職した藤本智子さん。転職を考えたきっかけ、転職活動、1日の流れ、教員時代との働き方の違いを紹介します。]]></description>
-	</item>
-	<item>
-		<title>教員 初任者研修 つらい｜新任の先生がしんどいときの4つの理由と相談・工夫のしかた【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-shonin-kenshu-tsurai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 03:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-shonin-kenshu-tsurai/</guid>
-		<description><![CDATA[初任者研修がつらい新任の先生へ。つらさの4つの理由、今日からできる負担軽減の工夫、指導教員・管理職への相談の伝え方、続ける・休む・環境を変えるの選び方を、文部科学省やTALIS2024の数字を踏まえて整理します。]]></description>
 	</item>
 </channel>
 </rss>
