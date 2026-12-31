@@ -25,6 +25,8 @@ gtag('config', 'G-FNNWKSZCK5');
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&text=%E3%80%81%E3%80%82%E3%81%A3%E3%81%A8%E3%81%AB%E3%81%AE%E3%82%82%E3%82%92%E3%82%A2%E3%82%AD%E3%83%A3%E3%83%AA%E5%85%88%E7%94%9F%E7%94%B1%E8%87%AA&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&text=Your%20life.%20Your%20career.%20Your%20choice.&display=swap">
 <style>
 /* =========================================================
    先生キャリアコーチ リニューアル プロトタイプ
@@ -148,17 +150,21 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 
 /* ---------- 5-01. ファーストビュー ---------- */
-.hero { background: #FFFCF5; }
-.hero__inner { display: grid; grid-template-columns: 42fr 58fr; grid-template-rows: 1fr auto auto 1fr; grid-template-areas: ". photo" "text photo" "btn photo" ". photo"; align-items: center; max-width: 1560px; min-height: min(900px, 100vh); margin-inline: auto; padding: var(--h-header) 24px 40px clamp(40px, 5.5vw, 88px); }
-.hero__text { grid-area: text; position: relative; z-index: 1; }
-.hero__photo { grid-area: photo; }
-.hero__photo img { display: block; width: 100%; height: auto; }
-.hero__cat { font-size: 19px; font-weight: 700; line-height: 1.7; color: var(--c-brand-dark); padding-left: 18px; border-left: 4px solid var(--c-brand); }
-.hero__cat .nb { display: block; width: fit-content; }
-.hero__title { margin-top: 28px; font-size: clamp(44px, 4.9vw, 74px); font-weight: 700; color: #2F5D52; line-height: 1.35; letter-spacing: .02em; }
-.hero__sub { margin-top: 24px; font-size: 19px; color: #4F625C; font-weight: 500; line-height: 1.8; }
-.hero__sub .nb { display: block; width: fit-content; }
-.hero__btn { grid-area: btn; justify-self: start; margin-top: 36px; }
+.hero { --hv-green: #367A55; --hv-dark: #254438; --hv-yellow: #F3D88C; background: #FAF8F3; color: var(--hv-dark); overflow: hidden; }
+.hero__inner { display: grid; grid-template-columns: 43fr 57fr; grid-template-rows: 1.15fr auto auto 1fr; grid-template-areas: ". photos" "head photos" "foot photos" ". photos"; max-width: 1560px; min-height: min(900px, 100vh); margin-inline: auto; padding: var(--h-header) 40px 48px clamp(40px, 5.5vw, 88px); }
+.hero__head { grid-area: head; position: relative; z-index: 2; font-weight: 400; }
+.hero__cat { display: block; font-size: 16px; font-weight: 700; letter-spacing: .12em; line-height: 1.6; color: var(--hv-green); }
+.hero__title { display: block; margin-top: 30px; font-family: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+.hero__l1 { display: block; font-size: clamp(38px, 3.75vw, 58px); letter-spacing: .06em; }
+.hero__l2 { display: block; position: relative; width: fit-content; margin: 10px 0 0 .62em; font-size: clamp(54px, 5.55vw, 86px); letter-spacing: .03em; color: var(--hv-green); }
+.hero__line { position: absolute; z-index: -1; left: 0; bottom: -.1em; width: 88%; height: .26em; overflow: visible; fill: none; stroke: var(--hv-yellow); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.hero__foot { grid-area: foot; position: relative; z-index: 2; }
+.hero__sub { margin-top: 44px; font-size: 16px; font-weight: 500; line-height: 2.1; letter-spacing: .03em; }
+.hero__btn { margin-top: 34px; min-width: 340px; min-height: 68px; padding-inline: 36px 30px; border-radius: 999px; background: var(--hv-green); border-color: var(--hv-green); font-size: 17px; }
+.hero__btn:hover { background: #fff; color: var(--hv-green); }
+.hero__photos { grid-area: photos; align-self: center; position: relative; margin-right: -24px; }
+.hero__img { position: relative; display: block; width: 100%; height: auto; }
+.hero__en { position: absolute; right: 40px; top: 100%; display: flex; gap: .5em; margin-top: 6px; font-family: "Cormorant Garamond", serif; font-style: italic; font-size: clamp(16px, 1.5vw, 22px); line-height: 1.3; color: var(--hv-green); white-space: nowrap; }
 
 /* ---------- 5-02. ABOUT ---------- */
 .about .head { margin-bottom: 40px; }
@@ -346,11 +352,17 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 @media (max-width: 1024px) {
   :root { --fs-display: 60px; --fs-h1: 48px; --fs-h2: 40px; --gutter: 40px; --sp-section: 104px; --sp-head: 56px; --h-header: 88px; }
-  .hero__inner { min-height: 0; padding: calc(var(--h-header) + 24px) 16px 56px 40px; }
-  .hero__cat { font-size: 15px; padding-left: 14px; }
-  .hero__title { font-size: 4.9vw; margin-top: 20px; }
-  .hero__sub { font-size: 15px; margin-top: 16px; }
-  .hero__btn { min-width: 0; min-height: 64px; padding-inline: 24px 22px; font-size: 16px; margin-top: 24px; }
+  .hero__inner { min-height: 0; padding: calc(var(--h-header) + 24px) 24px 64px 40px; }
+  .hero__cat { font-size: 13px; }
+  .hero__title { margin-top: 18px; }
+  .hero__l1 { font-size: 3.9vw; }
+  .hero__l2 { font-size: 5.6vw; margin-top: 6px; }
+  .hero__sub { font-size: 14px; margin-top: 28px; line-height: 1.9; }
+  .hero__sub .nb { display: block; width: fit-content; }
+  .hero__sub br { display: none; }
+  .hero__btn { min-width: 0; min-height: 60px; padding-inline: 28px 24px; font-size: 15px; margin-top: 24px; }
+  .hero__photos { margin-right: -12px; }
+  .hero__en { font-size: 14px; right: 24px; }
   .worry { padding-block: 96px; }
   .worry__grid { column-gap: 36px; }
   .worry__title { font-size: 29px; }
@@ -393,12 +405,17 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .btn { width: 100%; min-width: 0; min-height: 64px; padding-inline: 24px 22px; font-size: 17px; }
   .cta-row { margin-top: 48px; }
 
-  .hero__inner { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "text" "photo" "btn"; padding: calc(var(--h-header) + 12px) var(--gutter) 36px; }
-  .hero__cat { font-size: 14px; line-height: 1.6; padding-left: 12px; border-left-width: 3px; }
-  .hero__title { margin-top: 14px; font-size: min(34px, 7.9vw); line-height: 1.4; letter-spacing: 0; }
-  .hero__sub { margin-top: 10px; font-size: 15px; line-height: 1.7; }
-  .hero__photo { margin: 14px -16px 0; }
-  .hero__btn { width: 100%; margin-top: 14px; font-size: 17px; }
+  .hero__inner { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "head" "photos" "foot"; padding: calc(var(--h-header) + 10px) var(--gutter) 40px; }
+  .hero__cat { font-size: 13px; letter-spacing: .08em; }
+  .hero__title { margin-top: 10px; }
+  .hero__l1 { font-size: min(33px, 8.3vw); letter-spacing: .03em; }
+  .hero__l2 { margin: 2px 0 0 .5em; font-size: min(47px, 11.8vw); letter-spacing: 0; }
+  .hero__photos { margin: 14px -16px 0; }
+  .hero__en { display: none; }
+  .hero__sub { margin-top: 14px; font-size: 14px; line-height: 1.8; letter-spacing: 0; }
+  .hero__sub .nb { display: inline-block; width: auto; }
+  .hero__sub br { display: inline; }
+  .hero__btn { width: 100%; min-height: 60px; margin-top: 16px; font-size: 16px; }
 
   .about__title { font-size: 20px; }
   .about__text { margin-top: 32px; }
@@ -538,13 +555,18 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   <!-- 01 ファーストビュー -->
   <section class="hero" id="top">
     <div class="hero__inner">
-      <div class="hero__text">
-        <h1 class="hero__cat"><span class="nb">教員の転職・キャリアを考える、</span><span class="nb">先生のためのキャリアスクール</span></h1>
-        <p class="hero__title"><span class="nb">自分に合った</span><br><span class="nb">仕事・働き方を</span><wbr><span class="nb">見つける。</span></p>
-        <p class="hero__sub"><span class="nb">学校の外にある可能性を知り、体験し、</span><span class="nb">自分らしいキャリアを選ぶ。</span></p>
+      <h1 class="hero__head">
+        <span class="hero__cat">先生のためのキャリアスクール</span>
+        <span class="hero__title"><span class="hero__l1">先生のキャリアに、</span><span class="hero__l2">もっと自由を。<svg class="hero__line" viewBox="0 0 520 26" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17C70 9 150 6 236 9c92 3 178 8 280 1-70 3-150 5-214 12"/></svg></span></span>
+      </h1>
+      <div class="hero__photos">
+        <img class="hero__img" src="/images/2026-12/top-hero-collage-1200.webp" srcset="/images/2026-12/top-hero-collage-800.webp 800w, /images/2026-12/top-hero-collage-1200.webp 1200w, /images/2026-12/top-hero-collage-1800.webp 1800w" sizes="(max-width: 767px) 100vw, 58vw" alt="先生キャリアコーチのメンターと運営メンバーの、仕事やプライベートの写真" width="1800" height="1320" fetchpriority="high">
+        <p class="hero__en" lang="en" aria-hidden="true"><span>Your life.</span><span>Your career.</span><span>Your choice.</span></p>
       </div>
-      <div class="hero__photo"><img src="/images/2026-12/top-hero-collage-1200.webp" srcset="/images/2026-12/top-hero-collage-800.webp 800w, /images/2026-12/top-hero-collage-1200.webp 1200w, /images/2026-12/top-hero-collage-1800.webp 1800w" sizes="(max-width: 767px) 100vw, 58vw" alt="先生キャリアコーチのメンターと運営メンバーの、仕事やプライベートの写真" width="1800" height="1320" fetchpriority="high"></div>
-      <a class="btn hero__btn" href="/lp/apply.html">無料キャリア相談に申し込む</a>
+      <div class="hero__foot">
+        <p class="hero__sub"><span class="nb">先生を続けることも、</span><span class="nb">新しい仕事に挑戦することも。</span><br><span class="nb">学校の外を知り、体験し、</span><span class="nb">自分らしいキャリアを選ぶ3ヶ月間。</span></p>
+        <a class="btn hero__btn" href="/lp/apply.html">無料キャリア相談に申し込む</a>
+      </div>
     </div>
   </section>
 
