@@ -153,7 +153,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .hero { --hv-green: #367A55; --hv-dark: #254438; --hv-yellow: #F3D88C; background: #FAF8F3; color: var(--hv-dark); overflow: hidden; }
 .hero__inner { display: grid; grid-template-columns: 43fr 57fr; grid-template-rows: 1.15fr auto auto 1fr; grid-template-areas: ". photos" "head photos" "foot photos" ". photos"; max-width: 1560px; min-height: min(900px, 100vh); margin-inline: auto; padding: var(--h-header) 40px 48px clamp(40px, 5.5vw, 88px); }
 .hero__head { grid-area: head; position: relative; z-index: 2; font-weight: 400; }
-.hero__cat { display: block; font-size: 16px; font-weight: 700; letter-spacing: .12em; line-height: 1.6; color: var(--hv-green); }
+.hero__cat { display: block; font-size: 16px; font-weight: 700; letter-spacing: .04em; line-height: 1.6; color: var(--hv-green); }
 .hero__title { display: block; margin-top: 30px; font-family: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 600; line-height: 1.3; white-space: nowrap; }
 .hero__l1 { display: block; font-size: clamp(38px, 3.75vw, 58px); letter-spacing: .06em; }
 .hero__l2 { display: block; position: relative; width: fit-content; margin: 10px 0 0 .62em; font-size: clamp(54px, 5.55vw, 86px); letter-spacing: .03em; color: var(--hv-green); }
@@ -408,7 +408,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .cta-row { margin-top: 48px; }
 
   .hero__inner { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "head" "photos" "foot"; padding: calc(var(--h-header) + 10px) var(--gutter) 40px; }
-  .hero__cat { font-size: 13px; letter-spacing: .08em; }
+  .hero__cat { font-size: 13px; letter-spacing: .04em; line-height: 1.5; }
   .hero__title { margin-top: 10px; }
   .hero__l1 { font-size: min(33px, 8.3vw); letter-spacing: .03em; }
   .hero__l2 { margin: 2px 0 0 .5em; font-size: min(47px, 11.8vw); letter-spacing: 0; }
@@ -557,10 +557,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   <!-- 01 ファーストビュー -->
   <section class="hero" id="top">
     <div class="hero__inner">
-      <h1 class="hero__head">
-        <span class="hero__cat">先生のためのキャリアスクール</span>
-        <span class="hero__title"><span class="hero__l1">先生のキャリアに、</span><span class="hero__l2">もっと自由を。<svg class="hero__line" viewBox="0 0 520 26" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17C70 9 150 6 236 9c92 3 178 8 280 1-70 3-150 5-214 12"/></svg></span></span>
-      </h1>
+      <div class="hero__head">
+        <h1 class="hero__cat"><span class="nb">教員の転職・キャリアを考える、</span><span class="nb">先生のためのキャリアスクール</span></h1>
+        <p class="hero__title"><span class="hero__l1">先生のキャリアに、</span><span class="hero__l2">もっと自由を。<svg class="hero__line" viewBox="0 0 520 26" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17C70 9 150 6 236 9c92 3 178 8 280 1-70 3-150 5-214 12"/></svg></span></p>
+      </div>
       <div class="hero__photos">
         <img class="hero__img" src="/images/2026-12/top-hero-collage-1200.webp" srcset="/images/2026-12/top-hero-collage-800.webp 800w, /images/2026-12/top-hero-collage-1200.webp 1200w, /images/2026-12/top-hero-collage-1800.webp 1800w" sizes="(max-width: 767px) 100vw, 58vw" alt="先生キャリアコーチのメンターと運営メンバーの、仕事やプライベートの写真" width="1800" height="1320" fetchpriority="high">
         <p class="hero__en" lang="en" aria-hidden="true"><span>Your life.</span><span>Your career.</span><span>Your choice.</span></p>
