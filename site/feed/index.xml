@@ -5,8 +5,17 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Thu, 31 Dec 2026 00:30:00 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 00:40:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 不適切指導 どこから｜迷ったときの見直し方と、一人で抱えない相談先【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-futekisetsu-shido-dokokara/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 00:40:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-futekisetsu-shido-dokokara/</guid>
+		<description><![CDATA[教員の不適切指導はどこから？文部科学省の調査の数字を手がかりに、指導を見直す3つの問い、記録や報告の工夫、不安が強いときの相談先と選択肢をまとめます。]]></description>
+	</item>
 	<item>
 		<title>教員 学年主任 つらい｜役割の中身と、続け方・外れたいときの選択肢【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-gakunen-shunin-tsurai/</link>
@@ -86,15 +95,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-shonin-kenshu-tsurai/</guid>
 		<description><![CDATA[初任者研修がつらい新任の先生へ。つらさの4つの理由、今日からできる負担軽減の工夫、指導教員・管理職への相談の伝え方、続ける・休む・環境を変えるの選び方を、文部科学省やTALIS2024の数字を踏まえて整理します。]]></description>
-	</item>
-	<item>
-		<title>教員 向いてる人｜教員に向いている人の特徴6つと、自分の適性の見つけ方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-muiteru-hito/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 02:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-muiteru-hito/</guid>
-		<description><![CDATA[教員に向いている人の特徴を6つの視点で整理。向き・不向きは性格だけでなく環境との相性で変わることを、文部科学省やTALIS2024の数字も踏まえて解説し、書き出しで適性を見つける3ステップを紹介します。]]></description>
 	</item>
 </channel>
 </rss>
