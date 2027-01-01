@@ -34,11 +34,73 @@ gtag('config', 'G-FNNWKSZCK5');
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="814">
 <meta name="twitter:card" content="summary_large_image">
+<style>
+/* ---------- コラム一覧（2027-01） ---------- */
+.cl{--g:#2C9E82;--gd:#1F7A63;--ln:#E0E0E0;padding:0 clamp(20px,4vw,40px) 120px}
+.cl [hidden]{display:none!important}
+.cl button,.cl select,.cl input{font-family:inherit}
+.cl button:focus-visible,.cl a:focus-visible,.cl select:focus-visible,.cl input:focus-visible{outline:3px solid #4FBEAA;outline-offset:2px}
+.cl-tabs{display:flex;gap:36px;border-bottom:1px solid var(--ln);overflow-x:auto;scrollbar-width:none}
+.cl-tabs::-webkit-scrollbar{display:none}
+.cl-tabs button{flex:none;padding:26px 0 22px;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;background:none;color:#666;font-size:17px;font-weight:700;cursor:pointer;white-space:nowrap}
+.cl-tabs button[aria-selected=true]{color:var(--gd);border-color:var(--g)}
+.cl-tabs small{margin-left:7px;font:500 13px Inter,sans-serif;color:#888}
+.cl-sec{padding-top:64px}
+.cl-h{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:32px}
+.cl-h h2{margin:0;font-size:28px;font-weight:700;line-height:1.4;color:#1A1A1A}
+.cl-h p{margin:6px 0 0;font-size:14px;line-height:1.8;color:#666}
+.cl-more{flex:none;border:0;background:none;padding:8px 0;color:var(--gd);font-size:15px;font-weight:700;cursor:pointer;border-bottom:1px solid}
+.zks{display:grid;grid-template-columns:repeat(4,1fr);gap:48px 28px;margin:0;padding:0;list-style:none}
+.cl[data-view=zukan] .zks{grid-template-columns:repeat(3,1fr);gap:64px 36px}
+.cl[data-view=all] .zks li:nth-child(n+5){display:none}
+.zk{display:block;color:#1A1A1A;text-decoration:none}
+.zk__img{display:block;aspect-ratio:1/1;overflow:hidden;border-radius:6px;background:#ECEFEE}
+.zk__img img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;transition:transform .5s}
+.zk:hover img{transform:scale(1.04)}
+.zk__vol{display:block;margin-top:16px;font:600 12px Inter,sans-serif;letter-spacing:.1em;color:var(--gd)}
+.zk__to{display:block;margin-top:6px;font-size:14px;line-height:1.6}
+.zk__to b{font-size:18px}
+.zk__q{display:block;margin-top:8px;font-size:14px;line-height:1.7;color:#666}
+.zk__n{display:block;margin-top:8px;font-size:14px;font-weight:500}
+.cl-bar{display:grid;grid-template-columns:minmax(0,1fr) 200px 160px;gap:12px}
+.cl-f{position:relative;display:block}
+.cl-f input,.cl-f select{width:100%;height:52px;box-sizing:border-box;border:1.5px solid var(--ln);border-radius:8px;background:#fff;color:#1A1A1A;font-size:16px}
+.cl-f input{padding:0 18px 0 48px}
+.cl-f svg{position:absolute;left:17px;top:17px;pointer-events:none}
+.cl-f select{padding:0 38px 0 16px;font-size:15px;appearance:none;-webkit-appearance:none;cursor:pointer}
+.cl-f--s::after{content:"";position:absolute;right:17px;top:20px;width:7px;height:7px;border-right:2px solid #666;border-bottom:2px solid #666;transform:rotate(45deg);pointer-events:none}
+.cl-f select.on{border-color:var(--g);color:var(--gd);font-weight:700}
+.cl-th{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cl-th button{flex:none;min-height:42px;padding:0 17px;border:1.5px solid var(--ln);border-radius:99px;background:#fff;color:#333;font-size:14px;cursor:pointer;white-space:nowrap}
+.cl-th button[aria-pressed=true]{border-color:var(--gd);background:var(--gd);color:#fff;font-weight:700}
+.cl-th small{margin-left:5px;font:500 12px Inter,sans-serif;opacity:.65}
+.cl-res{display:flex;align-items:center;gap:20px;min-height:32px;margin:32px 0 0;font-size:14px;color:#666}
+.cl-res b{font-size:18px;color:#1A1A1A}
+.cl-res button{border:0;background:none;padding:6px 0;color:var(--gd);font-size:14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.cl-list{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin:12px 0 0;padding:0;list-style:none;border-top:1px solid var(--ln)}
+.cl-list a{display:block;height:100%;box-sizing:border-box;padding:22px 28px 22px 0;border-bottom:1px solid var(--ln);color:#1A1A1A;text-decoration:none;position:relative}
+.cl-list a::after{content:"";position:absolute;right:4px;top:50%;width:8px;height:8px;border-top:2px solid #9AB8AF;border-right:2px solid #9AB8AF;transform:translateY(-50%) rotate(45deg)}
+.cl-list a:hover .cl-t{color:var(--gd)}
+.cl-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:#777}
+.cl-m time{font-family:Inter,sans-serif;letter-spacing:.04em}
+.cl-m span{color:var(--gd);font-weight:700}
+.cl-m i{padding:1px 8px;border-radius:3px;background:#F3D88C;color:#4A3B0A;font-style:normal;font-weight:700}
+.cl-t{display:block;margin-top:7px;font-size:16px;font-weight:700;line-height:1.6}
+.cl-s{display:block;margin-top:2px;font-size:13px;line-height:1.7;color:#666;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.cl-next{display:flex;justify-content:center;margin-top:44px}
+.cl-next button{min-width:300px;min-height:56px;padding:0 28px;border:1.5px solid var(--gd);border-radius:99px;background:#fff;color:var(--gd);font-size:16px;font-weight:700;cursor:pointer}
+.cl-next button:hover{background:var(--gd);color:#fff}
+.cl-none{padding:56px 0;text-align:center;font-size:15px;line-height:2;color:#666}
+@media(max-width:960px){.zks,.cl[data-view=zukan] .zks{grid-template-columns:repeat(2,1fr);gap:40px 20px}.cl-list{grid-template-columns:1fr}.cl-bar{grid-template-columns:1fr 1fr}.cl-f--q{grid-column:1/-1}}
+@media(max-width:640px){.cl{padding-bottom:80px}.cl-tabs{gap:17px;margin:0 -20px;padding:0 20px}.cl-tabs button{padding:18px 0 15px;font-size:14px}.cl-tabs small{margin-left:4px;font-size:12px}.cl-sec{padding-top:40px}.cl-h{margin-bottom:22px}.cl-h h2{font-size:22px}.cl-h p{font-size:13px}.cl-more{font-size:13px}.zks,.cl[data-view=zukan] .zks{gap:32px 14px}.zk__vol{margin-top:12px;font-size:11px}.zk__to{font-size:12px}.zk__to b{font-size:15px}.zk__q{font-size:12px;line-height:1.6}.zk__n{font-size:13px}.cl-bar{gap:10px}.cl-f select{font-size:16px;padding-left:12px}.cl-th{flex-wrap:nowrap;overflow-x:auto;margin:16px -20px 0;padding:0 20px 4px;gap:8px;scrollbar-width:none}.cl-th::-webkit-scrollbar{display:none}.cl-res{margin-top:22px}.cl-list a{padding:17px 24px 17px 0}.cl-t{font-size:15px}.cl-next button{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){.zk__img img{transition:none}}
+</style>
+<style>@media(max-width:768px){.cl-hd{flex-wrap:nowrap!important;padding-top:16px!important;padding-bottom:16px!important}.cl-hd>div:first-child{flex-wrap:wrap;gap:2px 12px!important;min-width:0}#ham-btn{flex:none;align-items:center}}</style>
 </head>
 <body id="top">
 <div style="width:100%;max-width:1440px;margin:0 auto;background:#fff">
 
-<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:26px clamp(20px,4vw,40px);border-bottom:1px solid #E0E0E0">
+<div class="cl-hd" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:26px clamp(20px,4vw,40px);border-bottom:1px solid #E0E0E0">
 <div style="display:flex;align-items:baseline;gap:12px"><a href="index.html" style="font-size:19px;font-weight:700;color:#1A1A1A;letter-spacing:-.01em">先生キャリアコーチ</a><span style="font:400 10px Inter,sans-serif;letter-spacing:.14em;color:#888888">SENSEI CAREER COACH</span></div>
 <button id="ham-btn" onclick="document.getElementById('mob-menu').style.display='flex'" style="flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;padding:4px;background:transparent;border:1px solid #E0E0E0;border-radius:6px;cursor:pointer;pointer-events:auto"><span style="display:block;width:22px;height:2px;background:#1A1A1A;border-radius:1px"></span><span style="display:block;width:22px;height:2px;background:#1A1A1A;border-radius:1px"></span><span style="display:block;width:22px;height:2px;background:#1A1A1A;border-radius:1px"></span></button>
 <div id="desktop-nav" style="display:flex;align-items:center;gap:28px">
@@ -68,7 +130,7 @@ gtag('config', 'G-FNNWKSZCK5');
 </div>
 </div>
 
-<div style="position:relative;background:#2C9E82;padding:44px clamp(20px,4vw,40px) 104px">
+<div style="position:relative;background:#2C9E82;padding:28px clamp(20px,4vw,40px) 48px">
 <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
 <div style="position:absolute;left:-420px;top:-380px;width:1400px;height:1400px;border-radius:50%;border:1px solid rgba(255,255,255,.22)"></div>
 <div style="position:absolute;right:-300px;top:-140px;width:1000px;height:1000px;border-radius:50%;border:1px solid rgba(255,255,255,.18)"></div>
@@ -77,36 +139,80 @@ gtag('config', 'G-FNNWKSZCK5');
 <p style="margin:0;font-size:13px;color:#fff">コラム</p>
 <p style="margin:0;font-size:12px;color:rgba(255,255,255,.7)">トップ　→　コラム</p>
 </div>
-<div style="position:relative;margin-top:80px">
-<h1 style="margin:0;font-size:clamp(32px,5vw,72px);font-weight:700;line-height:1.15;letter-spacing:-.02em;color:#fff">教員のキャリアに<br>役立つコラム</h1>
+<div style="position:relative;margin-top:36px">
+<h1 style="margin:0;font-size:clamp(23px,3.2vw,46px);font-weight:700;line-height:1.3;letter-spacing:0;color:#fff">教員のキャリアに役立つコラム</h1>
 </div>
 </div>
 
-<div style="padding:80px clamp(20px,4vw,40px) 120px">
-
-<!-- 検索 & ジャンルフィルター -->
-<div style="margin-bottom:48px">
-  <div style="position:relative;max-width:560px;margin-bottom:28px">
-    <input id="search-input" type="text" placeholder="キーワードで検索..." style="width:100%;box-sizing:border-box;padding:14px 48px 14px 20px;border:1.5px solid #E0E0E0;border-radius:8px;font-size:15px;font-family:inherit;outline:none;color:#1A1A1A;transition:border-color .2s" onfocus="this.style.borderColor='#2C9E82'" onblur="this.style.borderColor='#E0E0E0'">
-    <svg style="position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+<div class="cl" id="cl" data-view="all">
+  <div class="cl-tabs" role="tablist" aria-label="コラムの種類">
+    <button type="button" role="tab" data-v="all" aria-selected="true">すべて</button>
+    <button type="button" role="tab" data-v="zukan" aria-selected="false">先生のキャリア図鑑<small>6</small></button>
+    <button type="button" role="tab" data-v="column" aria-selected="false">お役立ちコラム<small id="cl-n"></small></button>
   </div>
-  <div id="genre-filters" style="display:flex;flex-wrap:wrap;gap:10px">
-    <button class="genre-btn active" data-genre="" style="padding:8px 18px;border:1.5px solid #2C9E82;border-radius:20px;background:#2C9E82;color:#fff;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">すべて</button>
-    <button class="genre-btn" data-genre="悩み" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">お悩み</button>
-    <button class="genre-btn" data-genre="20代" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">20代</button>
-    <button class="genre-btn" data-genre="30代" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">30代</button>
-    <button class="genre-btn" data-genre="40代" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">40代</button>
-    <button class="genre-btn" data-genre="転職活動" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">転職活動</button>
-    <button class="genre-btn" data-genre="職種" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">転職先・職種</button>
-    <button class="genre-btn" data-genre="手続き" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">退職・手続き</button>
-    <button class="genre-btn" data-genre="キャリア" style="padding:8px 18px;border:1.5px solid #E0E0E0;border-radius:20px;background:#fff;color:#444;font-size:13px;font-family:inherit;cursor:pointer;transition:all .2s">キャリア・スキル</button>
-  </div>
-</div>
 
-<div id="articles" class="card-grid">
-  <p class="loading">記事を読み込んでいます...</p>
-</div>
-<p id="no-results" style="display:none;text-align:center;padding:60px 0;color:#888;font-size:15px">該当する記事が見つかりませんでした。</p>
+  <!-- 先生のキャリア図鑑：新しい記事は、いちばん上に <li> を1つ足す（タブの数字も直す） -->
+  <section class="cl-sec" id="cl-zukan">
+    <div class="cl-h"><div><h2>先生のキャリア図鑑</h2><p>学校の外へ踏み出した元教員に、選んだ理由と今を聞くインタビュー。</p></div><button type="button" class="cl-more" data-go="zukan">すべて見る</button></div>
+    <ul class="zks">
+    <li><a class="zk" href="/kyoin-houkago-day-tenshoku/">
+      <span class="zk__img"><img src="/images/2026-12/top-mentor-fujimoto.webp" alt="藤本 智子さん" width="800" height="1000" loading="lazy"></span>
+      <span class="zk__vol">vol.07</span>
+      <span class="zk__to">元・小学校教員から<br><b>児童福祉の仕事へ</b></span>
+      <span class="zk__q">教員を辞めても、教育に関わり続ける。</span>
+      <span class="zk__n">藤本 智子</span>
+    </a></li>
+    <li><a class="zk" href="/kyoin-seimeihoken-tenshoku-yamashita/">
+      <span class="zk__img"><img src="/images/2026-12/top-mentor-yamashita-2.webp" alt="山下 敦史さん" width="800" height="1000" loading="lazy"></span>
+      <span class="zk__vol">vol.06</span>
+      <span class="zk__to">元・中学校教員から<br><b>外資系生命保険会社へ</b></span>
+      <span class="zk__q">迷ったら、GO。</span>
+      <span class="zk__n">山下 敦史</span>
+    </a></li>
+    <li><a class="zk" href="/kyoin-chiikiokoshi-kyoryokutai-tenshoku/">
+      <span class="zk__img"><img src="/images/2026-12/top-mentor-yokota.webp" alt="横田 健人さん" width="800" height="1000" loading="lazy"></span>
+      <span class="zk__vol">vol.05</span>
+      <span class="zk__to">元・中学校教員から<br><b>地域おこし協力隊へ</b></span>
+      <span class="zk__q">教員を辞めても、教育から離れる必要はない。</span>
+      <span class="zk__n">横田 健人</span>
+    </a></li>
+    <li><a class="zk" href="/kyoin-biyo-gyokai-tenshoku/">
+      <span class="zk__img"><img src="/images/2026-12/top-mentor-aota.webp" alt="青田 梨沙さん" width="800" height="1000" loading="lazy"></span>
+      <span class="zk__vol">vol.04</span>
+      <span class="zk__to">元・中学校教員から<br><b>美容業界へ</b></span>
+      <span class="zk__q">人との出会いが、キャリアを広げた。</span>
+      <span class="zk__n">青田 梨沙</span>
+    </a></li>
+    <li><a class="zk" href="/kyoin-freelance-kyoshi-seren/">
+      <span class="zk__img"><img src="/images/2026-12/top-mentor-kikuchi.webp" alt="菊地 世恋さん" width="800" height="1000" loading="lazy"></span>
+      <span class="zk__vol">vol.03</span>
+      <span class="zk__to">元・小学校教員から<br><b>フリーランス教師へ</b></span>
+      <span class="zk__q">担任とビジネスの二刀流を選んだ理由。</span>
+      <span class="zk__n">菊地 世恋</span>
+    </a></li>
+    <li><a class="zk" href="/kyoin-tenshoku-taikendan-riku/">
+      <span class="zk__img"><img src="/images/2026-12/top-coach-morikawa.webp" alt="森川 陸さん" width="800" height="1000" loading="lazy"></span>
+      <span class="zk__vol">vol.01</span>
+      <span class="zk__to">元・中学校教員から<br><b>先生キャリアコーチ代表へ</b></span>
+      <span class="zk__q">30社以上の不採用を経験した先に。</span>
+      <span class="zk__n">森川 陸</span>
+    </a></li>
+    </ul>
+  </section>
+
+  <section class="cl-sec" id="cl-column">
+    <div class="cl-h"><div><h2>お役立ちコラム</h2><p>悩みや知りたいことから、記事を探せます。</p></div></div>
+    <div class="cl-bar">
+      <label class="cl-f cl-f--q"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><input id="cl-q" type="search" placeholder="キーワード（例：履歴書、休職）" aria-label="キーワードで探す"></label>
+      <label class="cl-f cl-f--s"><select id="cl-who" aria-label="年代・校種"><option value="">年代・校種</option></select></label>
+      <label class="cl-f cl-f--s"><select id="cl-sort" aria-label="並び替え"><option value="new">新しい順</option><option value="old">古い順</option></select></label>
+    </div>
+    <div class="cl-th" id="cl-th" role="group" aria-label="テーマ"></div>
+    <p class="cl-res" aria-live="polite"><span><b id="cl-c">–</b> 件</span><button type="button" id="cl-clear" hidden>条件をクリア</button></p>
+    <ul class="cl-list" id="cl-list"></ul>
+    <p class="cl-none" id="cl-none" hidden>該当する記事が見つかりませんでした。<br>キーワードを短くするか、条件をクリアしてお試しください。</p>
+    <div class="cl-next" id="cl-next" hidden><button type="button"></button></div>
+  </section>
 </div>
 
 <div id="footer" style="background:#fff;padding:104px clamp(20px,4vw,40px) 40px">
@@ -135,99 +241,95 @@ gtag('config', 'G-FNNWKSZCK5');
 </div>
 
 <script>
-(async () => {
-  const container = document.getElementById('articles');
-  const noResults = document.getElementById('no-results');
-  const searchInput = document.getElementById('search-input');
-  const genreFilters = document.getElementById('genre-filters');
-  let allPosts = [];
-  let activeGenre = '';
+(async function () {
+  var $ = function (id) { return document.getElementById(id); }, root = $('cl'), PAGE = 20;
+  /* 記事のタイトルの前半（｜や？の前）から分ける。1本が複数のテーマに入ってよい（一覧に出す名前は、先に当たったもの） */
+  var THEMES = [
+    ['job', '転職先・職種', /転職先|職種|業界|(へ|に|への)転職|になるには|なれる|仕事とは|以外の仕事|活かせる(教師以外の)?仕事|在宅|フリーランス|起業|転職 地方|で転職する/],
+    ['how', '転職活動', /転職活動|面接(?!指導)|自己PR|職務経歴|履歴書|志望動機|エージェント|転職サイト|SPI|情報収集|自己分析|転職.*(時期|タイミング|ガイド|資格|進め方|難しい|失敗|遅い|早い)|未経験|体験談|実例|キャリアチェンジ|異業種/],
+    ['leave', '退職・手続き', /退職|引き継ぎ|失業保険|手続き|辞めた(後|あと)|辞める前/],
+    ['rest', '休職・休暇', /休職|復職|休暇|病休|産休|育休|時短|看護休|介護休|有給|年休|代休|自己啓発等休業|適応障害|うつ|メンタル|ストレス|燃え尽き|バーンアウト|精神疾患/],
+    ['money', 'お金・待遇', /年収|給料|給与|ボーナス|残業代|手当|退職金|年末調整|貯金|副業|給特法|住民税|費用|料金|人事評価/],
+    ['worry', '辞めたい・悩み', /辞め|つらい|しんどい|疲れ|限界|向いて|行きたくない|逃げたい|後悔|怖い|孤立|憂うつ|不安|反対|パワハラ|人間関係|もったいない|やりがい|決断|迷/],
+    ['career', 'キャリア・強み', /キャリア|強み|スキル|コーチング|相談|資格|大学院|ワークライフバランス/],
+    ['school', '学校の仕事', /担任|授業|学級|成績|所見|指導|会議|行事|運動会|文化祭|修学旅行|卒業|球技|調査書|分掌|部活|異動|評価|申告書|残業|労働時間|勤務|休憩|定時|土日|持ち帰り|保護者|初任者|研修|主任|主務教諭|再任用|意向調査|学習指導要領|授業時数|閉庁日|年度末|始業式|採用倍率|人手不足|いじめ|不登校|三者面談|年末年始|管理職/]
+  ];
+  var WHO = [['20', '20代', /20代|[1-5]年目|新任|初任者|第二新卒/], ['30', '30代', /30代/], ['40', '40代・50代', /40代|50代|早期退職|再任用/], ['e', '小学校', /小学校/], ['j', '中学校', /中学校|中学/], ['h', '高校', /高校|高等学校/], ['s', '特別支援学校', /特別支援/], ['n', '養護・栄養教諭', /養護教諭|栄養教諭/], ['p', '講師・非常勤', /講師|非常勤|臨時的任用/]];
+  var ZUKAN = [].map.call(document.querySelectorAll('.zk'), function (a) { return a.getAttribute('href').replace(/\//g, ''); });
+  var posts = [], st = { view: 'all', q: '', theme: '', who: '', sort: 'new', n: PAGE };
+  var esc = function (s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var strip = function (s) { var d = new DOMParser().parseFromString(s || '', 'text/html'); return d.body.textContent.replace(/\s+/g, ' ').trim(); };
 
-  // ジャンル分類ルール（タイトルキーワードマッチング）
-  const GENRE_RULES = {
-    '悩み':   ['辞めたい','つらい','限界','向いていない','後悔','うつ','休職','言えない','決断できない','難しい','人間関係','ストレス','不安'],
-    '20代':   ['20代','1年目','二十代'],
-    '30代':   ['30代','三十代'],
-    '40代':   ['40代','四十代'],
-    '転職活動': ['自己PR','職務経歴書','エージェント','転職サイト','面接','退職理由','タイミング','時期','転職活動','未経験','禁止','活動してもいい'],
-    '職種':   ['事務職','営業職','人事','IT業界','教育業界','職種','転職先','人材','キャリアアドバイザー','中学','小学','高校'],
-    '手続き': ['手続き','退職金','退職代行','年度途中','退職届','社会保険','自己都合'],
-    'キャリア': ['キャリア','スキル','強み','年収','コーチング','相談','費用','料金'],
-  };
-
-  function getGenre(title) {
-    for (const [genre, keywords] of Object.entries(GENRE_RULES)) {
-      if (keywords.some(k => title.includes(k))) return genre;
-    }
-    return '';
+  function prep(p) {
+    var t = p.t.replace(/【20\d\d年版】/g, '').trim(), i = t.search(/[｜|]/);
+    p.h = i > 0 ? t.slice(0, i).trim() : t; p.b = i > 0 ? t.slice(i + 1).trim() : '';
+    var pick = function (s) { return THEMES.filter(function (x) { return x[2].test(s); }).map(function (x) { return x[0]; }); };
+    p.th = pick(p.h.split('？')[0]); if (!p.th.length) p.th = pick(t); if (!p.th.length) p.th = ['career'];
+    p.wh = WHO.filter(function (x) { return x[2].test(t); }).map(function (x) { return x[0]; });
+    p.k = (p.t + ' ' + (p.x || '')).toLowerCase();
+    return p;
   }
-
-  // 記事取得（最大100件）
-  try {
-    const res = await fetch('/data/wp-posts?per_page=100&_embed=wp:featuredmedia');
-    allPosts = await res.json();
-// 特集：先生のキャリア図鑑（WordPress移行データ外の独自ページ）
-allPosts = allPosts.filter(p => p.slug !== 'kyoin-tenshoku-taikendan-riku');
-allPosts.unshift({slug:'kyoin-tenshoku-taikendan-riku',date:'2026-12-12T09:00:00',title:{rendered:'教員から民間企業へ転職した体験談｜30社以上の不採用を経験した元中学校教員のキャリア'},excerpt:{rendered:'公立中学校の社会科教員から民間企業へ。30社以上の不採用を経験し、EdTech営業、非常勤講師、独立を経て先生キャリアコーチ代表になった森川陸の転職体験談。'},_embedded:{'wp:featuredmedia':[{source_url:'/images/2026-12/riku-portrait.jpg'}]}});
-allPosts.unshift({slug:'kyoin-freelance-kyoshi-seren',date:'2026-12-14T09:00:00',title:{rendered:'フリーランス教師とは？公立小学校の元教員が担任とビジネスの二刀流を選んだ理由'},excerpt:{rendered:'公立小学校の教員を5年目で退職し、フリーランス教師としてNIJINに参画した菊地世恋さんのインタビュー。メタバース担任と企業連携の「二刀流」を選んだ理由と、これから創りたい教育を本人の言葉で紹介します。'},_embedded:{'wp:featuredmedia':[{source_url:'https://recruit.nijin.co.jp/wp-content/uploads/2026/08/%E7%B7%91-%E7%99%BD-%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB-%E5%89%AF%E6%A5%AD-%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81-%E3%83%96%E3%83%AD%E3%82%B0%E3%83%90%E3%83%8A%E3%83%BC-1024x576.jpg'}]}});
-allPosts.unshift({slug:'kyoin-biyo-gyokai-tenshoku',date:'2026-12-16T09:00:00',title:{rendered:'教員から美容業界へ転職｜中学校教員を3年で辞めた青田梨沙のキャリア体験談'},excerpt:{rendered:'中学校の英語教員から美容業界へ転職した青田梨沙の体験談。退職の理由、人との出会い、異業種での経験、福島での教育と地方創生への展望を紹介します。'},_embedded:{'wp:featuredmedia':[{source_url:'/images/2026-12/aotari-profile.webp'}]}});
-allPosts.unshift({slug:'kyoin-chiikiokoshi-kyoryokutai-tenshoku',date:'2026-12-23T09:00:00',title:{rendered:'教員から地域おこし協力隊へ｜元中学校教師の転職理由と働き方'},excerpt:{rendered:'中学校教師を29歳で退職し、海外への旅を経て地域おこし協力隊となった横田健人さん。教員を辞めた理由、転職までの経緯、ユースワーカーとして中高生の居場所をつくる現在の仕事や働き方について伺いました。'},_embedded:{'wp:featuredmedia':[{source_url:'/images/2026-12/yokota-profile.webp'}]}});
-allPosts.unshift({slug:'kyoin-seimeihoken-tenshoku-yamashita',date:'2026-12-26T09:00:00',title:{rendered:'教員から外資系生命保険会社へ転職｜元中学校教員・山下敦史さんのキャリアインタビュー'},excerpt:{rendered:'7年間の中学校教員生活を経て、外資系生命保険会社へ転職した山下敦史さん。転職の理由、営業職の仕事内容、働き方や価値観の変化、現役教員へのメッセージを紹介します。'},_embedded:{'wp:featuredmedia':[{source_url:'/images/2026-12/yamashita-profile.webp'}]}});
-allPosts.unshift({slug:'kyoin-houkago-day-tenshoku',date:'2026-12-29T09:00:00',title:{rendered:'小学校教員から放課後等デイサービスへ転職｜藤本智子さんのキャリアインタビュー'},excerpt:{rendered:'小学校教員を5年間務め、児童発達支援・放課後等デイサービスの仕事へ転職した藤本智子さん。転職を考えたきっかけ、転職活動、1日の流れ、教員時代との働き方の違いを紹介します。'},_embedded:{'wp:featuredmedia':[{source_url:'/images/2026-12/fujimoto-profile.webp'}]}});
-    render();
-  } catch(e) {
-    container.innerHTML = '<p class="loading" style="color:#e06">記事の読み込みに失敗しました。</p>';
-    return;
+  function merge(list) {
+    var seen = {}; posts.forEach(function (p) { seen[p.s] = 1; }); var add = 0;
+    list.forEach(function (p) { if (!seen[p.s] && ZUKAN.indexOf(p.s) < 0) { seen[p.s] = 1; posts.push(prep(p)); add++; } });
+    return add;
   }
-
-  function render() {
-    const q = searchInput.value.trim().toLowerCase();
-    const filtered = allPosts.filter(p => {
-      const title = p.title.rendered.replace(/<[^>]+>/g,'');
-      const titleL = title.toLowerCase();
-      const excerpt = p.excerpt.rendered.replace(/<[^>]+>/g,'').toLowerCase();
-      const matchSearch = !q || titleL.includes(q) || excerpt.includes(q);
-      const matchGenre = !activeGenre || getGenre(title) === activeGenre;
-      return matchSearch && matchGenre;
-    });
-    if (!filtered.length) {
-      container.innerHTML = '';
-      noResults.style.display = 'block';
-      return;
-    }
-    noResults.style.display = 'none';
-    container.innerHTML = filtered.map(p => {
-      const date = new Date(p.date).toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric'});
-      const thumb = p._embedded?.['wp:featuredmedia']?.[0]?.source_url || '';
-      const excerpt = p.excerpt.rendered.replace(/<[^>]+>/g,'').replace(/\[.*?\]/g,'').trim().slice(0,80) + '…';
-      const title = p.title.rendered.replace(/<[^>]+>/g,'');
-      return `<a href="/${p.slug}/" class="card" style="display:block;color:inherit">
-        ${thumb ? `<img class="card-thumb" src="${thumb}" alt="${title}" loading="lazy">` : `<div class="card-thumb" style="background:#F0F7F5"></div>`}
-        <div class="card-body">
-          <p class="card-date">${date}</p>
-          <h2 class="card-title">${title}</h2>
-          <p class="card-excerpt">${excerpt}</p>
-        </div>
-      </a>`;
+  function hit(p, skip) {
+    return (skip === 'theme' || !st.theme || p.th.indexOf(st.theme) >= 0) && (!st.who || p.wh.indexOf(st.who) >= 0) &&
+      st.q.toLowerCase().split(/[\s　]+/).every(function (w) { return p.k.indexOf(w) >= 0; });
+  }
+  function draw() {
+    root.dataset.view = st.view;
+    root.querySelectorAll('[role=tab]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.v === st.view)); });
+    $('cl-zukan').hidden = st.view === 'column'; $('cl-column').hidden = st.view === 'zukan';
+    root.querySelector('.cl-more').hidden = st.view !== 'all';
+    $('cl-n').textContent = posts.length || '';
+    var base = posts.filter(function (p) { return hit(p, 'theme'); });
+    $('cl-th').innerHTML = [['', 'すべて']].concat(THEMES).map(function (x) {
+      var c = x[0] ? base.filter(function (p) { return p.th.indexOf(x[0]) >= 0; }).length : base.length;
+      return '<button type="button" data-t="' + x[0] + '" aria-pressed="' + (st.theme === x[0]) + '">' + x[1] + '<small>' + c + '</small></button>';
     }).join('');
+    var list = base.filter(function (p) { return hit(p); }).sort(function (a, b) { return (a.d < b.d ? 1 : a.d > b.d ? -1 : 0) * (st.sort === 'old' ? -1 : 1); });
+    var fresh = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+    $('cl-list').innerHTML = list.slice(0, st.n).map(function (p) {
+      var key = st.theme || p.th[0], name = THEMES.filter(function (x) { return x[0] === key; })[0][1];
+      return `<li><a href="/${encodeURI(p.s)}/"><span class="cl-m"><time datetime="${p.d}">${p.d.replace(/-/g, '.')}</time><span>${name}</span>${p.d >= fresh ? '<i>新着</i>' : ''}</span><span class="cl-t">${esc(p.h)}</span>${p.b ? `<span class="cl-s">${esc(p.b)}</span>` : ''}</a></li>`;
+    }).join('');
+    $('cl-c').textContent = list.length; $('cl-none').hidden = list.length > 0; $('cl-list').hidden = !list.length;
+    var rest = list.length - st.n; $('cl-next').hidden = rest <= 0; $('cl-next').firstElementChild.textContent = 'もっと見る（残り' + rest + '件）';
+    $('cl-clear').hidden = !(st.q || st.theme || st.who); $('cl-who').className = st.who ? 'on' : '';
   }
+  function url() {
+    var p = new URLSearchParams(); if (st.view !== 'all') p.set('view', st.view); ['theme', 'who', 'q'].forEach(function (k) { if (st[k]) p.set(k, st[k]); }); if (st.sort !== 'new') p.set('sort', st.sort);
+    try { history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '')); } catch (e) {}
+  }
+  function set(o) { st.n = PAGE; for (var k in o) st[k] = o[k]; draw(); url(); }
 
-  // 検索
-  searchInput.addEventListener('input', render);
+  WHO.forEach(function (x) { $('cl-who').add(new Option(x[1], x[0])); });
+  var u = new URLSearchParams(location.search);
+  if (['zukan', 'column'].indexOf(u.get('view')) >= 0) st.view = u.get('view');
+  if (THEMES.some(function (x) { return x[0] === u.get('theme'); })) st.theme = u.get('theme');
+  if (WHO.some(function (x) { return x[0] === u.get('who'); })) st.who = u.get('who');
+  st.q = (u.get('q') || '').trim(); if (u.get('sort') === 'old') st.sort = 'old';
+  $('cl-q').value = st.q; $('cl-who').value = st.who; $('cl-sort').value = st.sort;
 
-  // ジャンルボタン
-  genreFilters.addEventListener('click', e => {
-    const btn = e.target.closest('.genre-btn');
-    if (!btn) return;
-    activeGenre = btn.dataset.genre;
-    document.querySelectorAll('.genre-btn').forEach(b => {
-      const isActive = b === btn;
-      b.style.background = isActive ? '#2C9E82' : '#fff';
-      b.style.color = isActive ? '#fff' : '#444';
-      b.style.borderColor = isActive ? '#2C9E82' : '#E0E0E0';
-    });
-    render();
-  });
+  root.querySelector('.cl-tabs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) set({ view: b.dataset.v }); });
+  root.querySelector('.cl-more').addEventListener('click', function () { set({ view: 'zukan' }); root.scrollIntoView(); });
+  $('cl-th').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var t = b.dataset.t, x = this.scrollLeft; set({ theme: t }); this.scrollLeft = x; var n = this.querySelector('[data-t="' + t + '"]'); if (n) n.focus({ preventScroll: true }); });
+  $('cl-q').addEventListener('input', function () { set({ q: this.value.trim() }); });
+  $('cl-who').addEventListener('change', function () { set({ who: this.value }); });
+  $('cl-sort').addEventListener('change', function () { set({ sort: this.value }); });
+  $('cl-clear').addEventListener('click', function () { $('cl-q').value = ''; $('cl-who').value = ''; set({ q: '', theme: '', who: '' }); });
+  $('cl-next').addEventListener('click', function () { var at = st.n; st.n += PAGE; draw(); var a = $('cl-list').children[at]; if (a) a.firstElementChild.focus({ preventScroll: true }); });
+
+  draw();
+  /* まず軽い索引を出し、あとから最新の一覧（毎日の追加分）を足す */
+  try { merge(window.__COLUMN_INDEX__ || await (await fetch('/data/column-index.json')).json()); draw(); } catch (e) {}
+  try {
+    var wp = await (await fetch('/data/wp-posts?per_page=100&_embed=wp:featuredmedia')).json();
+    if (merge(wp.map(function (p) { return { s: p.slug, t: strip(p.title.rendered), d: p.date.slice(0, 10), x: strip(p.excerpt.rendered).slice(0, 70) }; }))) draw();
+  } catch (e) {}
+  if (!posts.length) { $('cl-none').hidden = false; $('cl-none').textContent = '記事の読み込みに失敗しました。時間をおいてお試しください。'; }
 })();
 </script>
 <script>
