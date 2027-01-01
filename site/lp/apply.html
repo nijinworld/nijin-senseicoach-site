@@ -254,6 +254,43 @@ a{color:#2C9E82;text-decoration:none}
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="814">
 <meta name="twitter:card" content="summary_large_image">
+<style>
+.page-hero{background:#2C9E82;padding:30px clamp(20px,4vw,40px) 32px}.page-hero::after{border-color:rgba(255,255,255,.22)}
+.hero-label{color:#fff;margin:0 0 10px}.hero-title{font-size:clamp(23px,3vw,38px)}.hero-sub{margin-top:8px;color:#fff;max-width:800px}
+.main-wrap{max-width:920px;padding-top:40px}
+.bk{--g:#2C9E82;--gd:#1F7A64;--ln:#DDE5E2}.bk [hidden]{display:none!important}
+.bk button{font-family:inherit;letter-spacing:inherit}
+.bk h2{margin:0;font-size:24px;line-height:1.5}.bk-lead{margin:6px 0 0;font-size:14px;line-height:1.8;color:#555}
+.bk-who{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.bk-who button{min-height:42px;padding:0 18px;border:1.5px solid var(--ln);border-radius:99px;background:#fff;font-size:14px;color:#333;cursor:pointer}
+.bk-who button[aria-pressed=true]{background:var(--gd);border-color:var(--gd);color:#fff;font-weight:700}
+.bk-pick{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;margin-top:26px;min-height:380px}
+.bk-nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.bk-nav b{font-size:17px}
+.bk-nav button{width:44px;height:44px;border:1.5px solid var(--ln);border-radius:50%;background:#fff;font-size:18px;color:var(--gd);cursor:pointer}.bk-nav button:disabled{opacity:.3;cursor:default}
+.bk-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.bk-cal span{padding:6px 0;font-size:12px;color:#666}
+.bk-cal button{aspect-ratio:1/1;min-height:42px;max-height:54px;width:100%;border:0;border-radius:10px;background:none;font-size:15px;color:#9a9f9d}
+.bk-cal button:not(:disabled){background:#E6F3EF;color:var(--gd);font-weight:700;cursor:pointer}
+.bk-cal button:not(:disabled):hover{background:#CFE8E0}.bk-cal button[aria-pressed=true]:not(:disabled){background:var(--gd);color:#fff}
+.bk-key{margin:12px 0 0;font-size:12px;color:#666;display:flex;align-items:center;gap:7px}.bk-key i{width:14px;height:14px;border-radius:4px;background:#CFE8E0}
+.bk-day{margin:0 0 14px;padding-top:9px;font-size:17px;font-weight:700}
+.bk-times{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bk-times button{min-height:52px;border:1.5px solid var(--g);border-radius:8px;background:#fff;color:var(--gd);font-size:16px;font-weight:700;cursor:pointer}.bk-times button:hover{background:var(--gd);color:#fff}
+.bk-msg{grid-column:1/-1;padding:50px 20px;border-radius:10px;background:#F4F8F6;text-align:center;font-size:15px;line-height:2}
+.bk-sel{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:22px 0 30px;padding:18px 22px;border-radius:10px;background:#E6F3EF}
+.bk-sel b{display:block;font-size:19px;line-height:1.5}.bk-sel span{font-size:13px;color:#47605a}.bk-sel button{flex:none;min-height:44px;border:0;background:none;color:var(--gd);font-size:14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.bk form{max-width:640px}.bk .fields{margin-bottom:20px}.bk .field label{font-size:14px;font-weight:700}.bk .tag{font-weight:400!important}.bk .field input,.bk .field select,.bk .field textarea{font-size:16px!important}
+.bk .req{background:#C2452D}.bk .tag:focus-within{outline:2px solid var(--gd);outline-offset:2px}.bk .tag input{display:block;position:absolute;opacity:0;width:1px;height:1px}
+.bk .field input[aria-invalid=true]{border-color:#C2452D;background:#FFF8F6}.bk-er{margin:0;font-size:13px;color:#B23A22}
+.bk-q{margin-top:30px}.bk-qt{margin:0 0 12px;font-size:17px;font-weight:700}.bk-qt small{margin-left:9px;font-size:13px;font-weight:400;color:#666}.bk-q .tag-group{gap:10px}.bk-q .tag{min-height:46px;padding:0 18px;border-radius:99px;font-size:15px;position:relative}.bk-q .tag:has(input:checked){border-color:var(--gd);background:var(--gd);color:#fff;font-weight:700!important}.bk-q .bk-er{margin-top:9px}.bk-q textarea{height:104px}#bk-next{margin-top:30px;max-width:640px}#bk-2 .bk-note{max-width:640px}.bk-q .field{max-width:640px}
+.bk-link{min-height:40px;border:0;background:none;color:var(--gd);font-size:14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.bk-go{width:100%;min-height:62px;border:0;border-radius:8px;background:var(--gd);color:#fff;font-size:18px;font-weight:700;cursor:pointer}.bk-go:hover{background:#18634F}.bk-go:disabled{background:#8FA9A1;cursor:wait}
+.bk-note{margin:12px 0 0;font-size:13px;line-height:1.8;color:#666;text-align:center}.bk-hp{position:absolute;left:-9999px}
+.bk-done{text-align:center}.bk-ck{width:64px;height:64px;margin:0 auto 18px;border-radius:50%;background:var(--gd);color:#fff;font-size:30px;line-height:64px}.bk-done .bk-sel{justify-content:center;text-align:center;max-width:520px;margin:24px auto}.bk-done p{line-height:1.9}
+.bk-line{max-width:520px;margin:36px auto 0;padding:26px 22px;border:1.5px solid var(--ln);border-radius:12px}.bk-line p{margin:0 0 16px;font-size:14px}.bk .line-btn{background:#058A3B}
+@media(max-width:768px){.site-logo small{display:none}}
+@media(max-width:720px){.main-wrap{padding-top:28px;padding-bottom:64px}.steps{padding:0 20px}.step{padding:12px 3px 12px 0;font-size:12px;gap:5px}.step-sep{padding:0 2px}.step-n{width:20px;height:20px}.bk h2{font-size:20px}.bk-pick{grid-template-columns:1fr;gap:20px;margin-top:18px}.bk-cal button{max-height:46px}.bk-sel{padding:15px 16px}.bk-sel b{font-size:17px}.line-btn{padding:15px 24px}}
+</style>
 </head>
 <body>
 
@@ -277,191 +314,86 @@ a{color:#2C9E82;text-decoration:none}
 <section class="page-hero">
   <p class="hero-label">FREE CONSULTATION</p>
   <h1 class="hero-title">キャリア相談申込み</h1>
-  <p class="hero-sub">プロコーチによる30分の無料1on1相談（Zoom）。転職するかどうか決まっていない段階でも歓迎です。</p>
+  <p class="hero-sub">プロコーチによる45分の無料1on1相談（Zoom）。転職するかどうか決まっていない段階でも歓迎です。</p>
 </section>
 
-<!-- STEPS BAR (3 steps) -->
+<!-- STEPS BAR (4 steps) -->
 <div class="steps">
-  <div class="step active" id="s1"><div class="step-n">1</div><span>情報入力＆コーチ選択</span></div>
+  <div class="step active" id="s1"><div class="step-n">1</div><span>日時を選ぶ</span></div>
   <div class="step-sep">›</div>
-  <div class="step" id="s2"><div class="step-n">2</div><span>日程を選ぶ</span></div>
+  <div class="step" id="s2"><div class="step-n">2</div><span>今の状況</span></div>
   <div class="step-sep">›</div>
-  <div class="step" id="s3"><div class="step-n">3</div><span>予約完了</span></div>
+  <div class="step" id="s3"><div class="step-n">3</div><span>ご連絡先</span></div>
+  <div class="step-sep">›</div>
+  <div class="step" id="s4"><div class="step-n">4</div><span>完了</span></div>
 </div>
 
-<!-- MAIN -->
-<div class="main-wrap">
+<div class="main-wrap bk" id="bk">
 
-  <!-- ═══ STEP 1: 情報入力 ＆ コーチ選択（統合） ═══ -->
-  <section id="step1-section">
-    <p class="sec-label">STEP 1 ― 現在のご状況を教えてください</p>
+  <!-- 1. 日時を選ぶ -->
+  <section id="bk-1">
+    <h2 tabindex="-1">ご希望の日時を選んでください</h2>
+    <p class="bk-lead">45分・Zoom・無料です。1分ほどで予約できます。</p>
+    <div class="bk-who" id="bk-who" role="group" aria-label="担当コーチ" hidden></div>
+    <div class="bk-pick" id="bk-pick" aria-live="polite"><p class="bk-msg">空いている日時を確認しています…</p></div>
+  </section>
 
-    <div class="fields">
-      <div class="field">
-        <label>お名前 <span class="req">必須</span></label>
-        <input type="text" id="name" placeholder="山田 太郎">
-      </div>
-    </div>
-
-    <div class="fields cols2">
-      <div class="field">
-        <label>電話番号 <span class="req">必須</span></label>
-        <input type="tel" id="phone" placeholder="090-1234-5678">
-        <p class="hint">ハイフンあり・なし、どちらでも可</p>
-      </div>
-      <div class="field">
-        <label>メールアドレス <span class="req">必須</span></label>
-        <input type="email" id="email" placeholder="example@email.com">
-      </div>
-    </div>
-
-    <div class="fields cols2">
-      <div class="field">
-        <label>現在の校種・職種 <span class="req">必須</span></label>
-        <select id="job_type">
-          <option value="" disabled selected>選択してください</option>
-          <option>小学校教員</option>
-          <option>中学校教員</option>
-          <option>高校教員</option>
-          <option>特別支援学校教員</option>
-          <option>保育士・幼稚園教員</option>
-          <option>講師（常勤・非常勤）</option>
-          <option>教育委員会・行政</option>
-          <option>教員以外（転職済み）</option>
-          <option>その他</option>
-        </select>
-      </div>
-      <div class="field">
-        <label>教員歴 <span class="req">必須</span></label>
-        <select id="years">
-          <option value="" disabled selected>選択してください</option>
-          <option>1年目</option>
-          <option>2〜3年目</option>
-          <option>4〜6年目</option>
-          <option>7〜10年目</option>
-          <option>11年目以上</option>
-        </select>
-      </div>
-    </div>
-
-    <div class="fields">
-      <div class="field">
-        <label>今、一番気になっていること <span class="req">必須</span></label>
-        <div class="tag-group">
+  <!-- 2. 今の状況（タップで答える） -->
+  <section id="bk-2" hidden>
+    <h2 tabindex="-1">今の状況を教えてください</h2>
+    <p class="bk-lead">あなたに合わせて準備をしておきます。あてはまるものをタップするだけです。</p>
+    <div class="bk-q" id="q-concern"><p class="bk-qt">気になっていることは？<small>いくつでも</small></p><div class="tag-group">
           <label class="tag"><input type="checkbox" name="concern" value="転職するか迷っている">転職するか迷っている</label>
           <label class="tag"><input type="checkbox" name="concern" value="転職したいが進め方がわからない">転職したいが進め方がわからない</label>
           <label class="tag"><input type="checkbox" name="concern" value="自分に何ができるかわからない">自分に何ができるかわからない</label>
           <label class="tag"><input type="checkbox" name="concern" value="教員を続けるか悩んでいる">教員を続けるか悩んでいる</label>
           <label class="tag"><input type="checkbox" name="concern" value="副業・独立に興味がある">副業・独立に興味がある</label>
           <label class="tag"><input type="checkbox" name="concern" value="その他">その他</label>
-        </div>
-      </div>
-      <div class="field">
-        <label>相談したいこと・補足 <span class="opt">任意</span></label>
-        <textarea placeholder="「何を相談したいかわからない」でも大丈夫です。"></textarea>
-      </div>
-    </div>
-
-    <!-- コーチ選択（統合） -->
-    <div class="coach-sub-divider"><span>相談したいコーチを選んでください</span></div>
-
-    <div class="coach-grid">
-
-      <!-- りくコーチ（左） -->
-      <div class="coach-card" id="card-riku" data-url="" data-type="jicoo" data-jicoo-id="9C82N4wBcuat" data-name="森川 陸 コーチ" onclick="selectCoach(this)">
-        <div class="coach-photo">
-          <img src="/wp-content/uploads/2026/04/芝生の上で座る_20260319のコピー2.jpg" alt="森川陸">
-        </div>
-        <p class="coach-name">森川 陸（代表）</p>
-        <p class="coach-name-sub">MORIKAWA RIKU</p>
-        <div class="coach-tags">
-          <span class="coach-tag">先生キャリアコーチ代表</span>
-          <span class="coach-tag">米国CTI認定プロコーチ</span>
-          <span class="coach-tag">元中学校教員</span>
-          <span class="coach-tag">支援実績200名+</span>
-        </div>
-        <p class="coach-bio">
-          中学校教員として3年間勤務したのち、都内の教育系スタートアップに転職。その後プロコーチの資格を取得し独立。現在は私立高校の教員として働きながら先生キャリアコーチの代表を務め、数多くの先生のキャリア支援に従事。
-        </p>
-      </div>
-
-
-    </div>
-
-    <div class="btn-wrap" style="display:none">
-      <button type="button" class="primary-btn" id="to-timerex-btn" disabled>
-        日程を選ぶ <span class="arr">→</span>
-      </button>
-      <p class="hint" style="margin-top:12px" id="coach-hint">必要事項の入力とコーチの選択をしてください</p>
-    </div>
+        </div><p class="bk-er" hidden>1つ以上選んでください</p></div>
+    <div class="bk-q" id="q-job"><p class="bk-qt">今のお仕事は？</p><div class="tag-group"><label class="tag"><input type="radio" name="job_type" value="小学校教員">小学校教員</label><label class="tag"><input type="radio" name="job_type" value="中学校教員">中学校教員</label><label class="tag"><input type="radio" name="job_type" value="高校教員">高校教員</label><label class="tag"><input type="radio" name="job_type" value="特別支援学校教員">特別支援学校教員</label><label class="tag"><input type="radio" name="job_type" value="保育士・幼稚園教員">保育士・幼稚園教員</label><label class="tag"><input type="radio" name="job_type" value="講師（常勤・非常勤）">講師（常勤・非常勤）</label><label class="tag"><input type="radio" name="job_type" value="教育委員会・行政">教育委員会・行政</label><label class="tag"><input type="radio" name="job_type" value="教員以外（転職済み）">教員以外（転職済み）</label><label class="tag"><input type="radio" name="job_type" value="その他">その他</label></div><p class="bk-er" hidden>1つ選んでください</p></div>
+    <div class="bk-q" id="q-years"><p class="bk-qt">教員歴は？</p><div class="tag-group"><label class="tag"><input type="radio" name="years" value="1年目">1年目</label><label class="tag"><input type="radio" name="years" value="2〜3年目">2〜3年目</label><label class="tag"><input type="radio" name="years" value="4〜6年目">4〜6年目</label><label class="tag"><input type="radio" name="years" value="7〜10年目">7〜10年目</label><label class="tag"><input type="radio" name="years" value="11年目以上">11年目以上</label></div><p class="bk-er" hidden>1つ選んでください</p></div>
+    <div class="bk-q"><p class="bk-qt"><label for="note">相談したいことを、ひとことで<small>任意</small></label></p>
+      <div class="field"><textarea id="note" maxlength="1000" placeholder="例：来年度も続けるか迷っています。&#10;例：転職したいけど、何から始めればいいかわかりません。"></textarea></div></div>
+    <button type="button" class="bk-go" id="bk-next">次へ（ご連絡先の入力）</button>
+    <p class="bk-note"><button type="button" class="bk-link" data-go="1">日時を選び直す</button></p>
   </section>
 
-  <!-- ═══ STEP 2: 日程選択 ═══ -->
-  <section id="timerex-section">
-    <div class="sec-divider"><span>STEP 2 ― ご都合のよい日程を選んでください</span></div>
-
-    <div class="selected-coach-note">
-      <span style="font-size:18px">📅</span>
-      <span>担当コーチ：<strong id="selected-coach-name"></strong> との相談 / 30分・Zoom・無料</span>
-    </div>
-
-    <!-- 森川コーチ：Jicoo埋め込み（動的生成） -->
-    <div id="jicoo-container" style="display:none"></div>
-
-    <!-- TimeRexリンク -->
-    <div id="timerex-link-container" style="display:none;text-align:center;padding:48px 24px;background:#F9FBFA;border:1.5px solid #E0E0E0;border-radius:10px">
-      <p style="font-size:14px;color:#555;margin:0 0 24px;line-height:1.8">下のボタンから空き日程を確認・ご予約いただけます。<br>新しいタブでカレンダーが開きます。</p>
-      <a id="timerex-btn" href="#" target="_blank" rel="noopener" class="primary-btn" style="text-decoration:none">
-        カレンダーで日程を選ぶ <span class="arr">↗</span>
-      </a>
-    </div>
+  <!-- 3. 連絡先 -->
+  <section id="bk-3" hidden>
+    <h2 tabindex="-1">最後に、ご連絡先を入力してください</h2>
+    <div class="bk-sel"><div><b id="bk-when"></b><span id="bk-by"></span></div><button type="button" data-go="1">日時を変える</button></div>
+    <form id="bk-f" novalidate>
+      <div class="fields">
+        <div class="field"><label for="name">お名前 <span class="req">必須</span></label><input type="text" id="name" autocomplete="name" placeholder="山田 太郎"><p class="bk-er" id="name-e" hidden>お名前を入力してください</p></div>
+        <div class="field"><label for="email">メールアドレス <span class="req">必須</span></label><input type="email" id="email" autocomplete="email" inputmode="email" placeholder="example@email.com"><p class="hint" style="color:#666">ZoomのURLをお送りします</p><p class="bk-er" id="email-e" hidden>メールアドレスを正しく入力してください</p></div>
+        <div class="field"><label for="phone">電話番号 <span class="req">必須</span></label><input type="tel" id="phone" autocomplete="tel" placeholder="09012345678"><p class="bk-er" id="phone-e" hidden>電話番号を正しく入力してください</p></div>
+      </div>
+      <label class="bk-hp" aria-hidden="true">入力しないでください<input type="text" id="website" tabindex="-1" autocomplete="off"></label>
+      <p class="bk-er" id="bk-err" role="alert" style="margin-bottom:12px" hidden></p>
+      <button class="bk-go" id="bk-go">この日時で予約する</button>
+      <p class="bk-note">予約後のキャンセル・日時の変更は、確認メールからいつでもできます。<br><button type="button" class="bk-link" data-go="2">ひとつ前に戻る</button></p>
+    </form>
   </section>
 
-  <!-- ═══ STEP 3: LINE登録 ═══ -->
-  <section id="line-section" style="display:none">
-    <div class="sec-divider"><span>STEP 3 ― LINEを追加してZoomリンクを受け取る</span></div>
-
-    <div class="line-card">
-      <div class="line-flow">
-        <div class="line-step">
-          <div class="line-step-num">1</div>
-          <p class="line-step-text">上のカレンダーから<br>ご希望の日程を選ぶ</p>
-        </div>
-        <div class="line-arrow">→</div>
-        <div class="line-step">
-          <div class="line-step-num">2</div>
-          <p class="line-step-text">下のボタンから<br>LINEを追加する</p>
-        </div>
-        <div class="line-arrow">→</div>
-        <div class="line-step">
-          <div class="line-step-num">3</div>
-          <p class="line-step-text">LINEにお名前を<br>送信する</p>
-        </div>
-        <div class="line-arrow">→</div>
-        <div class="line-step">
-          <div class="line-step-num" style="background:#2C9E82">✓</div>
-          <p class="line-step-text">ZoomリンクをLINEで<br>受け取る</p>
-        </div>
-      </div>
-
-      <div class="line-notice">
-        <p>予約後、<strong>LINEにお名前をお送りください</strong>。担当コーチよりZoomのURLをお送りします。</p>
-        <p style="margin:0;font-size:12px;color:#999">※ お名前は予約フォームに入力した名前と同じものをお送りください</p>
-      </div>
-
-      <div style="text-align:center;margin-top:28px">
-        <a href="https://lin.ee/76tixB3" target="_blank" rel="noopener" class="line-btn">
-          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" style="flex-shrink:0">
-            <rect width="22" height="22" rx="6" fill="#fff"/>
-            <path d="M11 4C7.13 4 4 6.72 4 10.08c0 2.68 1.79 5.01 4.47 5.98.16.06.38.18.43.41.05.21-.01.54-.05.75l-.07.41c-.02.13-.11.51.45.28.56-.23 3.02-1.78 4.12-3.05C14.79 13.86 18 12.14 18 10.08 18 6.72 14.87 4 11 4Z" fill="#06C755"/>
-          </svg>
-          LINEを追加する
-        </a>
-        <p class="hint" style="margin-top:10px">追加後、トーク画面にお名前をお送りください</p>
-      </div>
-    </div>
+  <!-- 4. 完了 -->
+  <section id="bk-4" class="bk-done" hidden>
+    <div class="bk-ck" aria-hidden="true">✓</div>
+    <h2 tabindex="-1">予約が完了しました</h2>
+    <div class="bk-sel"><div><b id="bk-when2"></b><span id="bk-by2"></span></div></div>
+    <p id="bk-mail"></p>
+    <div class="bk-line"><p><b>LINEでも相談できます（任意）</b><br>予約の変更や、当日までに聞いておきたいことがあればどうぞ。</p><a href="https://lin.ee/76tixB3" target="_blank" rel="noopener" class="line-btn">LINEを追加する</a></div>
   </section>
 
+  <!-- キャンセル（確認メールのリンクから開いたときだけ出る） -->
+  <section id="bk-c" class="bk-done" hidden>
+    <h2 tabindex="-1" id="bk-ct">ご予約のキャンセル</h2>
+    <p id="bk-cm" aria-live="polite">ご予約を確認しています…</p>
+    <div class="bk-sel" id="bk-cb" hidden><div><b id="bk-cw"></b><span id="bk-cs"></span></div></div>
+    <button type="button" class="bk-go" id="bk-cg" style="max-width:420px" hidden>この予約をキャンセルする</button>
+    <p class="bk-note"><a href="apply.html" id="bk-cn" hidden>日時を選んで予約する</a></p>
+  </section>
+
+  <noscript><p class="bk-msg">予約にはJavaScriptが必要です。<a href="https://lin.ee/76tixB3">LINE</a>からもお申し込みいただけます。</p></noscript>
 </div><!-- /main-wrap -->
 
 <!-- FOOTER -->
@@ -471,128 +403,102 @@ a{color:#2C9E82;text-decoration:none}
 </footer>
 
 <script>
-var selectedCard = null;
+(function () {
+  /* 予約の受付先（Google Apps Script のウェブアプリURL） */
+  var API = 'https://script.google.com/macros/s/AKfycbyPlXbmTkVMwXHL5qWIqvAsBYajfT4pz1e6sICO79V5qrJxS63DeZXcVnFECfA3o4LB/exec';
+  var $ = function (i) { return document.getElementById(i); }, W = '日月火水木金土', JST = 324e5, DAY = 864e5, LINE = '<a href="https://lin.ee/76tixB3" target="_blank" rel="noopener">LINE</a>';
+  var staff = [], who = '', month = null, day = null, pick = null, len = 45, sending = false;
+  var D = function (t) { return new Date(t + JST); }, dayOf = function (t) { return Math.floor((t + JST) / DAY) * DAY - JST; };
+  var hm = function (t) { var d = D(t); return d.getUTCHours() + ':' + ('0' + d.getUTCMinutes()).slice(-2); };
+  var md = function (t) { var d = D(t); return (d.getUTCMonth() + 1) + '月' + d.getUTCDate() + '日（' + W[d.getUTCDay()] + '）'; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  function track(n, p) { if (typeof gtag === 'function') gtag('event', n, p || {}); }
+  function slots() { var m = {}; staff.forEach(function (s) { if (!who || who === s.id) s.slots.forEach(function (t) { (m[t] = m[t] || []).push(s); }); }); return m; }
 
-// フォーム入力チェック → ボタン有効/無効
-function checkForm() {
-  var job      = document.getElementById('job_type').value;
-  var years    = document.getElementById('years').value;
-  var concerns = document.querySelectorAll('[name="concern"]:checked');
-  var nameVal  = document.getElementById('name').value.trim();
-  var phoneVal = document.getElementById('phone').value.trim();
-  var emailVal = document.getElementById('email').value.trim();
-
-  var formOk  = nameVal && phoneVal && emailVal && job && years && concerns.length > 0;
-  var coachOk = selectedCard !== null;
-
-  document.getElementById('to-timerex-btn').disabled = !(formOk && coachOk);
-
-  var hint = document.getElementById('coach-hint');
-  if (!formOk && !coachOk) {
-    hint.textContent = '必要事項の入力とコーチの選択をしてください';
-  } else if (!formOk) {
-    hint.textContent = '必要事項をすべて入力してください';
-  } else if (!coachOk) {
-    hint.textContent = 'コーチを選択してください';
-  } else {
-    hint.textContent = selectedCard.dataset.name + 'が選択されています';
+  function step(n) {
+    [1, 2, 3, 4].forEach(function (i) { $('bk-' + i).hidden = i !== n; $('s' + i).className = 'step' + (i === n ? ' active' : i < n ? ' done' : ''); });
+    var h = $('bk-' + n).querySelector('h2'); h.style.outline = 'none'; h.focus({ preventScroll: true });
+    var y = document.querySelector('.steps').getBoundingClientRect().top + scrollY - document.querySelector('.site-header').offsetHeight; if (scrollY > y) scrollTo(0, y);
   }
-}
-
-// フォーム変更時チェック
-['name','phone','email','job_type','years'].forEach(function(id) {
-  var el = document.getElementById(id);
-  el.addEventListener('input', checkForm);
-  el.addEventListener('change', checkForm);
-});
-document.querySelectorAll('[name="concern"]').forEach(function(el) {
-  el.addEventListener('change', checkForm);
-});
-
-// STEP1 → STEP2（日程選択）
-function showCalendar() {
-  if (!selectedCard) return;
-
-  var nameVal  = document.getElementById('name').value.trim();
-  var phoneVal = document.getElementById('phone').value.trim();
-  var emailVal = document.getElementById('email').value.trim();
-  var job      = document.getElementById('job_type').value;
-  var years    = document.getElementById('years').value;
-  var concerns = document.querySelectorAll('[name="concern"]:checked');
-
-  if (!nameVal)  { alert('お名前を入力してください。'); return; }
-  if (!phoneVal || !emailVal) { alert('電話番号とメールアドレスを入力してください。'); return; }
-  if (!job || !years) { alert('校種・教員歴を選択してください。'); return; }
-  if (concerns.length === 0) { alert('気になっていることを1つ以上選択してください。'); return; }
-
-  var url  = selectedCard.dataset.url;
-  var name = selectedCard.dataset.name;
-
-  // GA4キーイベント
-  if (typeof gtag === 'function') {
-    gtag('event', 'close_convert_lead', { coach_name: name });
+  function draw() {
+    var m = slots(), ts = Object.keys(m).map(Number).sort(function (a, b) { return a - b; }), box = $('bk-pick');
+    $('bk-who').hidden = staff.length < 2;
+    if (staff.length > 1) $('bk-who').innerHTML = [{ id: '', name: '担当はおまかせ' }].concat(staff).map(function (s) { return '<button type="button" data-w="' + s.id + '" aria-pressed="' + (who === s.id) + '">' + esc(s.name) + '</button>'; }).join('');
+    if (!ts.length) { box.innerHTML = '<p class="bk-msg">ただいま予約できる日時がありません。<br>お手数ですが、' + LINE + 'からご連絡ください。</p>'; return; }
+    var days = {}; ts.forEach(function (t) { var d = dayOf(t); (days[d] = days[d] || []).push(t); });
+    if (!days[day]) { day = dayOf(ts[0]); month = null; }
+    var key = function (t) { var d = D(t); return d.getUTCFullYear() * 12 + d.getUTCMonth(); };
+    if (month === null) month = key(day);
+    var lo = key(ts[0]), hi = key(ts[ts.length - 1]), y = Math.floor(month / 12), mo = month % 12, first = new Date(Date.UTC(y, mo, 1)).getUTCDay(), last = new Date(Date.UTC(y, mo + 1, 0)).getUTCDate();
+    var c = W.split('').map(function (w) { return '<span>' + w + '</span>'; }).join(''); for (var i = 0; i < first; i++) c += '<span></span>';
+    for (i = 1; i <= last; i++) { var t = Date.UTC(y, mo, i) - JST; c += '<button type="button" data-d="' + t + '"' + (days[t] ? ' aria-pressed="' + (t === day) + '" aria-label="' + md(t) + ' 空きあり"' : ' disabled') + '>' + i + '</button>'; }
+    box.innerHTML = '<div><div class="bk-nav"><button type="button" data-m="-1" aria-label="前の月"' + (month <= lo ? ' disabled' : '') + '>‹</button><b>' + y + '年' + (mo + 1) + '月</b><button type="button" data-m="1" aria-label="次の月"' + (month >= hi ? ' disabled' : '') + '>›</button></div><div class="bk-cal">' + c + '</div><p class="bk-key"><i></i>空きがある日</p></div>' +
+      '<div><p class="bk-day" id="bk-day">' + md(day) + 'の空き時間</p><div class="bk-times">' + days[day].map(function (t) { return '<button type="button" data-t="' + t + '">' + hm(t) + '</button>'; }).join('') + '</div></div>';
   }
-
-  // メール送信（非同期・バックグラウンド）
-  var concernsText = Array.from(document.querySelectorAll('[name="concern"]:checked')).map(function(c){ return c.value; }).join('、');
-  fetch('https://script.google.com/macros/s/AKfycbwrI7vFb6VyEpNyyWP9f5ysaYoJWYqiM6MHcEEDbhxd8MZQlmf41-F3Kqi5NZaOTlZW/exec', {
-mode: 'no-cors',
-    method: 'POST',
-    headers: {'Content-Type': 'text/plain;charset=utf-8'},
-    body: JSON.stringify({
-      name:     nameVal,
-      phone:    phoneVal,
-      email:    emailVal,
-      job_type: job,
-      years:    years,
-      concerns: concernsText,
-      note:     document.querySelector('textarea').value,
-      coach:    name
-    })
-  }).catch(function(){});
-
-  document.getElementById('s1').classList.add('done');
-  document.getElementById('s2').classList.add('active');
-  document.getElementById('selected-coach-name').textContent = name;
-
-  var coachType = selectedCard.dataset.type;
-  if (coachType === 'jicoo') {
-    // Jicooウィジェットを動的生成（名前・メールをURLパラメータで渡す）
-    var jicooEventId = selectedCard.dataset.jicooId;
-    var jicooUrl = 'https://www.jicoo.com/event_types/' + jicooEventId + '/widget' +
-      '?name='  + encodeURIComponent(nameVal) +
-      '&email=' + encodeURIComponent(emailVal);
-    var container = document.getElementById('jicoo-container');
-    container.innerHTML = '<div class="jicoo-widget" data-url="' + jicooUrl + '" style="min-width:320px;height:720px;border:1px solid #e4e4e4;box-sizing:content-box;"></div>';
-    container.style.display = 'block';
-    // Jicooスクリプトをロード（動的生成後に初期化）
-    var s = document.createElement('script');
-    s.type = 'text/javascript';
-    s.src = 'https://www.jicoo.com/widget/event_type.js';
-    document.body.appendChild(s);
-    document.getElementById('timerex-link-container').style.display = 'none';
-  } else {
-    document.getElementById('timerex-btn').href = url;
-    document.getElementById('timerex-link-container').style.display = 'block';
-    document.getElementById('jicoo-container').style.display = 'none';
+  function load() {
+    return Promise.resolve(window.__BOOK_MOCK__ ? window.__BOOK_MOCK__.get() : fetch(API).then(function (r) { return r.json(); })).then(function (j) {
+      if (!j.ok) throw 0; staff = j.staff.filter(function (s) { return s.slots.length; }); len = j.length; if (!staff.some(function (s) { return s.id === who; })) who = ''; draw();
+    }).catch(function () { $('bk-pick').innerHTML = '<p class="bk-msg">空き時間を読み込めませんでした。<br>ページを開き直すか、' + LINE + 'からご連絡ください。</p>'; });
   }
+  $('bk-who').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { who = b.dataset.w; day = null; draw(); } });
+  $('bk-pick').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b || b.disabled) return;
+    if (b.dataset.m) { month += +b.dataset.m; draw(); }
+    else if (b.dataset.d) { day = +b.dataset.d; draw(); var n = this.querySelector('[data-d="' + day + '"]'); if (n) n.focus({ preventScroll: true }); if (innerWidth <= 720) $('bk-day').scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    else if (b.dataset.t) { var t = +b.dataset.t, c = slots()[t], s = c[Math.floor(Math.random() * c.length)]; pick = { t: t, s: s }; $('bk-when').textContent = md(t) + ' ' + hm(t) + '〜' + hm(t + len * 6e4); $('bk-by').textContent = '担当：' + s.name + '／Zoom・無料'; $('bk-err').hidden = true; track('booking_select_time'); step(2); }
+  });
+  $('bk').addEventListener('click', function (e) { var b = e.target.closest('[data-go]'); if (b && !sending) step(+b.dataset.go); });
+  var got = function (n) { return [].map.call(document.querySelectorAll('[name=' + n + ']:checked'), function (c) { return c.value; }).join('、'); };
+  var Q = [['concern', 'q-concern'], ['job_type', 'q-job'], ['years', 'q-years']];
+  function asked(q) { var ok = !!got(q[0]); $(q[1]).querySelector('.bk-er').hidden = ok; return ok; }
+  Q.forEach(function (q) { $(q[1]).addEventListener('change', function () { asked(q); }); });
+  $('bk-next').addEventListener('click', function () { var ng = Q.filter(function (q) { return !asked(q); }); if (ng.length) { $(ng[0][1]).scrollIntoView({ block: 'center', behavior: 'smooth' }); return; } track('booking_answer'); step(3); });
 
-  var s2sec = document.getElementById('timerex-section');
-  s2sec.style.display = 'block';
-  document.getElementById('line-section').style.display = 'block';
-  document.getElementById('s3').classList.add('active');
-  setTimeout(function(){ s2sec.scrollIntoView({behavior:'smooth',block:'start'}); }, 80);
-}
+  var rule = { name: function (v) { return v; }, email: function (v) { return /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/.test(v); }, phone: function (v) { return v.replace(/\D/g, '').length >= 9; } };
+  var val = function (i) { var v = $(i).value.trim(); return i === 'name' || i === 'note' ? v : v.replace(/[！-～]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 65248); }); };
+  function check(i) { var ok = !!rule[i](val(i)); $(i).setAttribute('aria-invalid', !ok); $(i).setAttribute('aria-describedby', i + '-e'); $(i + '-e').hidden = ok; return ok; }
+  Object.keys(rule).forEach(function (i) { $(i).addEventListener('blur', function () { if (this.value) check(i); }); $(i).addEventListener('input', function () { if (this.getAttribute('aria-invalid') === 'true') check(i); }); });
+  var ERR = { already: 'このメールアドレスで、すでに予約があります。日時を変える場合は、確認メールからキャンセルしてください。', input: '入力内容をご確認ください。', busy: '混み合っています。少し待ってから、もう一度押してください。' };
+  function fail(m) { $('bk-err').innerHTML = m; $('bk-err').hidden = false; }
 
-// コーチ選択 → バリデーション後にカレンダー即表示
-function selectCoach(card) {
-  document.querySelectorAll('.coach-card').forEach(function(c){ c.classList.remove('selected'); });
-  card.classList.add('selected');
-  selectedCard = card;
-  checkForm();
-  showCalendar();
-}
+  $('bk-f').addEventListener('submit', function (e) {
+    e.preventDefault(); if (sending) return;
+    var ng = Object.keys(rule).filter(function (i) { return !check(i); }); if (ng.length) { $(ng[0]).focus(); return; }
+    sending = true; var go = $('bk-go'); go.disabled = true; go.textContent = '予約しています…'; $('bk-err').hidden = true;
+    var body = { staff: pick.s.id, start: pick.t, name: val('name'), email: val('email'), phone: val('phone'), job_type: got('job_type'), years: got('years'), concerns: got('concern'), note: val('note'), website: $('website').value };
+    Promise.resolve(window.__BOOK_MOCK__ ? window.__BOOK_MOCK__.post(body) : fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); })).then(function (j) {
+      if (j.ok) {
+        track('close_convert_lead', { coach_name: pick.s.name + ' コーチ' });
+        $('bk-when2').textContent = $('bk-when').textContent; $('bk-by2').textContent = $('bk-by').textContent;
+        $('bk-mail').innerHTML = j.mailed === false ? '確認メールを送れませんでした。お手数ですが、' + LINE + 'からお名前をお知らせください。' : '<b>' + esc(body.email) + '</b> に確認メールをお送りしました。<br>当日は、メールにあるZoomのURLを開くだけです。<br><small>届かないときは、迷惑メールフォルダもご確認ください。</small>';
+        step(4);
+      } else if (j.error === 'taken') { return load().then(function () { step(1); alert('申し訳ありません。その時間は、ちょうど埋まってしまいました。別の時間をお選びください。'); }); }
+      else fail(ERR[j.error] || '予約できませんでした。時間をおいてもう一度お試しいただくか、' + LINE + 'からご連絡ください。');
+    }).catch(function () { fail('通信が途切れました。確認メールが届いていれば、予約は完了しています。届かないときは' + LINE + 'からご連絡ください。'); })
+      .then(function () { sending = false; go.disabled = false; go.textContent = 'この日時で予約する'; });
+  });
+  /* キャンセル画面 */
+  function cancelView(key) {
+    [1, 2, 3, 4].forEach(function (i) { $('bk-' + i).hidden = true; }); document.querySelector('.steps').style.display = 'none'; $('bk-c').hidden = false;
+    var say = function (t, m, next) { $('bk-ct').textContent = t; $('bk-cm').innerHTML = m; $('bk-cg').hidden = true; $('bk-cn').hidden = !next; };
+    var oops = function () { say('ご予約のキャンセル', '通信に失敗しました。ページを開き直すか、' + LINE + 'からご連絡ください。'); };
+    fetch(API + '?check=' + encodeURIComponent(key)).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j.ok) { $('bk-cb').hidden = true; return say('予約が見つかりません', 'すでにキャンセル済みか、終了した予約です。', true); }
+      $('bk-cw').textContent = md(j.start) + ' ' + hm(j.start) + '〜' + hm(j.end); $('bk-cs').textContent = '担当：' + j.staff; $('bk-cb').hidden = false;
+      $('bk-cm').innerHTML = '日時を変えたいときも、いったんキャンセルしてから予約し直してください。'; $('bk-cg').hidden = false;
+    }).catch(oops);
+    $('bk-cg').addEventListener('click', function () {
+      this.disabled = true; this.textContent = 'キャンセルしています…';
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ cancel: key }) }).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j.ok) return oops(); track('booking_cancel'); say('キャンセルしました', '確認のメールをお送りしました。<br>日時を変える場合は、もう一度ご予約ください。', true);
+      }).catch(oops);
+    });
+  }
+  var key = (location.hash.match(/^#cancel=([0-9a-f]{32})$/) || [])[1];
+  if (key) cancelView(key); else load();
+})();
 </script>
+
 <script>
 (function(){
 'use strict';
