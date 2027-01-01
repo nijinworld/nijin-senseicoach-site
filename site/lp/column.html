@@ -77,23 +77,25 @@ gtag('config', 'G-FNNWKSZCK5');
 .cl-res{display:flex;align-items:center;gap:20px;min-height:32px;margin:32px 0 0;font-size:14px;color:#666}
 .cl-res b{font-size:18px;color:#1A1A1A}
 .cl-res button{border:0;background:none;padding:6px 0;color:var(--gd);font-size:14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-.cl-list{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin:12px 0 0;padding:0;list-style:none;border-top:1px solid var(--ln)}
-.cl-list a{display:block;height:100%;box-sizing:border-box;padding:22px 28px 22px 0;border-bottom:1px solid var(--ln);color:#1A1A1A;text-decoration:none;position:relative}
-.cl-list a::after{content:"";position:absolute;right:4px;top:50%;width:8px;height:8px;border-top:2px solid #9AB8AF;border-right:2px solid #9AB8AF;transform:translateY(-50%) rotate(45deg)}
+.cl-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin:20px 0 0;padding:0;list-style:none}
+.cl-list a{display:block;color:#1A1A1A;text-decoration:none}
+.cl-img{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:#EAF3F0}
+.cl-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cl-list a:hover img{transform:scale(1.04)}
 .cl-list a:hover .cl-t{color:var(--gd)}
-.cl-m{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:#777}
+.cl-m{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:12px;color:#777}
 .cl-m time{font-family:Inter,sans-serif;letter-spacing:.04em}
 .cl-m span{color:var(--gd);font-weight:700}
 .cl-m i{padding:1px 8px;border-radius:3px;background:#F3D88C;color:#4A3B0A;font-style:normal;font-weight:700}
-.cl-t{display:block;margin-top:7px;font-size:16px;font-weight:700;line-height:1.6}
-.cl-s{display:block;margin-top:2px;font-size:13px;line-height:1.7;color:#666;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.cl-t{margin-top:7px;font-size:18px;font-weight:700;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cl-s{margin-top:6px;font-size:13px;line-height:1.7;color:#666;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cl-next{display:flex;justify-content:center;margin-top:44px}
 .cl-next button{min-width:300px;min-height:56px;padding:0 28px;border:1.5px solid var(--gd);border-radius:99px;background:#fff;color:var(--gd);font-size:16px;font-weight:700;cursor:pointer}
 .cl-next button:hover{background:var(--gd);color:#fff}
 .cl-none{padding:56px 0;text-align:center;font-size:15px;line-height:2;color:#666}
-@media(max-width:960px){.zks,.cl[data-view=zukan] .zks{grid-template-columns:repeat(2,1fr);gap:40px 20px}.cl-list{grid-template-columns:1fr}.cl-bar{grid-template-columns:1fr 1fr}.cl-f--q{grid-column:1/-1}}
-@media(max-width:640px){.cl{padding-bottom:80px}.cl-tabs{gap:17px;margin:0 -20px;padding:0 20px}.cl-tabs button{padding:18px 0 15px;font-size:14px}.cl-tabs small{margin-left:4px;font-size:12px}.cl-sec{padding-top:40px}.cl-h{margin-bottom:22px}.cl-h h2{font-size:22px}.cl-h p{font-size:13px}.cl-more{font-size:13px}.zks,.cl[data-view=zukan] .zks{gap:32px 14px}.zk__vol{margin-top:12px;font-size:11px}.zk__to{font-size:12px}.zk__to b{font-size:15px}.zk__q{font-size:12px;line-height:1.6}.zk__n{font-size:13px}.cl-bar{gap:10px}.cl-f select{font-size:16px;padding-left:12px}.cl-th{flex-wrap:nowrap;overflow-x:auto;margin:16px -20px 0;padding:0 20px 4px;gap:8px;scrollbar-width:none}.cl-th::-webkit-scrollbar{display:none}.cl-res{margin-top:22px}.cl-list a{padding:17px 24px 17px 0}.cl-t{font-size:15px}.cl-next button{width:100%;min-width:0}}
-@media(prefers-reduced-motion:reduce){.zk__img img{transition:none}}
+@media(max-width:960px){.zks,.cl[data-view=zukan] .zks{grid-template-columns:repeat(2,1fr);gap:40px 20px}.cl-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}.cl-bar{grid-template-columns:1fr 1fr}.cl-f--q{grid-column:1/-1}}
+@media(max-width:640px){.cl{padding-bottom:80px}.cl-tabs{gap:17px;margin:0 -20px;padding:0 20px}.cl-tabs button{padding:18px 0 15px;font-size:14px}.cl-tabs small{margin-left:4px;font-size:12px}.cl-sec{padding-top:40px}.cl-h{margin-bottom:22px}.cl-h h2{font-size:22px}.cl-h p{font-size:13px}.cl-more{font-size:13px}.zks,.cl[data-view=zukan] .zks{gap:32px 14px}.zk__vol{margin-top:12px;font-size:11px}.zk__to{font-size:12px}.zk__to b{font-size:15px}.zk__q{font-size:12px;line-height:1.6}.zk__n{font-size:13px}.cl-bar{gap:10px}.cl-f select{font-size:16px;padding-left:12px}.cl-th{flex-wrap:nowrap;overflow-x:auto;margin:16px -20px 0;padding:0 20px 4px;gap:8px;scrollbar-width:none}.cl-th::-webkit-scrollbar{display:none}.cl-res{margin-top:22px}.cl-list{grid-template-columns:1fr;gap:0}.cl-list a{display:grid;grid-template-columns:124px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--ln)}.cl-img{aspect-ratio:1/1;align-self:start}.cl-m{margin-top:0;gap:3px 9px;font-size:11px}.cl-t{margin-top:5px;font-size:16px;line-height:1.5}.cl-s{margin-top:4px;font-size:12px;line-height:1.6}.cl-next button{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){.zk__img img,.cl-img img{transition:none}}
 </style>
 <style>@media(max-width:768px){.cl-hd{flex-wrap:nowrap!important;padding-top:16px!important;padding-bottom:16px!important}.cl-hd>div:first-child{flex-wrap:wrap;gap:2px 12px!important;min-width:0}#ham-btn{flex:none;align-items:center}}</style>
 </head>
@@ -242,7 +244,7 @@ gtag('config', 'G-FNNWKSZCK5');
 
 <script>
 (async function () {
-  var $ = function (id) { return document.getElementById(id); }, root = $('cl'), PAGE = 20;
+  var $ = function (id) { return document.getElementById(id); }, root = $('cl'), PAGE = 18;
   /* 記事のタイトルの前半（｜や？の前）から分ける。1本が複数のテーマに入ってよい（一覧に出す名前は、先に当たったもの） */
   var THEMES = [
     ['job', '転職先・職種', /転職先|職種|業界|(へ|に|への)転職|になるには|なれる|仕事とは|以外の仕事|活かせる(教師以外の)?仕事|在宅|フリーランス|起業|転職 地方|で転職する/],
@@ -255,6 +257,22 @@ gtag('config', 'G-FNNWKSZCK5');
     ['school', '学校の仕事', /担任|授業|学級|成績|所見|指導|会議|行事|運動会|文化祭|修学旅行|卒業|球技|調査書|分掌|部活|異動|評価|申告書|残業|労働時間|勤務|休憩|定時|土日|持ち帰り|保護者|初任者|研修|主任|主務教諭|再任用|意向調査|学習指導要領|授業時数|閉庁日|年度末|始業式|採用倍率|人手不足|いじめ|不登校|三者面談|年末年始|管理職/]
   ];
   var WHO = [['20', '20代', /20代|[1-5]年目|新任|初任者|第二新卒/], ['30', '30代', /30代/], ['40', '40代・50代', /40代|50代|早期退職|再任用/], ['e', '小学校', /小学校/], ['j', '中学校', /中学校|中学/], ['h', '高校', /高校|高等学校/], ['s', '特別支援学校', /特別支援/], ['n', '養護・栄養教諭', /養護教諭|栄養教諭/], ['p', '講師・非常勤', /講師|非常勤|臨時的任用/]];
+  /* 一覧に出す写真（/images/2027-01/col-○○.webp）。テーマごとの候補から、近くで重ならないように選ぶ */
+  var PHOTO = {
+    job: 'woman office smile team outside table mentor road man office2 street', how: 'interview laptop group document woman pen office outside notebook team',
+    leave: 'road meeting write corridor document classroom3 pen street', rest: 'relax window think consult write mug river',
+    money: 'notebook laptop think pen document meeting write', worry: 'window corridor think classroom consult relax write meeting',
+    career: 'consult compass mentor group write table woman road', school: 'lecture classroom classroom3 corridor classroom4 pen notebook laptop'
+  };
+  function photos(list) {
+    var used = [];
+    return list.map(function (p) {
+      var a = PHOTO[st.theme || p.th[0]].split(' '), h = 0; for (var i = 0; i < p.s.length; i++) h = (h * 31 + p.s.charCodeAt(i)) >>> 0;
+      var best = a[h % a.length], far = -1;
+      for (var k = 0; k < a.length; k++) { var c = a[(h + k) % a.length], at = used.lastIndexOf(c), d = at < 0 ? 999 : used.length - at; if (d > far) { far = d; best = c; } if (d >= 12) break; }
+      used.push(best); return best;
+    });
+  }
   var ZUKAN = [].map.call(document.querySelectorAll('.zk'), function (a) { return a.getAttribute('href').replace(/\//g, ''); });
   var posts = [], st = { view: 'all', q: '', theme: '', who: '', sort: 'new', n: PAGE };
   var esc = function (s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -263,10 +281,12 @@ gtag('config', 'G-FNNWKSZCK5');
   function prep(p) {
     var t = p.t.replace(/【20\d\d年版】/g, '').trim(), i = t.search(/[｜|]/);
     p.h = i > 0 ? t.slice(0, i).trim() : t; p.b = i > 0 ? t.slice(i + 1).trim() : '';
+    /* 見出し：n があればそれ。検索語を並べただけの題は、後半の文を見出しにする */
+    p.v = p.n || (/[ 　]/.test(p.h) && p.b ? p.b : p.h); p.y = p.v === p.b ? p.h.replace(/^(教員|先生)[ 　]/, '') : p.b;
     var pick = function (s) { return THEMES.filter(function (x) { return x[2].test(s); }).map(function (x) { return x[0]; }); };
     p.th = pick(p.h.split('？')[0]); if (!p.th.length) p.th = pick(t); if (!p.th.length) p.th = ['career'];
     p.wh = WHO.filter(function (x) { return x[2].test(t); }).map(function (x) { return x[0]; });
-    p.k = (p.t + ' ' + (p.x || '')).toLowerCase();
+    p.k = (p.t + ' ' + (p.n || '') + ' ' + (p.x || '')).toLowerCase();
     return p;
   }
   function merge(list) {
@@ -291,9 +311,10 @@ gtag('config', 'G-FNNWKSZCK5');
     }).join('');
     var list = base.filter(function (p) { return hit(p); }).sort(function (a, b) { return (a.d < b.d ? 1 : a.d > b.d ? -1 : 0) * (st.sort === 'old' ? -1 : 1); });
     var fresh = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
-    $('cl-list').innerHTML = list.slice(0, st.n).map(function (p) {
+    var shown = list.slice(0, st.n), ph = photos(shown);
+    $('cl-list').innerHTML = shown.map(function (p, i) {
       var key = st.theme || p.th[0], name = THEMES.filter(function (x) { return x[0] === key; })[0][1];
-      return `<li><a href="/${encodeURI(p.s)}/"><span class="cl-m"><time datetime="${p.d}">${p.d.replace(/-/g, '.')}</time><span>${name}</span>${p.d >= fresh ? '<i>新着</i>' : ''}</span><span class="cl-t">${esc(p.h)}</span>${p.b ? `<span class="cl-s">${esc(p.b)}</span>` : ''}</a></li>`;
+      return `<li><a href="/${encodeURI(p.s)}/"><span class="cl-img"><img src="/images/2027-01/col-${ph[i]}.webp" alt="" width="640" height="400" loading="lazy" decoding="async"></span><span class="cl-b"><span class="cl-m"><time datetime="${p.d}">${p.d.replace(/-/g, '.')}</time><span>${name}</span>${p.d >= fresh ? '<i>新着</i>' : ''}</span><span class="cl-t">${esc(p.v)}</span>${p.y ? `<span class="cl-s">${esc(p.y)}</span>` : ''}</span></a></li>`;
     }).join('');
     $('cl-c').textContent = list.length; $('cl-none').hidden = list.length > 0; $('cl-list').hidden = !list.length;
     var rest = list.length - st.n; $('cl-next').hidden = rest <= 0; $('cl-next').firstElementChild.textContent = 'もっと見る（残り' + rest + '件）';
