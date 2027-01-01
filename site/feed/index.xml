@@ -5,8 +5,35 @@
 	<atom:link href="https://senseicoach.nijin.co.jp/feed/" rel="self" type="application/rss+xml" />
 	<link>https://senseicoach.nijin.co.jp/</link>
 	<description></description>
-	<lastBuildDate>Thu, 31 Dec 2026 00:50:00 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 06:00:00 +0000</lastBuildDate>
 	<language>ja</language>
+	<item>
+		<title>教員 労働時間 平均｜在校等時間11時間の実態と働き方を見直す3つの視点【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-roudou-jikan-heikin/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-roudou-jikan-heikin/</guid>
+		<description><![CDATA[教員の労働時間は平均でどれくらい？文部科学省の勤務実態調査（令和4年度）の在校等時間・持ち帰り・週60時間以上の割合を整理し、自分の働き方を見直す3つの視点と選択肢を解説します。]]></description>
+	</item>
+	<item>
+		<title>教員 ストレスチェック 高ストレス｜結果の見方と面接指導を使うときの注意点【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-stress-check-kosutoresu/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 03:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-stress-check-kosutoresu/</guid>
+		<description><![CDATA[教員のストレスチェックで「高ストレス」と出たらどうする？結果は誰に伝わるのか、医師の面接指導の使い方、不利益な扱いの禁止、結果のあとの選択肢を公的資料をもとに整理しました。]]></description>
+	</item>
+	<item>
+		<title>教員 メンタル 相談窓口｜一人で抱えないために使える相談先と選び方【2026年版】 - 先生キャリアコーチ</title>
+		<link>https://senseicoach.nijin.co.jp/kyoin-mental-soudan-madoguchi/</link>
+		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+		<category><![CDATA[コラム]]></category>
+		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-mental-soudan-madoguchi/</guid>
+		<description><![CDATA[教員が心身の不調を感じたとき、誰にどこへ相談できるのか。職場・共済組合・国の電話相談・医療機関・キャリア相談の役割の違いと、状況別の選び方を整理しました。]]></description>
+	</item>
 	<item>
 		<title>教員 担任 希望 通らない｜新年度の学年・分掌に納得できないときの考え方【2026年版】 - 先生キャリアコーチ</title>
 		<link>https://senseicoach.nijin.co.jp/kyoin-tannin-kibo-tooranai/</link>
@@ -69,32 +96,6 @@
 		<category><![CDATA[コラム]]></category>
 		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-gakkyu-keiei-umaku-ikanai/</guid>
 		<description><![CDATA[学級経営がうまくいかず自信をなくした先生へ。国際調査のデータ、うまくいかない原因の整理、立て直しの具体策、続ける・休む・働き方を変える選択肢を解説します。]]></description>
-	</item>
-	<item>
-		<title>教員 保護者会 緊張｜人前で話すのがつらいときの準備と気持ちの整え方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-hogoshakai-kinchou/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 12:30:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-hogoshakai-kinchou/</guid>
-		<description><![CDATA[保護者会や懇談会の前に緊張して眠れない先生へ。保護者対応のストレスに関する公的データ、話す内容の組み立て方、当日の工夫、続ける・休む・働き方を変える選択肢を整理します。]]></description>
-	</item>
-	<item>
-		<title>教員 研究授業 つらい｜準備の負担を軽くする進め方と一人で抱えない考え方【2026年版】 - 先生キャリアコーチ</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-kenkyu-jugyo-tsurai/</link>
-		<dc:creator><![CDATA[先生キャリアコーチ]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
-		<category><![CDATA[コラム]]></category>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-kenkyu-jugyo-tsurai/</guid>
-		<description><![CDATA[研究授業の準備がつらい先生へ。勤務実態の公的データ、指導案づくりや当日までの進め方、同僚への頼り方、続ける・休む・働き方を変える選択肢まで整理します。]]></description>
-	</item>
-	<item>
-		<title>小学校教員から放課後等デイサービスへ転職｜藤本智子さんのキャリアインタビュー</title>
-		<link>https://senseicoach.nijin.co.jp/kyoin-houkago-day-tenshoku/</link>
-		<dc:creator><![CDATA[藤本 智子]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-		<guid isPermaLink="true">https://senseicoach.nijin.co.jp/kyoin-houkago-day-tenshoku/</guid>
-		<description><![CDATA[小学校教員を5年間務め、児童発達支援・放課後等デイサービスの仕事へ転職した藤本智子さん。転職を考えたきっかけ、転職活動、1日の流れ、教員時代との働き方の違いを紹介します。]]></description>
 	</item>
 </channel>
 </rss>
